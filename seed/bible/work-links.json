@@ -539,6 +539,76 @@
    "work": "The Evolution of Adam",
    "url": "https://search.worldcat.org/oclc/729346790",
    "kind": "book"
+  },
+  {
+   "name": "Thomas Aquinas",
+   "work": "Summa Theologiae",
+   "url": "https://www.newadvent.org/summa/4075.htm",
+   "kind": "text",
+   "note": "III, q. 75"
+  },
+  {
+   "name": "John of Damascus",
+   "work": "Exposition of the Orthodox Faith",
+   "url": "https://www.newadvent.org/fathers/33044.htm",
+   "kind": "text",
+   "note": "Book IV"
+  },
+  {
+   "name": "Martin Luther",
+   "work": "Large Catechism, Sacrament of the Altar",
+   "url": "https://bookofconcord.org/large-catechism/part-v/",
+   "kind": "text"
+  },
+  {
+   "name": "John Calvin",
+   "work": "Institutes, Book IV, ch. 17",
+   "url": "https://ccel.org/ccel/calvin/institutes.vi.xviii.html",
+   "kind": "text"
+  },
+  {
+   "name": "Ulrich Zwingli",
+   "work": "A Clear Instruction on the Lord's Supper",
+   "url": "https://turicumzwingli.github.io/turicum/texts/eineklareunterricht",
+   "kind": "text",
+   "note": "German text"
+  },
+  {
+   "name": "Justin Martyr",
+   "work": "Dialogue with Trypho",
+   "url": "https://bkv.unifr.ch/en/works/cpg-1076/versions/dialogue-of-justin-philosopher-and-martyr-with-trypho-a-jew/divisions/44",
+   "kind": "text",
+   "note": "ch. 43"
+  },
+  {
+   "name": "Rashi",
+   "work": "on Isaiah",
+   "url": "https://www.sefaria.org/Rashi_on_Isaiah.7.14",
+   "kind": "text"
+  },
+  {
+   "name": "James M. Hamilton",
+   "work": "The Virgin Will Conceive",
+   "url": "https://textandcanon.org/?p=8754",
+   "kind": "review"
+  },
+  {
+   "name": "John F. Walvoord",
+   "work": "The Rapture Question",
+   "url": "https://www.mbu.edu/seminary/?p=5836",
+   "kind": "review"
+  },
+  {
+   "name": "George Eldon Ladd",
+   "work": "The Blessed Hope",
+   "url": "https://www.galaxie.com/article/bsac113-452-01",
+   "kind": "review"
+  },
+  {
+   "name": "N. T. Wright",
+   "work": "Surprised by Hope",
+   "url": "https://ntwrightpage.com/2016/07/12/farewell-to-the-rapture/",
+   "kind": "article"
   }
  ]
 }
