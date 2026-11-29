@@ -1,76 +1,134 @@
 {
- "version": 3,
- "about": "The first-visit tour (owner decision 2026-11-29, spec v0.45): the three key features only. Each feature has its own short guide the first time it is opened; the full walkthrough is tour/full.json. Steps target data-tour attributes; edit wording here, no code change needed.",
+ "version": 4,
+ "about": "The first-visit tour (owner request 2026-11-30, spec v0.46): a short dive into Jonah that shows Bible Zoom's key ideas through one story everyone half-knows: the ? card, ways of reading, places and nature layers, and that every reading, including the literal one, is an interpretation. Each feature still has its own first-use guide; the full walkthrough is tour/full.json. Steps target data-tour attributes; edit wording here, no code change needed.",
  "steps": [
   {
    "id": "welcome",
    "target": null,
    "view": {
-    "book": "GEN",
-    "ch": 22,
+    "book": "JON",
+    "ch": 1,
     "verse": 1,
     "layers": "genre,structure",
     "fold": "-",
-    "zoom": 4
+    "zoom": 2
    },
-   "title": "Welcome to Bible Zoom",
-   "text": "A Bible you can read in layers: how each passage is written, the world it comes from, and how people have read it. Three things make it different."
+   "title": "Going deeper: what's with Jonah?",
+   "text": "A prophet runs from God, is swallowed by a great fish, and preaches to the enemy city, who all repent. Then he sulks. Most people know the fish. Few know what the story is really doing. Let's look closer."
   },
   {
-   "id": "layers",
-   "target": "tile-layers",
+   "id": "kind",
+   "target": "stave-genre",
    "view": {
-    "book": "GEN",
-    "ch": 22,
+    "book": "JON",
+    "ch": 1,
     "verse": 1,
+    "layers": "genre,structure",
+    "fold": "-",
+    "zoom": 2
+   },
+   "title": "What kind of story is this?",
+   "text": "These coloured bands are layers. This one shows ways of reading the book: as history, as a comic parable, or as a story of repentance that Jewish communities read every Yom Kippur. Readers have disagreed for centuries, and Bible Zoom shows the readings side by side."
+  },
+  {
+   "id": "marker",
+   "target": "card-marker",
+   "view": {
+    "book": "JON",
+    "ch": 1,
+    "verse": 17,
     "layers": "genre,structure",
     "fold": "-",
     "zoom": 4
    },
-   "title": "1. Layers",
-   "text": "Coloured bands above the text show what kind of writing it is, its outline, places, people and the original words. Two are on to start; add more from here."
+   "title": "A ? marks a hard question",
+   "text": "Here is the verse everyone remembers: “Jonah was in the belly of the fish three days and three nights.” The ? above it opens a Sticky Bit: a researched card on the question people actually ask."
+  },
+  {
+   "id": "card",
+   "target": "sticky-card",
+   "view": {
+    "book": "JON",
+    "ch": 1,
+    "verse": 17,
+    "layers": "genre,structure",
+    "fold": "-",
+    "zoom": 4
+   },
+   "action": "open-card",
+   "title": "Did this really happen?",
+   "text": "The card sets out the main answers with who holds them: a real event that Jesus took as a sign of his resurrection; a comic, fictional parable; a story about repentance and mercy; a story told with irony. They are listed, not ranked. Scroll to see each one and the works it comes from."
+  },
+  {
+   "id": "readings",
+   "target": "reading-guide",
+   "view": {
+    "book": "JON",
+    "ch": 1,
+    "verse": 17,
+    "layers": "genre,structure",
+    "fold": "-",
+    "zoom": 4
+   },
+   "action": "open-genre",
+   "title": "Open any band to go deeper",
+   "text": "Tap a band and it opens what was found, who says so, and what it means for reading the verse. Each reading names its source, so you can check it yourself."
+  },
+  {
+   "id": "places",
+   "target": "stave-places",
+   "view": {
+    "book": "JON",
+    "ch": 1,
+    "verse": 1,
+    "layers": "genre,places,nature",
+    "fold": "-",
+    "zoom": 2
+   },
+   "title": "The world of the text",
+   "text": "Add layers to see the world behind the story. Places: God sends Jonah east to Nineveh, but he heads for Joppa and takes ship for Tarshish, probably in the far west of the Mediterranean, in the opposite direction."
+  },
+  {
+   "id": "nature",
+   "target": "stave-nature",
+   "view": {
+    "book": "JON",
+    "ch": 1,
+    "verse": 1,
+    "layers": "genre,places,nature",
+    "fold": "-",
+    "zoom": 2
+   },
+   "title": "Sea, storm and a great fish",
+   "text": "The nature layer tracks the sea, the storm and the animals. The Hebrew says “a great fish”, not a whale. Small details like this are where readings begin to differ."
   },
   {
    "id": "profile",
    "target": "tile-profile",
    "view": {
-    "book": "GEN",
-    "ch": 22,
+    "book": "JON",
+    "ch": 1,
     "verse": 1,
     "layers": "genre,structure",
     "fold": "-",
-    "zoom": 4
+    "zoom": 2
    },
-   "title": "2. Your reading profile",
-   "text": "Ten questions about real passages show which of 16 ways of reading the Bible are closest to yours. It takes about three minutes and stays private."
-  },
-  {
-   "id": "sticky",
-   "target": "tile-sticky",
-   "view": {
-    "book": "GEN",
-    "ch": 22,
-    "verse": 1,
-    "layers": "genre,structure",
-    "fold": "-",
-    "zoom": 4
-   },
-   "title": "3. Sticky Bits",
-   "text": "Hard questions, fairly answered: what the texts say, and the main answers side by side with who holds them. A note appears when you read a passage one covers."
+   "title": "Which reading sounds like you?",
+   "text": "Everyone reads through some approach, whether they know it or not. Ten minutes from now you could know yours: the reading profile asks 13 short questions about real passages."
   },
   {
    "id": "done",
    "target": "help",
    "view": {
-    "book": "GEN",
-    "ch": 22,
+    "book": "JON",
+    "ch": 1,
     "verse": 1,
     "layers": "genre,structure",
     "fold": "-",
-    "zoom": 4
+    "zoom": 2
    },
-   "title": "That’s it: start reading",
-   "text": "Each feature shows a short guide the first time you open it. The full tour is in the account menu, and this help button brings this one back."
+   "title": "Many perspectives, side by side",
+   "text": "Every way of reading Jonah is an interpretation, including the literal one: deciding that a story is straightforward history is itself a reading. Bible Zoom shows the main perspectives fairly, with their sources, and leaves the judging to you. Each feature has a short guide the first time you open it, and this help button brings the tour back."
   }
  ]
 }

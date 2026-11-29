@@ -1,0 +1,32 @@
+[
+ {
+  "category": "historiographic",
+  "label": "Historical narrative",
+  "start": 1,
+  "end": 9999,
+  "status": "CONTESTED",
+  "source": "augustine-ep102",
+  "group": "jon-story",
+  "group_title": "Jonah: what kind of story is it?"
+ },
+ {
+  "category": "comic",
+  "label": "Comic parable (satire)",
+  "start": 1,
+  "end": 9999,
+  "status": "CONTESTED",
+  "source": "miles-1975",
+  "group": "jon-story",
+  "group_title": "Jonah: what kind of story is it?"
+ },
+ {
+  "category": "liturgical",
+  "label": "Story of repentance (read on Yom Kippur)",
+  "start": 1,
+  "end": 9999,
+  "status": "CONTESTED",
+  "source": "karo-sa-622",
+  "group": "jon-story",
+  "group_title": "Jonah: what kind of story is it?"
+ }
+]

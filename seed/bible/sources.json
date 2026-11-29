@@ -1,423 +1,450 @@
 [
-  {
-    "id": "KJV",
-    "title": "King James Version",
-    "author": "King James translation committees",
-    "date": "1611",
-    "tradition": "English Protestant",
-    "license": "Public domain (US, AU)",
-    "url": "https://ebible.org/Scriptures/details.php?id=eng-kjv2006"
-  },
-  {
-    "id": "WEB",
-    "title": "World English Bible Classic",
-    "author": "Michael Paul Johnson and contributors",
-    "date": "2020",
-    "tradition": "English ecumenical",
-    "license": "Public domain (US, AU)",
-    "url": "https://ebible.org/Scriptures/details.php?id=eng-web"
-  },
-  {
-    "id": "strong",
-    "title": "Strong’s Exhaustive Concordance",
-    "author": "James Strong",
-    "date": "1890",
-    "tradition": "English Protestant reference",
-    "license": "Public domain (US, AU)",
-    "url": "https://www.blueletterbible.org/lexicon/h7225/kjv/wlc/0-1/"
-  },
-  {
-    "id": "henry",
-    "title": "Commentary on the Whole Bible",
-    "author": "Matthew Henry",
-    "date": "1706–1710",
-    "tradition": "English Nonconformist",
-    "license": "Public domain (US, AU)",
-    "url": "https://www.ccel.org/ccel/henry/mhc1.html"
-  },
-  {
-    "id": "young",
-    "title": "Studies in Genesis One",
-    "author": "Edward J. Young",
-    "date": "1964",
-    "tradition": "Reformed biblical studies",
-    "license": "Link only",
-    "url": "https://search.worldcat.org/search?q=Studies+in+Genesis+One+Edward+Young"
-  },
-  {
-    "id": "collins",
-    "title": "Genesis 1–4: A Linguistic, Literary, and Theological Commentary",
-    "author": "C. John Collins",
-    "date": "2006",
-    "tradition": "Evangelical biblical studies",
-    "license": "Link only",
-    "url": "https://books.google.com/books?vid=ISBN9780875526195"
-  },
-  {
-    "id": "enuma",
-    "title": "The Babylonian Genesis",
-    "author": "Alexander Heidel",
-    "date": "1951",
-    "tradition": "Ancient Near Eastern studies",
-    "license": "Link only",
-    "url": "https://press.uchicago.edu/ucp/books/book/chicago/B/bo5970670.html"
-  },
-  {
-    "id": "walton",
-    "title": "The Lost World of Genesis One",
-    "author": "John H. Walton",
-    "date": "2009",
-    "tradition": "Evangelical biblical studies",
-    "license": "Link only",
-    "url": "https://www.ivpress.com/the-lost-world-of-genesis-one"
-  },
-  {
-    "id": "bdb",
-    "title": "A Hebrew and English Lexicon of the Old Testament",
-    "author": "Francis Brown, S. R. Driver and Charles A. Briggs",
-    "date": "1906",
-    "tradition": "Historical Hebrew lexicography",
-    "license": "Public domain (US, AU)",
-    "url": "https://www.blueletterbible.org/resources/lexical/bdb.cfm"
-  },
-  {
-    "id": "uw-tn",
-    "title": "Translation Notes (figures of speech, metaphors and parallelism, selected and summarised)",
-    "author": "unfoldingWord and contributors",
-    "date": "2026",
-    "tradition": "Bible translation helps (evangelical, multilingual)",
-    "license": "CC BY-SA 4.0",
-    "url": "https://www.unfoldingword.org/utn",
-    "attribution": "Derived from Translation Notes: figure tags selected, grouped and shortened by Bible Zoom. The original work by unfoldingWord is available from unfoldingword.org/utn. Licensed CC BY-SA 4.0."
-  },
-  {
-    "id": "bz-genre",
-    "title": "Bible Zoom genre table (book and section level)",
-    "author": "Bible Zoom",
-    "date": "2026",
-    "tradition": "Broad scholarly consensus on biblical genres",
-    "license": "CC BY-SA 4.0",
-    "url": "https://github.com/peter-jeans/bible-zoom-data",
-    "attribution": "Bible Zoom data, CC BY-SA 4.0."
-  },
-  {
-    "id": "kjv-strongs",
-    "title": "King James Version with Strong’s numbers (eng-kjv2006)",
-    "author": "King James translation committees; Strong’s tagging via eBible.org",
-    "date": "1611 / 2006",
-    "tradition": "English Protestant",
-    "license": "Public domain (US, AU)",
-    "url": "https://ebible.org/Scriptures/details.php?id=eng-kjv2006"
-  },
-  {
-    "id": "henry-mhcc",
-    "title": "Concise Commentary on the Whole Bible",
-    "author": "Matthew Henry",
-    "date": "1706–1721",
-    "tradition": "English Nonconformist",
-    "license": "Public domain (US, AU)",
-    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=MHCC",
-    "attribution": "Matthew Henry's Concise Commentary on the Whole Bible (public domain), from the CrossWire SWORD module MHCC (text from CCEL). The Complete Commentary is linked at Bible Hub."
-  },
-  {
-    "id": "bsb",
-    "title": "Berean Standard Bible (BSB), with its translation tables",
-    "author": "Berean Bible Translation Committee, with Bible Hub, Discovery Bible, OpenBible.com and unfoldingWord",
-    "date": "2023",
-    "tradition": "English, modern; Hebrew (WLC) and Greek base texts",
-    "license": "Public domain (dedicated 2023)",
-    "url": "https://berean.bible/terms.htm",
-    "attribution": "The Holy Bible, Berean Standard Bible, BSB, is produced in cooperation with Bible Hub, Discovery Bible, OpenBible.com and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain."
-  },
-  {
-    "id": "web-text",
-    "title": "World English Bible (eng-web)",
-    "author": "Michael Paul Johnson and contributors",
-    "date": "2020",
-    "tradition": "English ecumenical",
-    "license": "Public domain (US, AU)",
-    "url": "https://ebible.org/Scriptures/details.php?id=eng-web"
-  },
-  {
-    "id": "openbible-xref",
-    "title": "Bible cross-references (reader-voted)",
-    "author": "OpenBible.info",
-    "date": "2026",
-    "tradition": "Crowd-sourced cross-references, building on the Treasury of Scripture Knowledge",
-    "license": "CC BY 4.0",
-    "url": "https://www.openbible.info/labs/cross-references/",
-    "attribution": "Cross-reference data from OpenBible.info, CC BY 4.0."
-  },
-  {
-    "id": "openbible-geo",
-    "title": "Bible geocoding data (ancient places and identifications)",
-    "author": "OpenBible.info",
-    "date": "2026",
-    "tradition": "Historical geography; identifications scored by confidence",
-    "license": "CC BY 4.0",
-    "url": "https://github.com/openbibleinfo/Bible-Geocoding-Data",
-    "attribution": "Place data from OpenBible.info Bible Geocoding Data, CC BY 4.0."
-  },
-  {
-    "id": "theographic",
-    "title": "Theographic Bible Metadata (people, events, verses)",
-    "author": "Robert Rouse (viz.bible)",
-    "date": "2026",
-    "tradition": "Bible metadata; traditional (Ussher-style) chronology for dates",
-    "license": "CC BY-SA 4.0",
-    "url": "https://github.com/robertrouse/theographic-bible-metadata",
-    "attribution": "People and event data from Theographic Bible Metadata by Robert Rouse (viz.bible), CC BY-SA 4.0; dictionary text from Easton’s Bible Dictionary (public domain). Selected and reformatted by Bible Zoom."
-  },
-  {
-    "id": "naves",
-    "title": "Nave’s Topical Bible (structured edition)",
-    "author": "Orville J. Nave; data by Brady Stephenson (bible-data)",
-    "date": "1896; data 2025",
-    "tradition": "Topical index (19th-century Protestant)",
-    "license": "CC BY 4.0",
-    "url": "https://github.com/BradyStephenson/bible-data",
-    "attribution": "Topics from Nave’s Topical Bible (public domain), structured by Brady Stephenson’s bible-data, CC BY 4.0. Bible Zoom keeps the three strongest topics per verse."
-  },
-  {
-    "id": "bz-acrostic",
-    "title": "Bible Zoom acrostic table",
-    "author": "Bible Zoom",
-    "date": "2026",
-    "tradition": "Standard list of Hebrew alphabetic acrostics",
-    "license": "CC BY-SA 4.0",
-    "url": "https://github.com/peter-jeans/bible-zoom-data/blob/main/scripts/lib/poetry.mjs",
-    "attribution": "Acrostic table compiled by Bible Zoom."
-  },
-  {
-    "id": "bz-forms",
-    "title": "Bible Zoom form table and rules",
-    "author": "Bible Zoom",
-    "date": "2026",
-    "tradition": "Form criticism: standard passage forms; psalm types after Hermann Gunkel",
-    "license": "CC BY-SA 4.0",
-    "url": "https://github.com/peter-jeans/bible-zoom-data/blob/main/scripts/lib/form.mjs",
-    "attribution": "Forms from the Bible Zoom form table and text rules; psalm types follow Gunkel's classification, on which scholars differ."
-  },
-  {
-    "id": "stepbible-tahot",
-    "title": "TAHOT: Translators Amalgamated Hebrew OT",
-    "author": "Tyndale House Cambridge / STEPBible.org",
-    "date": "2026",
-    "tradition": "Leningrad Codex text with morphology, glosses and Masoretic ketiv/qere",
-    "license": "CC BY 4.0",
-    "url": "https://github.com/STEPBible/STEPBible-Data",
-    "attribution": "Hebrew text, glosses and grammar from STEP Bible (www.STEPBible.org), TAHOT, CC BY 4.0. Reformatted by Bible Zoom."
-  },
-  {
-    "id": "stepbible-tagnt",
-    "title": "TAGNT: Translators Amalgamated Greek NT",
-    "author": "Tyndale House Cambridge / STEPBible.org",
-    "date": "2026",
-    "tradition": "Greek New Testament with morphology, glosses and the wording of eight printed editions (NA28, NA27, Tyndale House, SBL, Westcott-Hort, Tregelles, Textus Receptus, Byzantine)",
-    "license": "CC BY 4.0",
-    "url": "https://github.com/STEPBible/STEPBible-Data",
-    "attribution": "Greek text, glosses, grammar and edition differences from STEP Bible (www.STEPBible.org), TAGNT, CC BY 4.0. Reformatted by Bible Zoom."
-  },
-  {
-    "id": "bz-world",
-    "title": "Bible Zoom nature and daily-life word lists",
-    "author": "Bible Zoom",
-    "date": "2026",
-    "tradition": "Word lists over the KJV text",
-    "license": "CC BY-SA 4.0",
-    "url": "https://github.com/peter-jeans/bible-zoom-data/blob/main/scripts/lib/world.mjs",
-    "attribution": "Nature and daily-life mentions found by Bible Zoom word lists."
-  },
-  {
-    "id": "wikimedia-commons",
-    "title": "Wikimedia Commons photographs (place, nature and object thumbnails)",
-    "author": "Individual photographers on Wikimedia Commons",
-    "date": "2026",
-    "tradition": "Illustration; not evidence for the text",
-    "license": "Per image: CC0, public domain, CC BY or CC BY-SA (credited)",
-    "url": "https://commons.wikimedia.org/",
-    "attribution": "Thumbnails from Wikimedia Commons, each credited with its author and licence. Images chosen through OpenBible.info, Wikidata and Wikipedia; they illustrate, and are not evidence."
-  },
-  {
-    "id": "gunkel-chaos",
-    "title": "Schöpfung und Chaos in Urzeit und Endzeit",
-    "author": "Hermann Gunkel",
-    "date": "1895",
-    "tradition": "Historical-critical (history of religions)",
-    "license": "Link only",
-    "url": "https://search.worldcat.org/search?q=Sch%C3%B6pfung%20und%20Chaos%20in%20Urzeit%20und%20Endzeit%20Hermann%20Gunkel"
-  },
-  {
-    "id": "gunkel-genesis",
-    "title": "Genesis (Handkommentar zum Alten Testament)",
-    "author": "Hermann Gunkel",
-    "date": "1901",
-    "tradition": "Historical-critical (form criticism)",
-    "license": "Link only",
-    "url": "https://search.worldcat.org/search?q=Genesis%20Hermann%20Gunkel"
-  },
-  {
-    "id": "kline-framework",
-    "title": "Space and Time in the Genesis Cosmogony (Perspectives on Science and Christian Faith 48)",
-    "author": "Meredith G. Kline",
-    "date": "1996",
-    "tradition": "Reformed; framework interpretation",
-    "license": "Link only",
-    "url": "https://search.worldcat.org/search?q=Space%20and%20Time%20in%20the%20Genesis%20Cosmogony%20Meredith%20G.%20Kline"
-  },
-  {
-    "id": "halton-hoffmeier",
-    "title": "Genesis: History, Fiction, or Neither? Three Views on the Bible’s Earliest Chapters (view: history)",
-    "author": "James K. Hoffmeier (in Charles Halton, ed.)",
-    "date": "2015",
-    "tradition": "Evangelical; historical reading",
-    "license": "Link only",
-    "url": "https://search.worldcat.org/search?q=Genesis%3A%20History%2C%20Fiction%2C%20or%20Neither%3F%20Three%20Views%20on%20the%20Bible%E2%80%99s%20Earliest%20Chapters%20James%20K.%20Hoffmeier"
-  },
-  {
-    "id": "halton-wenham",
-    "title": "Genesis: History, Fiction, or Neither? Three Views on the Bible’s Earliest Chapters (view: protohistory)",
-    "author": "Gordon J. Wenham (in Charles Halton, ed.)",
-    "date": "2015",
-    "tradition": "Evangelical; protohistory",
-    "license": "Link only",
-    "url": "https://search.worldcat.org/search?q=Genesis%3A%20History%2C%20Fiction%2C%20or%20Neither%3F%20Three%20Views%20on%20the%20Bible%E2%80%99s%20Earliest%20Chapters%20Gordon%20J.%20Wenham"
-  },
-  {
-    "id": "halton-sparks",
-    "title": "Genesis: History, Fiction, or Neither? Three Views on the Bible’s Earliest Chapters (view: ancient historiography)",
-    "author": "Kenton L. Sparks (in Charles Halton, ed.)",
-    "date": "2015",
-    "tradition": "Critical evangelical",
-    "license": "Link only",
-    "url": "https://search.worldcat.org/search?q=Genesis%3A%20History%2C%20Fiction%2C%20or%20Neither%3F%20Three%20Views%20on%20the%20Bible%E2%80%99s%20Earliest%20Chapters%20Kenton%20L.%20Sparks"
-  },
-  {
-    "id": "fourviews-barrick",
-    "title": "Four Views on the Historical Adam (view: young-earth creation)",
-    "author": "William D. Barrick (in Matthew Barrett and Ardel B. Caneday, eds.)",
-    "date": "2013",
-    "tradition": "Evangelical; young-earth creation",
-    "license": "Link only",
-    "url": "https://search.worldcat.org/search?q=Four%20Views%20on%20the%20Historical%20Adam%20William%20D.%20Barrick"
-  },
-  {
-    "id": "fourviews-lamoureux",
-    "title": "Four Views on the Historical Adam (view: evolutionary creation)",
-    "author": "Denis O. Lamoureux (in Matthew Barrett and Ardel B. Caneday, eds.)",
-    "date": "2013",
-    "tradition": "Evangelical; evolutionary creation",
-    "license": "Link only",
-    "url": "https://search.worldcat.org/search?q=Four%20Views%20on%20the%20Historical%20Adam%20Denis%20O.%20Lamoureux"
-  },
-  {
-    "id": "collins-adam",
-    "title": "Did Adam and Eve Really Exist? Who They Were and Why You Should Care",
-    "author": "C. John Collins",
-    "date": "2011",
-    "tradition": "Evangelical; old-earth creation",
-    "license": "Link only",
-    "url": "https://search.worldcat.org/search?q=Did%20Adam%20and%20Eve%20Really%20Exist%3F%20Who%20They%20Were%20and%20Why%20You%20Should%20Care%20C.%20John%20Collins"
-  },
-  {
-    "id": "walton-adam",
-    "title": "The Lost World of Adam and Eve: Genesis 2–3 and the Human Origins Debate",
-    "author": "John H. Walton",
-    "date": "2015",
-    "tradition": "Evangelical; archetypal reading",
-    "license": "Link only",
-    "url": "https://search.worldcat.org/search?q=The%20Lost%20World%20of%20Adam%20and%20Eve%3A%20Genesis%202%E2%80%933%20and%20the%20Human%20Origins%20Debate%20John%20H.%20Walton"
-  },
-  {
-    "id": "enns-adam",
-    "title": "The Evolution of Adam: What the Bible Does and Doesn’t Say about Human Origins",
-    "author": "Peter Enns",
-    "date": "2012",
-    "tradition": "Progressive evangelical",
-    "license": "Link only",
-    "url": "https://search.worldcat.org/search?q=The%20Evolution%20of%20Adam%3A%20What%20the%20Bible%20Does%20and%20Doesn%E2%80%99t%20Say%20about%20Human%20Origins%20Peter%20Enns"
-  },
-  {
-    "id": "swamidass-adam",
-    "title": "The Genealogical Adam and Eve: The Surprising Science of Universal Ancestry",
-    "author": "S. Joshua Swamidass",
-    "date": "2019",
-    "tradition": "Scientist; genealogical reading",
-    "license": "Link only",
-    "url": "https://search.worldcat.org/search?q=The%20Genealogical%20Adam%20and%20Eve%3A%20The%20Surprising%20Science%20of%20Universal%20Ancestry%20S.%20Joshua%20Swamidass"
-  },
-  {
-    "id": "archer-survey",
-    "title": "A Survey of Old Testament Introduction",
-    "author": "Gleason L. Archer",
-    "date": "1964",
-    "tradition": "Evangelical; Mosaic authorship",
-    "license": "Link only",
-    "url": "https://search.worldcat.org/search?q=A%20Survey%20of%20Old%20Testament%20Introduction%20Gleason%20L.%20Archer"
-  },
-  {
-    "id": "garrett-genesis",
-    "title": "Rethinking Genesis: The Sources and Authorship of the First Book of the Pentateuch",
-    "author": "Duane Garrett",
-    "date": "1991",
-    "tradition": "Evangelical; Moses using sources, later edited",
-    "license": "Link only",
-    "url": "https://search.worldcat.org/search?q=Rethinking%20Genesis%3A%20The%20Sources%20and%20Authorship%20of%20the%20First%20Book%20of%20the%20Pentateuch%20Duane%20Garrett"
-  },
-  {
-    "id": "wellhausen-prolegomena",
-    "title": "Prolegomena to the History of Israel",
-    "author": "Julius Wellhausen",
-    "date": "1878",
-    "tradition": "Historical-critical; documentary hypothesis",
-    "license": "Link only",
-    "url": "https://search.worldcat.org/search?q=Prolegomena%20to%20the%20History%20of%20Israel%20Julius%20Wellhausen"
-  },
-  {
-    "id": "baden-composition",
-    "title": "The Composition of the Pentateuch: Renewing the Documentary Hypothesis",
-    "author": "Joel S. Baden",
-    "date": "2012",
-    "tradition": "Historical-critical; neo-documentary",
-    "license": "Link only",
-    "url": "https://search.worldcat.org/search?q=The%20Composition%20of%20the%20Pentateuch%3A%20Renewing%20the%20Documentary%20Hypothesis%20Joel%20S.%20Baden"
-  },
-  {
-    "id": "vanseters-pentateuch",
-    "title": "The Pentateuch: A Social-Science Commentary",
-    "author": "John Van Seters",
-    "date": "1999",
-    "tradition": "Historical-critical; supplementary hypothesis",
-    "license": "Link only",
-    "url": "https://search.worldcat.org/search?q=The%20Pentateuch%3A%20A%20Social-Science%20Commentary%20John%20Van%20Seters"
-  },
-  {
-    "id": "rendtorff-problem",
-    "title": "The Problem of the Process of Transmission in the Pentateuch",
-    "author": "Rolf Rendtorff",
-    "date": "1977",
-    "tradition": "Historical-critical; independent blocks of tradition",
-    "license": "Link only",
-    "url": "https://search.worldcat.org/search?q=The%20Problem%20of%20the%20Process%20of%20Transmission%20in%20the%20Pentateuch%20Rolf%20Rendtorff"
-  },
-  {
-    "id": "natural-earth",
-    "title": "Natural Earth: coastlines, rivers and lakes",
-    "author": "Natural Earth contributors",
-    "date": "2026",
-    "tradition": "Physical geography of the modern world; no borders used",
-    "license": "Public domain (US, AU)",
-    "url": "https://www.naturalearthdata.com",
-    "attribution": "Made with Natural Earth."
-  },
-  {
-    "id": "easton",
-    "title": "Easton's Bible Dictionary",
-    "author": "Matthew George Easton",
-    "date": "1897",
-    "tradition": "Nineteenth-century Protestant reference work; dated in its scholarship",
-    "license": "Public domain (US, AU)",
-    "url": "https://github.com/robertrouse/theographic-bible-metadata",
-    "attribution": "Easton's Bible Dictionary (1897), public domain, text via Theographic Bible Metadata."
-  }
+ {
+  "id": "KJV",
+  "title": "King James Version",
+  "author": "King James translation committees",
+  "date": "1611",
+  "tradition": "English Protestant",
+  "license": "Public domain (US, AU)",
+  "url": "https://ebible.org/Scriptures/details.php?id=eng-kjv2006"
+ },
+ {
+  "id": "WEB",
+  "title": "World English Bible Classic",
+  "author": "Michael Paul Johnson and contributors",
+  "date": "2020",
+  "tradition": "English ecumenical",
+  "license": "Public domain (US, AU)",
+  "url": "https://ebible.org/Scriptures/details.php?id=eng-web"
+ },
+ {
+  "id": "strong",
+  "title": "Strong’s Exhaustive Concordance",
+  "author": "James Strong",
+  "date": "1890",
+  "tradition": "English Protestant reference",
+  "license": "Public domain (US, AU)",
+  "url": "https://www.blueletterbible.org/lexicon/h7225/kjv/wlc/0-1/"
+ },
+ {
+  "id": "henry",
+  "title": "Commentary on the Whole Bible",
+  "author": "Matthew Henry",
+  "date": "1706–1710",
+  "tradition": "English Nonconformist",
+  "license": "Public domain (US, AU)",
+  "url": "https://www.ccel.org/ccel/henry/mhc1.html"
+ },
+ {
+  "id": "young",
+  "title": "Studies in Genesis One",
+  "author": "Edward J. Young",
+  "date": "1964",
+  "tradition": "Reformed biblical studies",
+  "license": "Link only",
+  "url": "https://search.worldcat.org/search?q=Studies+in+Genesis+One+Edward+Young"
+ },
+ {
+  "id": "collins",
+  "title": "Genesis 1–4: A Linguistic, Literary, and Theological Commentary",
+  "author": "C. John Collins",
+  "date": "2006",
+  "tradition": "Evangelical biblical studies",
+  "license": "Link only",
+  "url": "https://books.google.com/books?vid=ISBN9780875526195"
+ },
+ {
+  "id": "enuma",
+  "title": "The Babylonian Genesis",
+  "author": "Alexander Heidel",
+  "date": "1951",
+  "tradition": "Ancient Near Eastern studies",
+  "license": "Link only",
+  "url": "https://press.uchicago.edu/ucp/books/book/chicago/B/bo5970670.html"
+ },
+ {
+  "id": "walton",
+  "title": "The Lost World of Genesis One",
+  "author": "John H. Walton",
+  "date": "2009",
+  "tradition": "Evangelical biblical studies",
+  "license": "Link only",
+  "url": "https://www.ivpress.com/the-lost-world-of-genesis-one"
+ },
+ {
+  "id": "bdb",
+  "title": "A Hebrew and English Lexicon of the Old Testament",
+  "author": "Francis Brown, S. R. Driver and Charles A. Briggs",
+  "date": "1906",
+  "tradition": "Historical Hebrew lexicography",
+  "license": "Public domain (US, AU)",
+  "url": "https://www.blueletterbible.org/resources/lexical/bdb.cfm"
+ },
+ {
+  "id": "uw-tn",
+  "title": "Translation Notes (figures of speech, metaphors and parallelism, selected and summarised)",
+  "author": "unfoldingWord and contributors",
+  "date": "2026",
+  "tradition": "Bible translation helps (evangelical, multilingual)",
+  "license": "CC BY-SA 4.0",
+  "url": "https://www.unfoldingword.org/utn",
+  "attribution": "Derived from Translation Notes: figure tags selected, grouped and shortened by Bible Zoom. The original work by unfoldingWord is available from unfoldingword.org/utn. Licensed CC BY-SA 4.0."
+ },
+ {
+  "id": "bz-genre",
+  "title": "Bible Zoom genre table (book and section level)",
+  "author": "Bible Zoom",
+  "date": "2026",
+  "tradition": "Broad scholarly consensus on biblical genres",
+  "license": "CC BY-SA 4.0",
+  "url": "https://github.com/peter-jeans/bible-zoom-data",
+  "attribution": "Bible Zoom data, CC BY-SA 4.0."
+ },
+ {
+  "id": "kjv-strongs",
+  "title": "King James Version with Strong’s numbers (eng-kjv2006)",
+  "author": "King James translation committees; Strong’s tagging via eBible.org",
+  "date": "1611 / 2006",
+  "tradition": "English Protestant",
+  "license": "Public domain (US, AU)",
+  "url": "https://ebible.org/Scriptures/details.php?id=eng-kjv2006"
+ },
+ {
+  "id": "henry-mhcc",
+  "title": "Concise Commentary on the Whole Bible",
+  "author": "Matthew Henry",
+  "date": "1706–1721",
+  "tradition": "English Nonconformist",
+  "license": "Public domain (US, AU)",
+  "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=MHCC",
+  "attribution": "Matthew Henry's Concise Commentary on the Whole Bible (public domain), from the CrossWire SWORD module MHCC (text from CCEL). The Complete Commentary is linked at Bible Hub."
+ },
+ {
+  "id": "bsb",
+  "title": "Berean Standard Bible (BSB), with its translation tables",
+  "author": "Berean Bible Translation Committee, with Bible Hub, Discovery Bible, OpenBible.com and unfoldingWord",
+  "date": "2023",
+  "tradition": "English, modern; Hebrew (WLC) and Greek base texts",
+  "license": "Public domain (dedicated 2023)",
+  "url": "https://berean.bible/terms.htm",
+  "attribution": "The Holy Bible, Berean Standard Bible, BSB, is produced in cooperation with Bible Hub, Discovery Bible, OpenBible.com and the Berean Bible Translation Committee. This text of God's Word has been dedicated to the public domain."
+ },
+ {
+  "id": "web-text",
+  "title": "World English Bible (eng-web)",
+  "author": "Michael Paul Johnson and contributors",
+  "date": "2020",
+  "tradition": "English ecumenical",
+  "license": "Public domain (US, AU)",
+  "url": "https://ebible.org/Scriptures/details.php?id=eng-web"
+ },
+ {
+  "id": "openbible-xref",
+  "title": "Bible cross-references (reader-voted)",
+  "author": "OpenBible.info",
+  "date": "2026",
+  "tradition": "Crowd-sourced cross-references, building on the Treasury of Scripture Knowledge",
+  "license": "CC BY 4.0",
+  "url": "https://www.openbible.info/labs/cross-references/",
+  "attribution": "Cross-reference data from OpenBible.info, CC BY 4.0."
+ },
+ {
+  "id": "openbible-geo",
+  "title": "Bible geocoding data (ancient places and identifications)",
+  "author": "OpenBible.info",
+  "date": "2026",
+  "tradition": "Historical geography; identifications scored by confidence",
+  "license": "CC BY 4.0",
+  "url": "https://github.com/openbibleinfo/Bible-Geocoding-Data",
+  "attribution": "Place data from OpenBible.info Bible Geocoding Data, CC BY 4.0."
+ },
+ {
+  "id": "theographic",
+  "title": "Theographic Bible Metadata (people, events, verses)",
+  "author": "Robert Rouse (viz.bible)",
+  "date": "2026",
+  "tradition": "Bible metadata; traditional (Ussher-style) chronology for dates",
+  "license": "CC BY-SA 4.0",
+  "url": "https://github.com/robertrouse/theographic-bible-metadata",
+  "attribution": "People and event data from Theographic Bible Metadata by Robert Rouse (viz.bible), CC BY-SA 4.0; dictionary text from Easton’s Bible Dictionary (public domain). Selected and reformatted by Bible Zoom."
+ },
+ {
+  "id": "naves",
+  "title": "Nave’s Topical Bible (structured edition)",
+  "author": "Orville J. Nave; data by Brady Stephenson (bible-data)",
+  "date": "1896; data 2025",
+  "tradition": "Topical index (19th-century Protestant)",
+  "license": "CC BY 4.0",
+  "url": "https://github.com/BradyStephenson/bible-data",
+  "attribution": "Topics from Nave’s Topical Bible (public domain), structured by Brady Stephenson’s bible-data, CC BY 4.0. Bible Zoom keeps the three strongest topics per verse."
+ },
+ {
+  "id": "bz-acrostic",
+  "title": "Bible Zoom acrostic table",
+  "author": "Bible Zoom",
+  "date": "2026",
+  "tradition": "Standard list of Hebrew alphabetic acrostics",
+  "license": "CC BY-SA 4.0",
+  "url": "https://github.com/peter-jeans/bible-zoom-data/blob/main/scripts/lib/poetry.mjs",
+  "attribution": "Acrostic table compiled by Bible Zoom."
+ },
+ {
+  "id": "bz-forms",
+  "title": "Bible Zoom form table and rules",
+  "author": "Bible Zoom",
+  "date": "2026",
+  "tradition": "Form criticism: standard passage forms; psalm types after Hermann Gunkel",
+  "license": "CC BY-SA 4.0",
+  "url": "https://github.com/peter-jeans/bible-zoom-data/blob/main/scripts/lib/form.mjs",
+  "attribution": "Forms from the Bible Zoom form table and text rules; psalm types follow Gunkel's classification, on which scholars differ."
+ },
+ {
+  "id": "stepbible-tahot",
+  "title": "TAHOT: Translators Amalgamated Hebrew OT",
+  "author": "Tyndale House Cambridge / STEPBible.org",
+  "date": "2026",
+  "tradition": "Leningrad Codex text with morphology, glosses and Masoretic ketiv/qere",
+  "license": "CC BY 4.0",
+  "url": "https://github.com/STEPBible/STEPBible-Data",
+  "attribution": "Hebrew text, glosses and grammar from STEP Bible (www.STEPBible.org), TAHOT, CC BY 4.0. Reformatted by Bible Zoom."
+ },
+ {
+  "id": "stepbible-tagnt",
+  "title": "TAGNT: Translators Amalgamated Greek NT",
+  "author": "Tyndale House Cambridge / STEPBible.org",
+  "date": "2026",
+  "tradition": "Greek New Testament with morphology, glosses and the wording of eight printed editions (NA28, NA27, Tyndale House, SBL, Westcott-Hort, Tregelles, Textus Receptus, Byzantine)",
+  "license": "CC BY 4.0",
+  "url": "https://github.com/STEPBible/STEPBible-Data",
+  "attribution": "Greek text, glosses, grammar and edition differences from STEP Bible (www.STEPBible.org), TAGNT, CC BY 4.0. Reformatted by Bible Zoom."
+ },
+ {
+  "id": "bz-world",
+  "title": "Bible Zoom nature and daily-life word lists",
+  "author": "Bible Zoom",
+  "date": "2026",
+  "tradition": "Word lists over the KJV text",
+  "license": "CC BY-SA 4.0",
+  "url": "https://github.com/peter-jeans/bible-zoom-data/blob/main/scripts/lib/world.mjs",
+  "attribution": "Nature and daily-life mentions found by Bible Zoom word lists."
+ },
+ {
+  "id": "wikimedia-commons",
+  "title": "Wikimedia Commons photographs (place, nature and object thumbnails)",
+  "author": "Individual photographers on Wikimedia Commons",
+  "date": "2026",
+  "tradition": "Illustration; not evidence for the text",
+  "license": "Per image: CC0, public domain, CC BY or CC BY-SA (credited)",
+  "url": "https://commons.wikimedia.org/",
+  "attribution": "Thumbnails from Wikimedia Commons, each credited with its author and licence. Images chosen through OpenBible.info, Wikidata and Wikipedia; they illustrate, and are not evidence."
+ },
+ {
+  "id": "gunkel-chaos",
+  "title": "Schöpfung und Chaos in Urzeit und Endzeit",
+  "author": "Hermann Gunkel",
+  "date": "1895",
+  "tradition": "Historical-critical (history of religions)",
+  "license": "Link only",
+  "url": "https://search.worldcat.org/search?q=Sch%C3%B6pfung%20und%20Chaos%20in%20Urzeit%20und%20Endzeit%20Hermann%20Gunkel"
+ },
+ {
+  "id": "gunkel-genesis",
+  "title": "Genesis (Handkommentar zum Alten Testament)",
+  "author": "Hermann Gunkel",
+  "date": "1901",
+  "tradition": "Historical-critical (form criticism)",
+  "license": "Link only",
+  "url": "https://search.worldcat.org/search?q=Genesis%20Hermann%20Gunkel"
+ },
+ {
+  "id": "kline-framework",
+  "title": "Space and Time in the Genesis Cosmogony (Perspectives on Science and Christian Faith 48)",
+  "author": "Meredith G. Kline",
+  "date": "1996",
+  "tradition": "Reformed; framework interpretation",
+  "license": "Link only",
+  "url": "https://search.worldcat.org/search?q=Space%20and%20Time%20in%20the%20Genesis%20Cosmogony%20Meredith%20G.%20Kline"
+ },
+ {
+  "id": "halton-hoffmeier",
+  "title": "Genesis: History, Fiction, or Neither? Three Views on the Bible’s Earliest Chapters (view: history)",
+  "author": "James K. Hoffmeier (in Charles Halton, ed.)",
+  "date": "2015",
+  "tradition": "Evangelical; historical reading",
+  "license": "Link only",
+  "url": "https://search.worldcat.org/search?q=Genesis%3A%20History%2C%20Fiction%2C%20or%20Neither%3F%20Three%20Views%20on%20the%20Bible%E2%80%99s%20Earliest%20Chapters%20James%20K.%20Hoffmeier"
+ },
+ {
+  "id": "halton-wenham",
+  "title": "Genesis: History, Fiction, or Neither? Three Views on the Bible’s Earliest Chapters (view: protohistory)",
+  "author": "Gordon J. Wenham (in Charles Halton, ed.)",
+  "date": "2015",
+  "tradition": "Evangelical; protohistory",
+  "license": "Link only",
+  "url": "https://search.worldcat.org/search?q=Genesis%3A%20History%2C%20Fiction%2C%20or%20Neither%3F%20Three%20Views%20on%20the%20Bible%E2%80%99s%20Earliest%20Chapters%20Gordon%20J.%20Wenham"
+ },
+ {
+  "id": "halton-sparks",
+  "title": "Genesis: History, Fiction, or Neither? Three Views on the Bible’s Earliest Chapters (view: ancient historiography)",
+  "author": "Kenton L. Sparks (in Charles Halton, ed.)",
+  "date": "2015",
+  "tradition": "Critical evangelical",
+  "license": "Link only",
+  "url": "https://search.worldcat.org/search?q=Genesis%3A%20History%2C%20Fiction%2C%20or%20Neither%3F%20Three%20Views%20on%20the%20Bible%E2%80%99s%20Earliest%20Chapters%20Kenton%20L.%20Sparks"
+ },
+ {
+  "id": "fourviews-barrick",
+  "title": "Four Views on the Historical Adam (view: young-earth creation)",
+  "author": "William D. Barrick (in Matthew Barrett and Ardel B. Caneday, eds.)",
+  "date": "2013",
+  "tradition": "Evangelical; young-earth creation",
+  "license": "Link only",
+  "url": "https://search.worldcat.org/search?q=Four%20Views%20on%20the%20Historical%20Adam%20William%20D.%20Barrick"
+ },
+ {
+  "id": "fourviews-lamoureux",
+  "title": "Four Views on the Historical Adam (view: evolutionary creation)",
+  "author": "Denis O. Lamoureux (in Matthew Barrett and Ardel B. Caneday, eds.)",
+  "date": "2013",
+  "tradition": "Evangelical; evolutionary creation",
+  "license": "Link only",
+  "url": "https://search.worldcat.org/search?q=Four%20Views%20on%20the%20Historical%20Adam%20Denis%20O.%20Lamoureux"
+ },
+ {
+  "id": "collins-adam",
+  "title": "Did Adam and Eve Really Exist? Who They Were and Why You Should Care",
+  "author": "C. John Collins",
+  "date": "2011",
+  "tradition": "Evangelical; old-earth creation",
+  "license": "Link only",
+  "url": "https://search.worldcat.org/search?q=Did%20Adam%20and%20Eve%20Really%20Exist%3F%20Who%20They%20Were%20and%20Why%20You%20Should%20Care%20C.%20John%20Collins"
+ },
+ {
+  "id": "walton-adam",
+  "title": "The Lost World of Adam and Eve: Genesis 2–3 and the Human Origins Debate",
+  "author": "John H. Walton",
+  "date": "2015",
+  "tradition": "Evangelical; archetypal reading",
+  "license": "Link only",
+  "url": "https://search.worldcat.org/search?q=The%20Lost%20World%20of%20Adam%20and%20Eve%3A%20Genesis%202%E2%80%933%20and%20the%20Human%20Origins%20Debate%20John%20H.%20Walton"
+ },
+ {
+  "id": "enns-adam",
+  "title": "The Evolution of Adam: What the Bible Does and Doesn’t Say about Human Origins",
+  "author": "Peter Enns",
+  "date": "2012",
+  "tradition": "Progressive evangelical",
+  "license": "Link only",
+  "url": "https://search.worldcat.org/search?q=The%20Evolution%20of%20Adam%3A%20What%20the%20Bible%20Does%20and%20Doesn%E2%80%99t%20Say%20about%20Human%20Origins%20Peter%20Enns"
+ },
+ {
+  "id": "swamidass-adam",
+  "title": "The Genealogical Adam and Eve: The Surprising Science of Universal Ancestry",
+  "author": "S. Joshua Swamidass",
+  "date": "2019",
+  "tradition": "Scientist; genealogical reading",
+  "license": "Link only",
+  "url": "https://search.worldcat.org/search?q=The%20Genealogical%20Adam%20and%20Eve%3A%20The%20Surprising%20Science%20of%20Universal%20Ancestry%20S.%20Joshua%20Swamidass"
+ },
+ {
+  "id": "archer-survey",
+  "title": "A Survey of Old Testament Introduction",
+  "author": "Gleason L. Archer",
+  "date": "1964",
+  "tradition": "Evangelical; Mosaic authorship",
+  "license": "Link only",
+  "url": "https://search.worldcat.org/search?q=A%20Survey%20of%20Old%20Testament%20Introduction%20Gleason%20L.%20Archer"
+ },
+ {
+  "id": "garrett-genesis",
+  "title": "Rethinking Genesis: The Sources and Authorship of the First Book of the Pentateuch",
+  "author": "Duane Garrett",
+  "date": "1991",
+  "tradition": "Evangelical; Moses using sources, later edited",
+  "license": "Link only",
+  "url": "https://search.worldcat.org/search?q=Rethinking%20Genesis%3A%20The%20Sources%20and%20Authorship%20of%20the%20First%20Book%20of%20the%20Pentateuch%20Duane%20Garrett"
+ },
+ {
+  "id": "wellhausen-prolegomena",
+  "title": "Prolegomena to the History of Israel",
+  "author": "Julius Wellhausen",
+  "date": "1878",
+  "tradition": "Historical-critical; documentary hypothesis",
+  "license": "Link only",
+  "url": "https://search.worldcat.org/search?q=Prolegomena%20to%20the%20History%20of%20Israel%20Julius%20Wellhausen"
+ },
+ {
+  "id": "baden-composition",
+  "title": "The Composition of the Pentateuch: Renewing the Documentary Hypothesis",
+  "author": "Joel S. Baden",
+  "date": "2012",
+  "tradition": "Historical-critical; neo-documentary",
+  "license": "Link only",
+  "url": "https://search.worldcat.org/search?q=The%20Composition%20of%20the%20Pentateuch%3A%20Renewing%20the%20Documentary%20Hypothesis%20Joel%20S.%20Baden"
+ },
+ {
+  "id": "vanseters-pentateuch",
+  "title": "The Pentateuch: A Social-Science Commentary",
+  "author": "John Van Seters",
+  "date": "1999",
+  "tradition": "Historical-critical; supplementary hypothesis",
+  "license": "Link only",
+  "url": "https://search.worldcat.org/search?q=The%20Pentateuch%3A%20A%20Social-Science%20Commentary%20John%20Van%20Seters"
+ },
+ {
+  "id": "rendtorff-problem",
+  "title": "The Problem of the Process of Transmission in the Pentateuch",
+  "author": "Rolf Rendtorff",
+  "date": "1977",
+  "tradition": "Historical-critical; independent blocks of tradition",
+  "license": "Link only",
+  "url": "https://search.worldcat.org/search?q=The%20Problem%20of%20the%20Process%20of%20Transmission%20in%20the%20Pentateuch%20Rolf%20Rendtorff"
+ },
+ {
+  "id": "natural-earth",
+  "title": "Natural Earth: coastlines, rivers and lakes",
+  "author": "Natural Earth contributors",
+  "date": "2026",
+  "tradition": "Physical geography of the modern world; no borders used",
+  "license": "Public domain (US, AU)",
+  "url": "https://www.naturalearthdata.com",
+  "attribution": "Made with Natural Earth."
+ },
+ {
+  "id": "easton",
+  "title": "Easton's Bible Dictionary",
+  "author": "Matthew George Easton",
+  "date": "1897",
+  "tradition": "Nineteenth-century Protestant reference work; dated in its scholarship",
+  "license": "Public domain (US, AU)",
+  "url": "https://github.com/robertrouse/theographic-bible-metadata",
+  "attribution": "Easton's Bible Dictionary (1897), public domain, text via Theographic Bible Metadata."
+ },
+ {
+  "id": "augustine-ep102",
+  "title": "Letter 102, question 6 (on Jonah)",
+  "author": "Augustine of Hippo",
+  "date": "c. 409",
+  "tradition": "Early Church",
+  "license": "Link only",
+  "url": "https://bkv.unifr.ch/works/cpl-262-1/versions/letters-of-st-augustin/divisions/713"
+ },
+ {
+  "id": "miles-1975",
+  "title": "Laughing at the Bible: Jonah as Parody (Jewish Quarterly Review 65)",
+  "author": "John A. Miles",
+  "date": "1975",
+  "tradition": "Literary and historical-critical biblical studies",
+  "license": "Link only",
+  "url": "https://search.worldcat.org/search?q=Laughing+at+the+Bible+Jonah+as+Parody"
+ },
+ {
+  "id": "karo-sa-622",
+  "title": "Shulchan Arukh, Orach Chayim 622:2 (Jonah read on Yom Kippur)",
+  "author": "Joseph Karo",
+  "date": "1565",
+  "tradition": "Rabbinic Judaism",
+  "license": "Link only",
+  "url": "https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.622.2"
+ }
 ]
