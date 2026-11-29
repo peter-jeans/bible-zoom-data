@@ -1,0 +1,668 @@
+{
+ "schema": "bible-zoom-reading-profile/1",
+ "about": "The reading-approach survey (spec v0.43-v0.45; SCOPE-hermeneutics.md parts 2-3). Approach profiles match the approach cards. Results are worked out on the reader's device; nothing is sent.",
+ "axes": [
+  {
+   "id": "A",
+   "label": "Where meaning is found",
+   "low": "in what it says to readers now",
+   "high": "in what the author meant then"
+  },
+  {
+   "id": "B",
+   "label": "The place of tradition",
+   "low": "Scripture on its own",
+   "high": "within the Church's tradition"
+  },
+  {
+   "id": "C",
+   "label": "How the text came to be",
+   "low": "read as received",
+   "high": "sources studied critically"
+  },
+  {
+   "id": "D",
+   "label": "A centre",
+   "low": "each book on its own terms",
+   "high": "one story with a centre"
+  },
+  {
+   "id": "E",
+   "label": "Layers of meaning",
+   "low": "one plain sense",
+   "high": "several senses"
+  },
+  {
+   "id": "F",
+   "label": "Ethics over time",
+   "low": "the commands as given",
+   "high": "a direction beyond them"
+  },
+  {
+   "id": "H",
+   "label": "Words attributed to God",
+   "low": "God's own words, as written",
+   "high": "human testimony, to be tested"
+  }
+ ],
+ "approaches": [
+  {
+   "id": "impression",
+   "label": "Reading by impression",
+   "profile": [
+    -2,
+    -1,
+    -2,
+    0,
+    0,
+    0,
+    -2
+   ],
+   "summary": "Reading a verse for what it seems to say to me, today, without first asking about its setting.",
+   "card_id": "approach-impression"
+  },
+  {
+   "id": "grammatical-historical",
+   "label": "Grammatical-historical",
+   "profile": [
+    2,
+    -1,
+    -1,
+    1,
+    -2,
+    -1,
+    -2
+   ],
+   "summary": "A text means what its human author meant to its first readers, found through language, grammar and history.",
+   "card_id": "approach-grammatical-historical"
+  },
+  {
+   "id": "historical-critical",
+   "label": "Historical-critical",
+   "profile": [
+    2,
+    -2,
+    2,
+    -2,
+    -2,
+    0,
+    2
+   ],
+   "summary": "The Bible read as ancient documents: how each text came to be, and what it meant in its own time.",
+   "card_id": "approach-historical-critical"
+  },
+  {
+   "id": "canonical",
+   "label": "Canonical",
+   "profile": [
+    0,
+    0,
+    0,
+    2,
+    -1,
+    0,
+    -1
+   ],
+   "summary": "Each text read in its final form, within the whole collection of Scripture as the community received it.",
+   "card_id": "approach-canonical"
+  },
+  {
+   "id": "christ-centred",
+   "label": "Christ-centred (redemptive-historical)",
+   "profile": [
+    1,
+    0,
+    -1,
+    2,
+    0,
+    0,
+    -2
+   ],
+   "summary": "The whole Bible as one unfolding story of redemption that leads to and centres on Christ.",
+   "card_id": "approach-christ-centred"
+  },
+  {
+   "id": "four-senses",
+   "label": "The four senses",
+   "profile": [
+    0,
+    2,
+    -2,
+    2,
+    2,
+    0,
+    -1
+   ],
+   "summary": "A literal sense and three spiritual senses: about Christ and the Church, how to live, and our final hope.",
+   "card_id": "approach-four-senses"
+  },
+  {
+   "id": "jewish",
+   "label": "Rabbinic and Jewish",
+   "profile": [
+    0,
+    2,
+    -1,
+    1,
+    2,
+    0,
+    0
+   ],
+   "summary": "Scripture read with the Oral Torah and the rabbis, from the plain sense to deeper senses.",
+   "card_id": "approach-jewish"
+  },
+  {
+   "id": "catholic",
+   "label": "Catholic",
+   "profile": [
+    1,
+    2,
+    1,
+    2,
+    1,
+    0,
+    -1
+   ],
+   "summary": "Scripture read with Tradition and the Church's teaching, attending to the writers' intent and the unity of Scripture.",
+   "card_id": "approach-catholic"
+  },
+  {
+   "id": "orthodox",
+   "label": "Orthodox",
+   "profile": [
+    0,
+    2,
+    -1,
+    2,
+    1,
+    0,
+    -1
+   ],
+   "summary": "Scripture read within the Church's living tradition, with the Fathers and the liturgy, as a path to communion with God.",
+   "card_id": "approach-orthodox"
+  },
+  {
+   "id": "law-and-gospel",
+   "label": "Law and gospel (Lutheran)",
+   "profile": [
+    1,
+    -1,
+    -1,
+    2,
+    -1,
+    -1,
+    -2
+   ],
+   "summary": "Every passage heard as law (God's demand) or gospel (God's promise in Christ).",
+   "card_id": "approach-law-and-gospel"
+  },
+  {
+   "id": "covenantal",
+   "label": "Covenantal",
+   "profile": [
+    1,
+    -1,
+    -1,
+    2,
+    -1,
+    -1,
+    -2
+   ],
+   "summary": "The Bible read through the covenants God makes, ending in the new covenant in Christ.",
+   "card_id": "approach-covenantal"
+  },
+  {
+   "id": "dispensational",
+   "label": "Dispensational",
+   "profile": [
+    2,
+    -1,
+    -2,
+    1,
+    -2,
+    -1,
+    -2
+   ],
+   "summary": "Scripture read consistently literally, keeping God's purposes for Israel and the Church distinct.",
+   "card_id": "approach-dispensational"
+  },
+  {
+   "id": "narrative",
+   "label": "Narrative and literary",
+   "profile": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "summary": "The Bible read as literature: plot, character, dialogue and form carry its meaning.",
+   "card_id": "approach-narrative"
+  },
+  {
+   "id": "trajectory",
+   "label": "Trajectory (redemptive movement)",
+   "profile": [
+    1,
+    -1,
+    0,
+    1,
+    -1,
+    2,
+    -1
+   ],
+   "summary": "Some texts move beyond their culture, and readers follow that direction.",
+   "card_id": "approach-trajectory"
+  },
+  {
+   "id": "liberation",
+   "label": "Liberation and feminist",
+   "profile": [
+    -1,
+    0,
+    1,
+    0,
+    0,
+    2,
+    1
+   ],
+   "summary": "The Bible read from the side of the poor, of women and of the oppressed.",
+   "card_id": "approach-liberation"
+  },
+  {
+   "id": "christ-as-criterion",
+   "label": "Christ as criterion (cruciform)",
+   "profile": [
+    1,
+    -1,
+    2,
+    2,
+    0,
+    2,
+    2
+   ],
+   "summary": "Scripture as an inspired but human witness, with the God revealed in Jesus as the test for every portrait of God.",
+   "card_id": "approach-christ-as-criterion"
+  }
+ ],
+ "core": [
+  {
+   "id": "q1",
+   "axis": "A",
+   "ref": "JER 29:11",
+   "question": "“I know the plans I have for you.” How do you read it?",
+   "answers": [
+    {
+     "text": "It is God's promise to me personally, for my future.",
+     "score": -2
+    },
+    {
+     "text": "It speaks to God's people in every age, as the Church has always read it.",
+     "score": 0
+    },
+    {
+     "text": "I first ask what it meant to the exiles in Babylon, then what it might mean for me.",
+     "score": 1
+    },
+    {
+     "text": "It was a promise to those exiles; applying it to me personally misreads it.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "axis": "B",
+   "ref": "JHN 6:53",
+   "question": "“Unless you eat the flesh of the Son of Man.” Where do you go to understand it?",
+   "answers": [
+    {
+     "text": "The passage itself; later Church teaching doesn't settle it.",
+     "score": -2
+    },
+    {
+     "text": "The passage, checked against how Christians have read it through history.",
+     "score": 0
+    },
+    {
+     "text": "The early Church writers and the liturgy.",
+     "score": 1
+    },
+    {
+     "text": "The Church's teaching on the Eucharist, which guards its meaning.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "axis": "C",
+   "ref": "GEN 2:4",
+   "question": "Genesis 1 and 2 tell creation in a different order. Why?",
+   "answers": [
+    {
+     "text": "They fit together: chapter 2 zooms in on day six.",
+     "score": -2
+    },
+    {
+     "text": "One author gives two complementary portraits on purpose.",
+     "score": -1
+    },
+    {
+     "text": "However they came about, I read the final text as it stands.",
+     "score": 0
+    },
+    {
+     "text": "They are two older sources placed side by side.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "axis": "D",
+   "ref": "PSA 22:1",
+   "question": "“My God, my God, why have you forsaken me?” What is Psalm 22 about?",
+   "answers": [
+    {
+     "text": "David's lament; its meaning lies in its own setting.",
+     "score": -2
+    },
+    {
+     "text": "Israel's prayer, read alongside the rest of Scripture.",
+     "score": 0
+    },
+    {
+     "text": "A lament Jesus took up on the cross, so it gains a fuller meaning.",
+     "score": 1
+    },
+    {
+     "text": "Ultimately Christ: the whole Old Testament points to him.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "axis": "E",
+   "ref": "SNG 1:2",
+   "question": "The Song of Songs. What is it?",
+   "answers": [
+    {
+     "text": "A love poem about human love and desire.",
+     "score": -2
+    },
+    {
+     "text": "About human love, which also reflects God's love.",
+     "score": 0
+    },
+    {
+     "text": "An allegory of God and Israel, or Christ and the Church.",
+     "score": 1
+    },
+    {
+     "text": "Several levels at once: human love, the soul and God, the end of all things.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "axis": "F",
+   "ref": "EPH 6:5",
+   "question": "“Slaves, obey your masters.” What do you do with it today?",
+   "answers": [
+    {
+     "text": "Its instruction stands as written for the relationships it describes.",
+     "score": -2
+    },
+    {
+     "text": "It teaches faithful work under authority, for example as an employee.",
+     "score": -1
+    },
+    {
+     "text": "Paul's principle stays; the gospel undermined slavery from within.",
+     "score": 1
+    },
+    {
+     "text": "The gospel's own direction leads beyond it, and we follow that direction.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "axis": "H",
+   "ref": "DEU 20:16",
+   "question": "“Leave alive nothing that breathes.” How do you read it?",
+   "answers": [
+    {
+     "text": "God commanded it, and God's command made it just.",
+     "score": -2
+    },
+    {
+     "text": "It is ancient war language for decisive victory, not literal extermination.",
+     "score": -1
+    },
+    {
+     "text": "Its real meaning is spiritual: the enemies are our own sins.",
+     "score": 0
+    },
+    {
+     "text": "It shows how Israel understood God then; Jesus shows us what God is really like.",
+     "score": 2
+    }
+   ]
+  }
+ ],
+ "repeats": [
+  {
+   "id": "r1",
+   "axis": "A",
+   "ref": "JOS 1:9",
+   "question": "“The LORD your God is with you wherever you go.” Who is it for?",
+   "answers": [
+    {
+     "text": "A promise to me.",
+     "score": -2
+    },
+    {
+     "text": "To Joshua, and through him to God's people.",
+     "score": 0
+    },
+    {
+     "text": "To Joshua at that moment.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "axis": "C",
+   "ref": "DAN 11:2",
+   "question": "Daniel 11's detailed predictions of Greek kings. When was it written?",
+   "answers": [
+    {
+     "text": "Foretold centuries ahead.",
+     "score": -2
+    },
+    {
+     "text": "It may combine prophecy and later shaping.",
+     "score": 0
+    },
+    {
+     "text": "During the events themselves, about 165 BC.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "axis": "E",
+   "ref": "DEU 25:4",
+   "question": "“Do not muzzle the ox”, which Paul applies to paying ministers. What is it about?",
+   "answers": [
+    {
+     "text": "Oxen only.",
+     "score": -2
+    },
+    {
+     "text": "Oxen, and Paul draws a principle from it.",
+     "score": 0
+    },
+    {
+     "text": "Its deeper meaning is about workers, as Paul says.",
+     "score": 2
+    }
+   ]
+  }
+ ],
+ "tiebreakers": [
+  {
+   "pair": [
+    "catholic",
+    "orthodox"
+   ],
+   "ref": null,
+   "question": "Who settles a disputed reading of Scripture?",
+   "answers": [
+    {
+     "text": "The Pope and the bishops in communion with him.",
+     "approach": "catholic"
+    },
+    {
+     "text": "The councils and the shared mind of the Fathers.",
+     "approach": "orthodox"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "covenantal",
+    "dispensational"
+   ],
+   "ref": "ROM 11:26",
+   "question": "“All Israel will be saved.” Who is Israel here?",
+   "answers": [
+    {
+     "text": "The Church is the Israel of God.",
+     "approach": "covenantal"
+    },
+    {
+     "text": "National Israel has a distinct future in God's plan.",
+     "approach": "dispensational"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "covenantal",
+    "law-and-gospel"
+   ],
+   "ref": "MAT 5:48",
+   "question": "“Be perfect, as your heavenly Father is perfect.” What is it for?",
+   "answers": [
+    {
+     "text": "A command that shows I can't, and drives me to Christ.",
+     "approach": "law-and-gospel"
+    },
+    {
+     "text": "The shape of life for those already saved by grace.",
+     "approach": "covenantal"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "canonical",
+    "christ-centred"
+   ],
+   "ref": "ISA 7:14",
+   "question": "The sign of the child. What did it mean?",
+   "answers": [
+    {
+     "text": "It was always about Christ.",
+     "approach": "christ-centred"
+    },
+    {
+     "text": "Isaiah's meaning and Matthew's both belong; the canon holds them together.",
+     "approach": "canonical"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "canonical",
+    "grammatical-historical"
+   ],
+   "ref": "ISA 7:14",
+   "question": "The sign of the child. What did it mean?",
+   "answers": [
+    {
+     "text": "A sign in King Ahaz's day, which Matthew applies to Jesus.",
+     "approach": "grammatical-historical"
+    },
+    {
+     "text": "Isaiah's meaning and Matthew's both belong; the canon holds them together.",
+     "approach": "canonical"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "christ-centred",
+    "grammatical-historical"
+   ],
+   "ref": "ISA 7:14",
+   "question": "The sign of the child. What did it mean?",
+   "answers": [
+    {
+     "text": "A sign in King Ahaz's day, which Matthew applies to Jesus.",
+     "approach": "grammatical-historical"
+    },
+    {
+     "text": "It was always about Christ.",
+     "approach": "christ-centred"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "historical-critical",
+    "narrative"
+   ],
+   "ref": "JON 1:17",
+   "question": "Jonah and the great fish. What matters first?",
+   "answers": [
+    {
+     "text": "Whether and when it happened.",
+     "approach": "historical-critical"
+    },
+    {
+     "text": "A story told with irony about a reluctant prophet and a merciful God.",
+     "approach": "narrative"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "christ-as-criterion",
+    "trajectory"
+   ],
+   "ref": "1SA 15:3",
+   "question": "“Kill both man and woman, child and infant.” What do you do with it?",
+   "answers": [
+    {
+     "text": "It reflects Israel's understanding of God; Jesus shows what God is really like.",
+     "approach": "christ-as-criterion"
+    },
+    {
+     "text": "It was a step in a long movement that later Scripture carries beyond.",
+     "approach": "trajectory"
+    }
+   ]
+  }
+ ]
+}
