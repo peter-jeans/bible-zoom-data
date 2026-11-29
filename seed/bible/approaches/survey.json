@@ -410,19 +410,23 @@
    "answers": [
     {
      "text": "It is God's promise to me personally, for my future.",
-     "score": -2
+     "score": -2,
+     "more": "Reading a verse as God speaking directly to you now. Common in personal devotion, and the way this verse often appears on cards and posters."
     },
     {
      "text": "It speaks to God's people in every age, as the Church has always read it.",
-     "score": 0
+     "score": 0,
+     "more": "The promise belongs to God's people as a whole, so it reaches you as part of that people. This is how the verse has often been used in the Church's preaching and worship."
     },
     {
      "text": "I first ask what it meant to the exiles in Babylon, then what it might mean for me.",
-     "score": 1
+     "score": 1,
+     "more": "First the original setting (Jeremiah wrote to Jews exiled in Babylon, Jeremiah 29:1–10), then a careful step to today. Typical of evangelical study Bibles and many preachers."
     },
     {
      "text": "It was a promise to those exiles; applying it to me personally misreads it.",
-     "score": 2
+     "score": 2,
+     "more": "The verse was addressed to a particular community about a 70-year exile; it is not a promise to individuals today. Common among biblical scholars."
     }
    ]
   },
@@ -434,19 +438,23 @@
    "answers": [
     {
      "text": "I go with my reading of Scripture; tradition can be wrong.",
-     "score": -2
+     "score": -2,
+     "more": "Scripture alone is the final authority, and every tradition must be tested by it. Typical of many Protestant, especially evangelical and Baptist, readers."
     },
     {
      "text": "I take the long consensus seriously and check my reading again, but Scripture has the last word.",
-     "score": 0
+     "score": 0,
+     "more": "Tradition is a trusted guide but not infallible: the Reformers' 'Scripture first, read with the Church'. Common among Anglican, Lutheran and Reformed readers."
     },
     {
      "text": "I trust the consensus: the Spirit has guided the Church's reading over time.",
-     "score": 1
+     "score": 1,
+     "more": "What most Christians have read in Scripture through the centuries is itself a sign of the Spirit's guidance. Close to Orthodox thinking on the shared mind of the Church."
     },
     {
      "text": "I follow the Church's teaching, which guards the meaning of Scripture.",
-     "score": 2
+     "score": 2,
+     "more": "The Church's teaching office interprets Scripture authoritatively, so it can't be set against Scripture. The Catholic view (Scripture, Tradition and the teaching office together)."
     }
    ]
   },
@@ -458,19 +466,23 @@
    "answers": [
     {
      "text": "They fit together: chapter 2 zooms in on day six.",
-     "score": -2
+     "score": -2,
+     "more": "Genesis 2 is not a second creation story but a closer look at the making of humans on day six, so there is no contradiction. A common harmonising reading."
     },
     {
      "text": "One author gives two complementary portraits on purpose.",
-     "score": -1
+     "score": -1,
+     "more": "A single author deliberately tells creation twice: once cosmic and ordered, once close-up and personal, to show two sides of the truth. Held by many conservative and Jewish scholars."
     },
     {
      "text": "However they came about, I read the final text as it stands.",
-     "score": 0
+     "score": 0,
+     "more": "Whatever the history behind the chapters, what matters for reading is the text as we now have it. The canonical and literary approaches."
     },
     {
      "text": "They are two older sources placed side by side.",
-     "score": 2
+     "score": 2,
+     "more": "Genesis 1 and 2 come from different ancient sources (often called P and J), later joined. The classic historical-critical view."
     }
    ]
   },
@@ -482,19 +494,23 @@
    "answers": [
     {
      "text": "David's lament; its meaning lies in its own setting.",
-     "score": -2
+     "score": -2,
+     "more": "The psalm is a cry of a suffering person in ancient Israel, to be read in that setting first. Typical of historical approaches."
     },
     {
      "text": "Israel's prayer, read alongside the rest of Scripture.",
-     "score": 0
+     "score": 0,
+     "more": "A prayer Israel sang in worship, which gains meaning from its place among the Psalms and the whole Bible. The canonical approach."
     },
     {
      "text": "A lament Jesus took up on the cross, so it gains a fuller meaning.",
-     "score": 1
+     "score": 1,
+     "more": "The psalm meant something in its own day, and Jesus' use of it on the cross (Mark 15:34) adds a fuller meaning. Common in many Christian traditions."
     },
     {
      "text": "Ultimately Christ: the whole Old Testament points to him.",
-     "score": 2
+     "score": 2,
+     "more": "Read in the light of the whole Bible, the psalm finds its true subject in Christ's suffering and vindication. Typical of Christ-centred (redemptive-historical) reading."
     }
    ]
   },
@@ -506,19 +522,23 @@
    "answers": [
     {
      "text": "A love poem about human love and desire.",
-     "score": -2
+     "score": -2,
+     "more": "The Song celebrates romantic and sexual love between a man and a woman, as poetry. The usual view of modern scholars."
     },
     {
      "text": "About human love, which also reflects God's love.",
-     "score": 0
+     "score": 0,
+     "more": "First a poem of human love, which also mirrors the love of God. Common in much modern Christian and Jewish teaching."
     },
     {
      "text": "An allegory of God and Israel, or Christ and the Church.",
-     "score": 1
+     "score": 1,
+     "more": "The lovers stand for God and his people. The main reading in Jewish tradition and in the Church for most of its history."
     },
     {
      "text": "Several levels at once: human love, the soul and God, the end of all things.",
-     "score": 2
+     "score": 2,
+     "more": "The poem carries several senses at once, from the literal to the spiritual. The way medieval readers read with the 'four senses' of Scripture."
     }
    ]
   },
@@ -530,19 +550,23 @@
    "answers": [
     {
      "text": "Its instruction stands as written for the relationships it describes.",
-     "score": -2
+     "score": -2,
+     "more": "The command applies as given to the relationships it describes; Scripture regulated slavery without condemning it outright. Taken by some traditional readers."
     },
     {
      "text": "It teaches faithful work under authority, for example as an employee.",
-     "score": -1
+     "score": -1,
+     "more": "The principle carries over to modern work: serve faithfully, as serving Christ. A common application in evangelical preaching."
     },
     {
      "text": "Paul's principle stays; the gospel undermined slavery from within.",
-     "score": 1
+     "score": 1,
+     "more": "Paul worked within his world, but the gospel's teaching that all are one in Christ (Galatians 3:28; Philemon) eroded slavery. Held by many evangelical and mainline readers."
     },
     {
      "text": "The gospel's own direction leads beyond it, and we follow that direction.",
-     "score": 2
+     "score": 2,
+     "more": "Scripture shows a movement away from slavery, and we follow where that movement leads, beyond the letter of the text. The 'trajectory' or 'redemptive movement' approach."
     }
    ]
   },
@@ -554,19 +578,23 @@
    "answers": [
     {
      "text": "God commanded it, and God's command made it just.",
-     "score": -2
+     "score": -2,
+     "more": "God has the right to judge nations, and his command made the conquest just, though unique and never to be repeated. A traditional reading."
     },
     {
      "text": "It is ancient war language for decisive victory, not literal extermination.",
-     "score": -1
+     "score": -1,
+     "more": "Ancient Near Eastern war reports used total language ('leave none alive') as exaggeration for victory; other texts show the peoples remained. Argued by several evangelical scholars."
     },
     {
      "text": "Its real meaning is spiritual: the enemies are our own sins.",
-     "score": 0
+     "score": 0,
+     "more": "The wars picture the soul's struggle against sin. The way Origen and many early Christian writers read the conquest."
     },
     {
      "text": "It shows how Israel understood God then; Jesus shows us what God is really like.",
-     "score": 2
+     "score": 2,
+     "more": "The command reflects Israel's understanding of God at the time; God's character is fully seen in Jesus, who loved enemies. The 'Christ as criterion' approach."
     }
    ]
   },
@@ -578,19 +606,23 @@
    "answers": [
     {
      "text": "It is fulfilled in Christ and the church; the land points to the new creation.",
-     "score": -2
+     "score": -2,
+     "more": "The land promise widens in the New Testament to the whole renewed world (Romans 4:13; Hebrews 11:16), inherited by all in Christ. Typical of Reformed and covenantal readers."
     },
     {
      "text": "Abraham's family, and through Christ all who believe share in it.",
-     "score": -1
+     "score": -1,
+     "more": "The promise was to Abraham's descendants, and believers from every nation are counted as his children in Christ (Galatians 3:29). Held across many traditions."
     },
     {
      "text": "It was a promise to ancient Israel in its own setting.",
-     "score": 0
+     "score": 0,
+     "more": "Read historically, the text expresses ancient Israel's claim to its land. The historical-critical reading."
     },
     {
      "text": "The Jewish people still: God will keep this promise to them.",
-     "score": 2
+     "score": 2,
+     "more": "God's promises to Israel stand, including the land. Held in Jewish tradition and by dispensational Christians."
     }
    ]
   },
@@ -602,19 +634,23 @@
    "answers": [
     {
      "text": "It shows me I cannot do it, and drives me to Christ, who has done it for me.",
-     "score": 2
+     "score": 2,
+     "more": "God's commands show our need and drive us to Christ, whose perfection is given to us freely. The Lutheran 'law and gospel' distinction."
     },
     {
      "text": "It is a goal I grow towards with God's help.",
-     "score": 0
+     "score": 0,
+     "more": "A real goal for Christian growth, reached gradually by grace. Common in Wesleyan, Catholic and many evangelical traditions."
     },
     {
      "text": "It is a call to act: how I live really matters.",
-     "score": -1
+     "score": -1,
+     "more": "Jesus' command is meant to be lived: faith shows itself in action (James 2). Strong in Anabaptist and social-justice traditions."
     },
     {
      "text": "It is part of the way of life God gives his people: grace and command go together.",
-     "score": -2
+     "score": -2,
+     "more": "Command and grace are not opposites: God's teaching is itself a gift for the life of his people. Strong in Jewish thought and in Reformed covenantal teaching."
     }
    ]
   },
@@ -626,19 +662,23 @@
    "answers": [
     {
      "text": "God is speaking to me through it; I take it as guidance.",
-     "score": 2
+     "score": 2,
+     "more": "God can guide personally through a verse that speaks to one's situation. Common in charismatic and devotional Christianity."
     },
     {
      "text": "It may be God's prompting, but I test it against what the verse means in its context.",
-     "score": 0
+     "score": 0,
+     "more": "Open to God's prompting, but checking it against the verse's meaning and the wider Bible. Many evangelical readers."
     },
     {
      "text": "A helpful thought, but I would not base a decision on it.",
-     "score": -1
+     "score": -1,
+     "more": "Scripture can encourage, but a chance verse is not a direct instruction. A cautious, common view."
     },
     {
      "text": "God guides through what a passage means, not through verses that happen to fit.",
-     "score": -2
+     "score": -2,
+     "more": "God speaks through what Scripture actually teaches, read in context, not through verses picked for a situation. Typical of Reformed and scholarly readers."
     }
    ]
   }
@@ -652,15 +692,18 @@
    "answers": [
     {
      "text": "A promise to me.",
-     "score": -2
+     "score": -2,
+     "more": "God's promise to Joshua is also a promise to every believer personally."
     },
     {
      "text": "To Joshua, and through him to God's people.",
-     "score": 0
+     "score": 0,
+     "more": "First to Joshua, and by extension to God's people who trust him."
     },
     {
      "text": "To Joshua at that moment.",
-     "score": 2
+     "score": 2,
+     "more": "A specific promise for Joshua's task of leading Israel; we learn from it about God, but it was not addressed to us."
     }
    ]
   },
@@ -672,15 +715,18 @@
    "answers": [
     {
      "text": "Foretold centuries ahead.",
-     "score": -2
+     "score": -2,
+     "more": "Daniel, writing in the 6th century BC, foretold events of the 2nd century BC. The traditional Jewish and Christian view."
     },
     {
      "text": "It may combine prophecy and later shaping.",
-     "score": 0
+     "score": 0,
+     "more": "The book may contain genuine prophecy shaped or updated later. A middle position."
     },
     {
      "text": "During the events themselves, about 165 BC.",
-     "score": 2
+     "score": 2,
+     "more": "The detailed 'predictions' were written during the crisis under Antiochus IV, around 165 BC. The consensus of critical scholars."
     }
    ]
   },
@@ -692,15 +738,18 @@
    "answers": [
     {
      "text": "Oxen only.",
-     "score": -2
+     "score": -2,
+     "more": "The law is about animals: let a working ox eat. Paul's use is his own application."
     },
     {
      "text": "Oxen, and Paul draws a principle from it.",
-     "score": 0
+     "score": 0,
+     "more": "The law concerns oxen, and Paul rightly draws a wider principle (1 Corinthians 9:9–10). Many readers today."
     },
     {
      "text": "Its deeper meaning is about workers, as Paul says.",
-     "score": 2
+     "score": 2,
+     "more": "The law's deeper meaning was always about people: 'Is it for oxen that God is concerned?' (1 Corinthians 9:9). Reading for spiritual senses."
     }
    ]
   }
@@ -716,11 +765,13 @@
    "answers": [
     {
      "text": "The Pope and the bishops in communion with him.",
-     "approach": "catholic"
+     "approach": "catholic",
+     "more": "The Catholic Church's teaching office (the Magisterium) interprets Scripture authoritatively."
     },
     {
      "text": "The councils and the shared mind of the Fathers.",
-     "approach": "orthodox"
+     "approach": "orthodox",
+     "more": "The Orthodox Church looks to the ecumenical councils and the consensus of the Church Fathers."
     }
    ]
   },
@@ -734,11 +785,13 @@
    "answers": [
     {
      "text": "The Church is the Israel of God.",
-     "approach": "covenantal"
+     "approach": "covenantal",
+     "more": "In Christ, Jews and Gentiles form one people, the 'Israel of God' (Galatians 6:16). Covenantal reading."
     },
     {
      "text": "National Israel has a distinct future in God's plan.",
-     "approach": "dispensational"
+     "approach": "dispensational",
+     "more": "God has a future for ethnic Israel, distinct from the church. Dispensational reading."
     }
    ]
   },
@@ -752,11 +805,13 @@
    "answers": [
     {
      "text": "A command that shows I can't, and drives me to Christ.",
-     "approach": "law-and-gospel"
+     "approach": "law-and-gospel",
+     "more": "The Lutheran law-and-gospel reading."
     },
     {
      "text": "The shape of life for those already saved by grace.",
-     "approach": "covenantal"
+     "approach": "covenantal",
+     "more": "The Reformed 'third use' of the law: a guide for grateful living."
     }
    ]
   },
@@ -770,11 +825,13 @@
    "answers": [
     {
      "text": "It was always about Christ.",
-     "approach": "christ-centred"
+     "approach": "christ-centred",
+     "more": "Isaiah 7:14 was a prophecy of Christ's virgin birth from the start."
     },
     {
      "text": "Isaiah's meaning and Matthew's both belong; the canon holds them together.",
-     "approach": "canonical"
+     "approach": "canonical",
+     "more": "A sign in Isaiah's day that Matthew rightly reads as fulfilled in Jesus; both meanings belong in the whole Bible."
     }
    ]
   },
@@ -788,11 +845,13 @@
    "answers": [
     {
      "text": "A sign in King Ahaz's day, which Matthew applies to Jesus.",
-     "approach": "grammatical-historical"
+     "approach": "grammatical-historical",
+     "more": "Isaiah's sign was about a child born in his own time; Matthew sees a fuller fulfilment in Jesus."
     },
     {
      "text": "Isaiah's meaning and Matthew's both belong; the canon holds them together.",
-     "approach": "canonical"
+     "approach": "canonical",
+     "more": "A sign in Isaiah's day that Matthew rightly reads as fulfilled in Jesus; both meanings belong in the whole Bible."
     }
    ]
   },
@@ -806,11 +865,13 @@
    "answers": [
     {
      "text": "A sign in King Ahaz's day, which Matthew applies to Jesus.",
-     "approach": "grammatical-historical"
+     "approach": "grammatical-historical",
+     "more": "Isaiah's sign was about a child born in his own time; Matthew sees a fuller fulfilment in Jesus."
     },
     {
      "text": "It was always about Christ.",
-     "approach": "christ-centred"
+     "approach": "christ-centred",
+     "more": "Isaiah 7:14 was a prophecy of Christ's virgin birth from the start."
     }
    ]
   },
@@ -824,11 +885,13 @@
    "answers": [
     {
      "text": "Whether and when it happened.",
-     "approach": "historical-critical"
+     "approach": "historical-critical",
+     "more": "History first: did these events happen, and when was the book written?"
     },
     {
      "text": "A story told with irony about a reluctant prophet and a merciful God.",
-     "approach": "narrative"
+     "approach": "narrative",
+     "more": "Read as a skilfully told story, with humour and irony, whose point is God's mercy."
     }
    ]
   },
@@ -842,29 +905,13 @@
    "answers": [
     {
      "text": "It reflects Israel's understanding of God; Jesus shows what God is really like.",
-     "approach": "christ-as-criterion"
+     "approach": "christ-as-criterion",
+     "more": "Test every picture of God by Jesus."
     },
     {
      "text": "It was a step in a long movement that later Scripture carries beyond.",
-     "approach": "trajectory"
-    }
-   ]
-  },
-  {
-   "pair": [
-    "law-and-gospel",
-    "covenantal"
-   ],
-   "ref": "GAL 3:24",
-   "question": "How do the Old Testament law and the gospel relate?",
-   "answers": [
-    {
-     "text": "The law shows our sin and need; the gospel gives Christ freely. Keep them distinct.",
-     "approach": "law-and-gospel"
-    },
-    {
-     "text": "One covenant of grace runs through both; the law guides the life of God's people.",
-     "approach": "covenantal"
+     "approach": "trajectory",
+     "more": "Read the direction Scripture moves in over time, and follow it."
     }
    ]
   }
