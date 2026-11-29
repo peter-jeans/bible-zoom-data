@@ -1,6 +1,6 @@
 {
- "schema": "bible-zoom-reading-profile/1",
- "about": "The reading-approach survey (spec v0.43-v0.45; SCOPE-hermeneutics.md parts 2-3). Approach profiles match the approach cards. Results are worked out on the reader's device; nothing is sent.",
+ "schema": "bible-zoom-reading-profile/2",
+ "about": "The reading-approach survey (spec v0.43-v0.45; SCOPE-hermeneutics.md parts 2-3). Approach profiles match the approach cards. Results are worked out on the reader's device; nothing is sent. v2 (owner review 2026-11-29, spec v0.46): three axes added (I Israel and the church, J law and gospel, K God speaking today), the tradition question rewritten in plain terms, an optional second answer per question, and for each approach what it means, what it sees and what it can miss.",
  "axes": [
   {
    "id": "A",
@@ -43,6 +43,24 @@
    "label": "Words attributed to God",
    "low": "God's own words, as written",
    "high": "human testimony, to be tested"
+  },
+  {
+   "id": "I",
+   "label": "Israel and the church",
+   "low": "one people of God, fulfilled in Christ",
+   "high": "Israel and the church kept distinct"
+  },
+  {
+   "id": "J",
+   "label": "Law and gospel",
+   "low": "command and promise woven together",
+   "high": "command and promise sharply distinguished"
+  },
+  {
+   "id": "K",
+   "label": "God speaking today",
+   "low": "through what the text meant",
+   "high": "through verses that speak to me now"
   }
  ],
  "approaches": [
@@ -56,10 +74,16 @@
     0,
     0,
     0,
-    -2
+    -2,
+    0,
+    0,
+    2
    ],
    "summary": "Reading a verse for what it seems to say to me, today, without first asking about its setting.",
-   "card_id": "approach-impression"
+   "card_id": "approach-impression",
+   "means": "You expect God to speak to you directly through the words you read, today.",
+   "sees": "It keeps the Bible personal and prayerful, and expects God to be at work in reading.",
+   "misses": "A verse can be made to say what it never meant; context and the wider Bible act as a check."
   },
   {
    "id": "grammatical-historical",
@@ -71,10 +95,16 @@
     1,
     -2,
     -1,
-    -2
+    -2,
+    0,
+    0,
+    -1
    ],
    "summary": "A text means what its human author meant to its first readers, found through language, grammar and history.",
-   "card_id": "approach-grammatical-historical"
+   "card_id": "approach-grammatical-historical",
+   "means": "You start with what the human author meant to the first readers, using grammar and history.",
+   "sees": "It guards against reading our own ideas into the text and takes each passage's setting seriously.",
+   "misses": "It can stop at 'then' and leave readers unsure how ancient texts speak now, or how the whole Bible fits together."
   },
   {
    "id": "historical-critical",
@@ -86,10 +116,16 @@
     -2,
     -2,
     0,
-    2
+    2,
+    0,
+    -1,
+    -2
    ],
    "summary": "The Bible read as ancient documents: how each text came to be, and what it meant in its own time.",
-   "card_id": "approach-historical-critical"
+   "card_id": "approach-historical-critical",
+   "means": "You ask how a text came to be: its sources, date and setting, before what it means for faith.",
+   "sees": "It explains features of the text others smooth over, and is honest about history.",
+   "misses": "It can leave the text in the past, and its results are often debated among scholars themselves."
   },
   {
    "id": "canonical",
@@ -101,10 +137,16 @@
     2,
     -1,
     0,
+    -1,
+    -1,
+    0,
     -1
    ],
    "summary": "Each text read in its final form, within the whole collection of Scripture as the community received it.",
-   "card_id": "approach-canonical"
+   "card_id": "approach-canonical",
+   "means": "You read each passage as part of the whole Bible in its final shape, letting books interpret each other.",
+   "sees": "It hears the Bible as one book and uses Scripture to interpret Scripture.",
+   "misses": "It can blur the distinct voices of individual books and the history behind them."
   },
   {
    "id": "christ-centred",
@@ -116,10 +158,16 @@
     2,
     0,
     0,
-    -2
+    -2,
+    -1,
+    0,
+    -1
    ],
    "summary": "The whole Bible as one unfolding story of redemption that leads to and centres on Christ.",
-   "card_id": "approach-christ-centred"
+   "card_id": "approach-christ-centred",
+   "means": "You read the whole Bible as one story that leads to Jesus, and ask how each passage points to him.",
+   "sees": "It holds the Bible together and keeps Christ at its heart.",
+   "misses": "It can rush past a passage's own meaning to get to Christ, or find him where the text does not point."
   },
   {
    "id": "four-senses",
@@ -131,10 +179,16 @@
     2,
     2,
     0,
-    -1
+    -1,
+    -1,
+    -1,
+    0
    ],
    "summary": "A literal sense and three spiritual senses: about Christ and the Church, how to live, and our final hope.",
-   "card_id": "approach-four-senses"
+   "card_id": "approach-four-senses",
+   "means": "You read on several levels: the literal sense, and what it teaches about Christ, how to live, and the life to come.",
+   "sees": "It finds rich spiritual meaning and joins you to centuries of Christian reading.",
+   "misses": "Without the literal sense as an anchor, allegory can make a text say almost anything."
   },
   {
    "id": "jewish",
@@ -146,10 +200,16 @@
     1,
     2,
     0,
-    0
+    0,
+    2,
+    -2,
+    -1
    ],
    "summary": "Scripture read with the Oral Torah and the rabbis, from the plain sense to deeper senses.",
-   "card_id": "approach-jewish"
+   "card_id": "approach-jewish",
+   "means": "You read the Bible within Jewish tradition: the Torah as God's gift, with the rabbis' many voices in conversation.",
+   "sees": "It values close reading, debate and many interpretations held together, and the Hebrew Bible on its own terms.",
+   "misses": "Christians differ from it on how the Hebrew Bible relates to Jesus and the New Testament."
   },
   {
    "id": "catholic",
@@ -161,10 +221,16 @@
     2,
     1,
     0,
-    -1
+    -1,
+    -1,
+    -1,
+    0
    ],
    "summary": "Scripture read with Tradition and the Church's teaching, attending to the writers' intent and the unity of Scripture.",
-   "card_id": "approach-catholic"
+   "card_id": "approach-catholic",
+   "means": "You read Scripture within the Church's living tradition and teaching, which guard its meaning.",
+   "sees": "It reads in communion with the whole Church across centuries, not alone.",
+   "misses": "Protestants ask whether tradition can end up overruling Scripture."
   },
   {
    "id": "orthodox",
@@ -176,10 +242,16 @@
     2,
     1,
     0,
-    -1
+    -1,
+    -1,
+    -1,
+    0
    ],
    "summary": "Scripture read within the Church's living tradition, with the Fathers and the liturgy, as a path to communion with God.",
-   "card_id": "approach-orthodox"
+   "card_id": "approach-orthodox",
+   "means": "You read Scripture in the worship and shared mind of the Church Fathers, as part of one living tradition.",
+   "sees": "It keeps prayer, worship and theology together, and reads with the early church.",
+   "misses": "Others ask how the tradition is tested when it seems to differ from Scripture."
   },
   {
    "id": "law-and-gospel",
@@ -191,10 +263,16 @@
     2,
     -1,
     -1,
-    -2
+    -2,
+    -1,
+    2,
+    -1
    ],
    "summary": "Every passage heard as law (God's demand) or gospel (God's promise in Christ).",
-   "card_id": "approach-law-and-gospel"
+   "card_id": "approach-law-and-gospel",
+   "means": "You hear in every passage either God's command, which shows our need, or God's promise, which gives Christ freely.",
+   "sees": "It keeps grace free and protects troubled consciences.",
+   "misses": "Others ask whether it can flatten texts where command and promise belong together, such as the Psalms' delight in the law."
   },
   {
    "id": "covenantal",
@@ -206,10 +284,16 @@
     2,
     -1,
     -1,
-    -2
+    -2,
+    -2,
+    0,
+    -1
    ],
    "summary": "The Bible read through the covenants God makes, ending in the new covenant in Christ.",
-   "card_id": "approach-covenantal"
+   "card_id": "approach-covenantal",
+   "means": "You read the Bible as one unfolding covenant of grace, from Abraham to Christ, with one people of God.",
+   "sees": "It shows the unity of the Old and New Testaments and explains why the church includes believers' children.",
+   "misses": "Others ask whether it does justice to the promises made specifically to Israel."
   },
   {
    "id": "dispensational",
@@ -221,10 +305,16 @@
     1,
     -2,
     -1,
-    -2
+    -2,
+    2,
+    1,
+    -1
    ],
    "summary": "Scripture read consistently literally, keeping God's purposes for Israel and the Church distinct.",
-   "card_id": "approach-dispensational"
+   "card_id": "approach-dispensational",
+   "means": "You read prophecy as literally as possible and keep God's promises to Israel distinct from the church.",
+   "sees": "It takes the Old Testament promises to Israel at face value and reads prophecy carefully.",
+   "misses": "Others question the sharp distinction between Israel and the church, and the detailed end-times timeline."
   },
   {
    "id": "narrative",
@@ -236,10 +326,16 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
     0
    ],
    "summary": "The Bible read as literature: plot, character, dialogue and form carry its meaning.",
-   "card_id": "approach-narrative"
+   "card_id": "approach-narrative",
+   "means": "You read the Bible as stories with plot, character and craft, noticing how they are told.",
+   "sees": "It notices what a story shows rather than says, and honours the Bible as literature.",
+   "misses": "Others ask how literary readings settle questions of history and doctrine."
   },
   {
    "id": "trajectory",
@@ -251,10 +347,16 @@
     1,
     -1,
     2,
+    -1,
+    0,
+    0,
     -1
    ],
    "summary": "Some texts move beyond their culture, and readers follow that direction.",
-   "card_id": "approach-trajectory"
+   "card_id": "approach-trajectory",
+   "means": "You look at the direction Scripture moves in over time and follow that direction beyond the original commands.",
+   "sees": "It explains how the Bible itself moves (for example on slavery) and applies that movement today.",
+   "misses": "Others ask who decides the direction, and whether it lets readers go beyond what Scripture says."
   },
   {
    "id": "liberation",
@@ -266,10 +368,16 @@
     0,
     0,
     2,
+    1,
+    0,
+    -1,
     1
    ],
    "summary": "The Bible read from the side of the poor, of women and of the oppressed.",
-   "card_id": "approach-liberation"
+   "card_id": "approach-liberation",
+   "means": "You read from the side of the poor and oppressed, asking how the text speaks about justice and power.",
+   "sees": "It hears the Bible's concern for the poor and notices whose voices are missing.",
+   "misses": "Others ask whether present concerns can set the agenda for the text."
   },
   {
    "id": "christ-as-criterion",
@@ -281,10 +389,16 @@
     2,
     0,
     2,
-    2
+    2,
+    -1,
+    0,
+    -1
    ],
    "summary": "Scripture as an inspired but human witness, with the God revealed in Jesus as the test for every portrait of God.",
-   "card_id": "approach-christ-as-criterion"
+   "card_id": "approach-christ-as-criterion",
+   "means": "You test everything said about God by what God is like in Jesus, especially at the cross.",
+   "sees": "It takes Jesus as the clearest picture of God and faces violent texts honestly.",
+   "misses": "Others ask whether it sets parts of Scripture against others and how it decides what is 'Christlike'."
   }
  ],
  "core": [
@@ -315,23 +429,23 @@
   {
    "id": "q2",
    "axis": "B",
-   "ref": "JHN 6:53",
-   "question": "“Unless you eat the flesh of the Son of Man.” Where do you go to understand it?",
+   "ref": null,
+   "question": "Your careful reading of a passage disagrees with what most Christians through history have taught about it. What do you do?",
    "answers": [
     {
-     "text": "The passage itself; later Church teaching doesn't settle it.",
+     "text": "I go with my reading of Scripture; tradition can be wrong.",
      "score": -2
     },
     {
-     "text": "The passage, checked against how Christians have read it through history.",
+     "text": "I take the long consensus seriously and check my reading again, but Scripture has the last word.",
      "score": 0
     },
     {
-     "text": "The early Church writers and the liturgy.",
+     "text": "I trust the consensus: the Spirit has guided the Church's reading over time.",
      "score": 1
     },
     {
-     "text": "The Church's teaching on the Eucharist, which guards its meaning.",
+     "text": "I follow the Church's teaching, which guards the meaning of Scripture.",
      "score": 2
     }
    ]
@@ -453,6 +567,78 @@
     {
      "text": "It shows how Israel understood God then; Jesus shows us what God is really like.",
      "score": 2
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "axis": "I",
+   "ref": "GEN 17:8",
+   "question": "“I will give to you and to your offspring … all the land of Canaan, for an everlasting possession.” Who is this promise for today?",
+   "answers": [
+    {
+     "text": "It is fulfilled in Christ and the church; the land points to the new creation.",
+     "score": -2
+    },
+    {
+     "text": "Abraham's family, and through Christ all who believe share in it.",
+     "score": -1
+    },
+    {
+     "text": "It was a promise to ancient Israel in its own setting.",
+     "score": 0
+    },
+    {
+     "text": "The Jewish people still: God will keep this promise to them.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "q9",
+   "axis": "J",
+   "ref": "MAT 5:48",
+   "question": "“Be perfect, as your heavenly Father is perfect.” What does this command do for you?",
+   "answers": [
+    {
+     "text": "It shows me I cannot do it, and drives me to Christ, who has done it for me.",
+     "score": 2
+    },
+    {
+     "text": "It is a goal I grow towards with God's help.",
+     "score": 0
+    },
+    {
+     "text": "It is a call to act: how I live really matters.",
+     "score": -1
+    },
+    {
+     "text": "It is part of the way of life God gives his people: grace and command go together.",
+     "score": -2
+    }
+   ]
+  },
+  {
+   "id": "q10",
+   "axis": "K",
+   "ref": null,
+   "question": "You are praying about a decision and open your Bible. A verse seems to fit your situation exactly. What do you make of it?",
+   "answers": [
+    {
+     "text": "God is speaking to me through it; I take it as guidance.",
+     "score": 2
+    },
+    {
+     "text": "It may be God's prompting, but I test it against what the verse means in its context.",
+     "score": 0
+    },
+    {
+     "text": "A helpful thought, but I would not base a decision on it.",
+     "score": -1
+    },
+    {
+     "text": "God guides through what a passage means, not through verses that happen to fit.",
+     "score": -2
     }
    ]
   }
@@ -661,6 +847,24 @@
     {
      "text": "It was a step in a long movement that later Scripture carries beyond.",
      "approach": "trajectory"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "law-and-gospel",
+    "covenantal"
+   ],
+   "ref": "GAL 3:24",
+   "question": "How do the Old Testament law and the gospel relate?",
+   "answers": [
+    {
+     "text": "The law shows our sin and need; the gospel gives Christ freely. Keep them distinct.",
+     "approach": "law-and-gospel"
+    },
+    {
+     "text": "One covenant of grace runs through both; the law guides the life of God's people.",
+     "approach": "covenantal"
     }
    ]
   }
