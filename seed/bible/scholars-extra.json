@@ -1,4 +1,33 @@
 {
-  "about": "Named scholars the AI may cite as proponents, in addition to the authors in sources.json and the Reception writers (spec v0.38, citation guard). Add full names, e.g. \"Richard B. Hays\". Only add someone whose view on the passage you can point to in a published work.",
-  "names": []
+ "about": "Named scholars the AI may cite as proponents, in addition to the authors in sources.json and the Reception writers (spec v0.38, citation guard). Add full names, e.g. \"Richard B. Hays\". Only add someone whose view on the passage you can point to in a published work. \"verified\" records the work and where each added name was checked.",
+ "names": [
+  "Alvin Plantinga",
+  "Carol A. Newsom",
+  "Christopher J. H. Wright",
+  "Gustavo Gutiérrez",
+  "John Hick",
+  "John K. Roth",
+  "K. Lawson Younger",
+  "Matthew Flannagan",
+  "Moses Maimonides",
+  "Paul Copan",
+  "Richard Elliott Friedman",
+  "Stephen J. Wykstra",
+  "William G. Dever"
+ ],
+ "verified": {
+  "Alvin Plantinga": "God, Freedom, and Evil (1974): free-will defence. Checked 2026-11-29, en.wikipedia.org/wiki/Free_will_defence",
+  "John Hick": "Evil and the God of Love (1966): soul-making theodicy. Checked 2026-11-29, iep.utm.edu/hick",
+  "Stephen J. Wykstra": "'The Humean Obstacle to Evidential Arguments from Suffering', IJPR 16 (1984): sceptical theism. Checked 2026-11-29, doi.org/10.1007/BF00136567",
+  "John K. Roth": "'A Theodicy of Protest', in Encountering Evil (ed. S. T. Davis, 1981). Checked 2026-11-29, openlibrary.org/works/OL17782326W",
+  "Moses Maimonides": "Guide for the Perplexed III.22-23 (Job); Mishneh Torah, Kings and Wars 6:1. Checked 2026-11-29, sacred-texts.com/jud/gfp/gfp159.htm; sefaria.org.il/Mishneh_Torah,_Kings_and_Wars.6",
+  "Gustavo Gutiérrez": "On Job: God-Talk and the Suffering of the Innocent (1987). Checked 2026-11-29, christiancentury.org review",
+  "Carol A. Newsom": "The Book of Job: A Contest of Moral Imaginations (2003). Checked 2026-11-29, libcat.scu.edu/Record/b1781444",
+  "Richard Elliott Friedman": "Who Wrote the Bible? (1987): J and P flood accounts. Checked 2026-11-29, en.wikipedia.org/wiki/Richard_Elliott_Friedman",
+  "Paul Copan": "Did God Really Command Genocide? (with M. Flannagan, 2014). Checked 2026-11-29, equip.org/articles/israel-commanded-commit-genocide",
+  "Matthew Flannagan": "Did God Really Command Genocide? (with P. Copan, 2014). Checked 2026-11-29, religionnews.com/2015/01/12/god-command-genocide-bible",
+  "K. Lawson Younger": "Ancient Conquest Accounts (JSOT Sup 98, 1990): hyperbolic conquest rhetoric. Checked 2026-11-29, thegospelcoalition.org/themelios review",
+  "William G. Dever": "Who Were the Early Israelites and Where Did They Come From? (2003). Checked 2026-11-29, en.wikipedia.org article on the book",
+  "Christopher J. H. Wright": "The God I Don't Understand (2008): conquest as judgement. Checked 2026-11-29, preachingtoday.com/skills/2009/april/whataboutthecanaanites.html"
+ }
 }
