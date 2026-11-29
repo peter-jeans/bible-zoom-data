@@ -1,12 +1,14 @@
 {
  "about": "Named scholars the AI may cite as proponents, in addition to the authors in sources.json and the Reception writers (spec v0.38, citation guard). Add full names, e.g. \"Richard B. Hays\". Only add someone whose view on the passage you can point to in a published work. \"verified\" records the work and where each added name was checked.",
  "names": [
+  "Aaron Koller",
   "Alvin Plantinga",
   "Bahya ben Asher",
   "Brevard S. Childs",
   "C. F. W. Walther",
   "Carol A. Newsom",
   "Charles C. Ryrie",
+  "Christoph Levin",
   "Christopher J. H. Wright",
   "Dominik Markl",
   "Elisabeth Schüssler Fiorenza",
@@ -16,6 +18,8 @@
   "Graeme Goldsworthy",
   "Gregory A. Boyd",
   "Gustavo Gutiérrez",
+  "Immanuel Kant",
+  "Isaac Kalimi",
   "John Barton",
   "John Breck",
   "John Hick",
@@ -30,6 +34,7 @@
   "Richard Elliott Friedman",
   "Robert Alter",
   "Stephen J. Wykstra",
+  "Søren Kierkegaard",
   "Walter C. Kaiser",
   "William G. Dever",
   "William J. Webb",
@@ -68,6 +73,11 @@
   "Peter Enns": "Inspiration and Incarnation (Baker Academic, 2005; 2nd ed. 2015): the incarnational analogy for Scripture. Checked 2026-11-29, denverjournal.denverseminary.edu (review)",
   "William Lane Craig": "Reasonable Faith Q&A #16 and #331 \"Once More: The Slaughter of the Canaanites\": divine command theory; later held the command was to drive the Canaanites out. Checked 2026-11-29, reasonablefaith.org/question-answer/P50/once-more-the-slaughter-of-the-canaanites",
   "L. Daniel Hawk": "The Violence of the Biblical God: Canonical Narrative and Christian Faith (Eerdmans, 2019). Checked 2026-11-29, accordancebible.com product page",
-  "Dominik Markl": "\"Triumph and Trauma: Justifications of Mass Violence in Deuteronomistic Historiography\", Open Theology 8 (2022) 412-427. Checked 2026-11-29, relbib.de/Record/1828260037"
+  "Dominik Markl": "\"Triumph and Trauma: Justifications of Mass Violence in Deuteronomistic Historiography\", Open Theology 8 (2022) 412-427. Checked 2026-11-29, relbib.de/Record/1828260037",
+  "Aaron Koller": "Unbinding Isaac: The Significance of the Akedah for Modern Jewish Thought (JPS, 2020): an authentically religious act cannot be done through harm to another. Checked 2026-11-29, muse.jhu.edu/book/74943",
+  "Isaac Kalimi": "\"Mitigating the Akedah\" (TheTorah.com, 2015): rabbinic readings incl. Ta'anit 4a on Jeremiah 19:5. Checked 2026-11-29, thetorah.com/article/mitigating-the-akedah",
+  "Christoph Levin": "\"Die Prüfung Abrahams (Genesis 22)\", ZThK 118 (2021) 397-421; \"The Binding of Isaac's Inner-Biblical Exegesis\" (TheTorah.com, 2025): a layered parable built from inner-biblical references. Checked 2026-11-29, mohrsiebeck.com and thetorah.com",
+  "Immanuel Kant": "Religion within the Bounds of Mere Reason (1793) 6:87; The Conflict of the Faculties (1798) 7:63: a command to kill an innocent son cannot be known to be from God. Checked 2026-11-29, philarchive.org/archive/NICMPO",
+  "Søren Kierkegaard": "Fear and Trembling (1843, as Johannes de Silentio): Problema I, the teleological suspension of the ethical. Checked 2026-11-29, edsitement.neh.gov (Fear and Trembling)"
  }
 }
