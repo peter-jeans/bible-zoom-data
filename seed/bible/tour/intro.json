@@ -1,206 +1,76 @@
 {
-  "version": 2,
-  "about": "Intro walkthrough (spec v0.31 §6.5; Sticky Bits and in-app answers added in v0.42). Steps target data-tour attributes; a missing or hidden target shows a centred caption. Edit wording here; no code change needed.",
-  "steps": [
-    {
-      "id": "welcome",
-      "target": null,
-      "view": {
-        "book": "GEN",
-        "ch": 1,
-        "verse": 1,
-        "layers": "genre,structure",
-        "fold": "-",
-        "zoom": 3
-      },
-      "title": "Welcome to Bible Zoom",
-      "text": "See the layers around the text: how it is written, the world it comes from, and how people read it. Let’s explore Genesis 1."
-    },
-    {
-      "id": "navigate",
-      "target": "navigate",
-      "view": {
-        "book": "GEN",
-        "ch": 1,
-        "verse": 1,
-        "layers": "genre,structure",
-        "fold": "-",
-        "zoom": 3
-      },
-      "title": "Move around the Bible",
-      "text": "Choose a book, chapter and verse, or type a reference like “John 3:16”."
-    },
-    {
-      "id": "zoom",
-      "target": "zoom",
-      "view": {
-        "book": "GEN",
-        "ch": 1,
-        "verse": 1,
-        "layers": "genre,structure",
-        "fold": "-",
-        "zoom": 3
-      },
-      "title": "Zoom in and out",
-      "text": "Go from the whole Bible down to single words. Section shows labelled bands; Sentence shows every word, with its Hebrew or Greek."
-    },
-    {
-      "id": "size",
-      "target": "canvas-head",
-      "view": {
-        "book": "GEN",
-        "ch": 1,
-        "verse": 1,
-        "layers": "genre,structure",
-        "fold": "-",
-        "zoom": 4
-      },
-      "title": "Text size and Bible version",
-      "text": "Make the text larger or smaller here. Click the version, such as KJV, to switch to another Bible."
-    },
-    {
-      "id": "views",
-      "target": "views",
-      "view": {
-        "book": "GEN",
-        "ch": 1,
-        "verse": 1,
-        "layers": "genre,structure",
-        "fold": "-",
-        "zoom": 4
-      },
-      "title": "Choose a view",
-      "text": "One tap shows a ready-made set of layers. Tick your own and choose “Save as my view…” to keep them."
-    },
-    {
-      "id": "layers",
-      "target": "layers",
-      "view": {
-        "book": "GEN",
-        "ch": 1,
-        "verse": 1,
-        "layers": "genre,structure",
-        "fold": "-",
-        "zoom": 4
-      },
-      "title": "Or choose each layer",
-      "text": "Layers are grouped by question: how people read it, the world of the text, and how it’s written. Below the text are the original words and grammar. Open this panel any time with the Layers button.",
-      "action": "open-layers"
-    },
-    {
-      "id": "glance",
-      "target": "glance",
-      "view": {
-        "book": "GEN",
-        "ch": 1,
-        "verse": 1,
-        "layers": "genre,structure",
-        "fold": "-",
-        "zoom": 2
-      },
-      "title": "At a glance",
-      "text": "At Book and Chapter zoom, this card sums up the passage: its outline, people, places, themes, and where readers disagree."
-    },
-    {
-      "id": "readings",
-      "target": "genre-band",
-      "view": {
-        "book": "GEN",
-        "ch": 1,
-        "verse": 1,
-        "layers": "genre,structure",
-        "fold": "-",
-        "zoom": 4
-      },
-      "title": "Several readings, side by side",
-      "text": "Where readers disagree, each row names its question ({sets}) and shows every reading in its own colour. None is ranked."
-    },
-    {
-      "id": "card",
-      "target": "reading-guide",
-      "view": {
-        "book": "GEN",
-        "ch": 1,
-        "verse": 1,
-        "layers": "genre,structure",
-        "fold": "-",
-        "zoom": 4
-      },
-      "action": "open-genre",
-      "title": "Open any band",
-      "text": "A band opens with what was found here and what it means, then what commentators from different traditions say about these verses. Each reading shows who holds it, and AI suggestions are always labelled."
-    },
-    {
-      "id": "sticky-bits",
-      "target": "sticky-bits",
-      "view": {
-        "book": "GEN",
-        "ch": 1,
-        "verse": 1,
-        "layers": "genre,structure",
-        "fold": "-",
-        "zoom": 4
-      },
-      "title": "Sticky Bits: the hard questions",
-      "text": "Some passages raise questions people struggle with, such as why God allows suffering. Sticky Bits gathers researched answers for the passage you are reading: what the texts say, why the question arises, and the main readings, each named with who holds it and never ranked."
-    },
-    {
-      "id": "highlight",
-      "target": "hl-toolbar",
-      "view": {
-        "book": "GEN",
-        "ch": 1,
-        "verse": 1,
-        "layers": "genre,structure",
-        "fold": "-",
-        "zoom": 4
-      },
-      "action": "hl-select",
-      "title": "Highlight and add a note",
-      "text": "Click a word, then another, or drag. Type a note if you like, then tap a colour: one tap saves both. You can rename the colours. Highlights need a free account. The tour saves nothing."
-    },
-    {
-      "id": "ask",
-      "target": "ask-bubble",
-      "view": {
-        "book": "GEN",
-        "ch": 1,
-        "verse": 1,
-        "layers": "genre,structure",
-        "fold": "-",
-        "zoom": 4
-      },
-      "action": "hl-ask",
-      "title": "Ask AI about those words",
-      "text": "Ask a question about the passage or the words you selected. Signed-in readers get an answer here in the app, built from this passage, its layers and Bible Zoom's commentators (a few free each day). You can also use your own ChatGPT or Claude, or a model on this device."
-    },
-    {
-      "id": "notes",
-      "target": "account",
-      "view": {
-        "book": "GEN",
-        "ch": 1,
-        "verse": 1,
-        "layers": "genre,structure",
-        "fold": "-",
-        "zoom": 4
-      },
-      "title": "Keep, print and back up your notes",
-      "text": "My notes, in the account menu, gathers everything you write. Print it, save a PDF, or download a backup you can restore later."
-    },
-    {
-      "id": "done",
-      "target": "share",
-      "view": {
-        "book": "GEN",
-        "ch": 1,
-        "verse": 1,
-        "layers": "genre,structure",
-        "fold": "-",
-        "zoom": 4
-      },
-      "title": "Share, and tell us what you think",
-      "text": "Share Bible Zoom or this passage from here. To report a problem or an idea, use Send feedback at the bottom of the page. Replay this tour any time from the ? button."
-    }
-  ]
+ "version": 3,
+ "about": "The first-visit tour (owner decision 2026-11-29, spec v0.45): the three key features only. Each feature has its own short guide the first time it is opened; the full walkthrough is tour/full.json. Steps target data-tour attributes; edit wording here, no code change needed.",
+ "steps": [
+  {
+   "id": "welcome",
+   "target": null,
+   "view": {
+    "book": "GEN",
+    "ch": 22,
+    "verse": 1,
+    "layers": "genre,structure",
+    "fold": "-",
+    "zoom": 4
+   },
+   "title": "Welcome to Bible Zoom",
+   "text": "A Bible you can read in layers: how each passage is written, the world it comes from, and how people have read it. Three things make it different."
+  },
+  {
+   "id": "layers",
+   "target": "tile-layers",
+   "view": {
+    "book": "GEN",
+    "ch": 22,
+    "verse": 1,
+    "layers": "genre,structure",
+    "fold": "-",
+    "zoom": 4
+   },
+   "title": "1. Layers",
+   "text": "Coloured bands above the text show what kind of writing it is, its outline, places, people and the original words. Two are on to start; add more from here."
+  },
+  {
+   "id": "profile",
+   "target": "tile-profile",
+   "view": {
+    "book": "GEN",
+    "ch": 22,
+    "verse": 1,
+    "layers": "genre,structure",
+    "fold": "-",
+    "zoom": 4
+   },
+   "title": "2. Your reading profile",
+   "text": "Ten questions about real passages show which of 16 ways of reading the Bible are closest to yours. It takes about three minutes and stays private."
+  },
+  {
+   "id": "sticky",
+   "target": "tile-sticky",
+   "view": {
+    "book": "GEN",
+    "ch": 22,
+    "verse": 1,
+    "layers": "genre,structure",
+    "fold": "-",
+    "zoom": 4
+   },
+   "title": "3. Sticky Bits",
+   "text": "Hard questions, fairly answered: what the texts say, and the main answers side by side with who holds them. A note appears when you read a passage one covers."
+  },
+  {
+   "id": "done",
+   "target": "help",
+   "view": {
+    "book": "GEN",
+    "ch": 22,
+    "verse": 1,
+    "layers": "genre,structure",
+    "fold": "-",
+    "zoom": 4
+   },
+   "title": "That’s it: start reading",
+   "text": "Each feature shows a short guide the first time you open it. The full tour is in the account menu, and this help button brings this one back."
+  }
+ ]
 }
