@@ -464,6 +464,81 @@
    "work": "Of Water and the Spirit",
    "url": "https://www.eighthdayinstitute.org/of-water-and-spirit-a-liturgical-study-of-baptism",
    "kind": "review"
+  },
+  {
+   "name": "Boethius",
+   "work": "The Consolation of Philosophy",
+   "url": "https://ccel.org/ccel/boethius/consolation.vi.html",
+   "kind": "text",
+   "note": "Book V"
+  },
+  {
+   "name": "John Calvin",
+   "work": "Institutes, Book III",
+   "url": "https://ccel.org/ccel/calvin/institutes.v.xxii.html",
+   "kind": "text",
+   "note": "Book III, ch. 21"
+  },
+  {
+   "name": "William Lane Craig",
+   "work": "The Only Wise God",
+   "url": "https://www.thegospelcoalition.org/themelios/review/the-only-wise-god-the-compatibility-of-divine-foreknowledge-and-human-freedom/",
+   "kind": "review"
+  },
+  {
+   "name": "Clark Pinnock",
+   "work": "The Openness of God",
+   "url": "https://ivpress.com/the-openness-of-god",
+   "kind": "book"
+  },
+  {
+   "name": "Gregory A. Boyd",
+   "work": "God of the Possible",
+   "url": "https://bakerpublishinggroup.com/books/god-of-the-possible/220310",
+   "kind": "book"
+  },
+  {
+   "name": "Julius Africanus",
+   "work": "Letter to Aristides",
+   "url": "https://www.ccel.org/ccel/schaff/npnf201.iii.vi.vii.html",
+   "kind": "text",
+   "note": "in Eusebius, Church History I.7"
+  },
+  {
+   "name": "Anthony Maas",
+   "work": "Genealogy of Christ",
+   "url": "https://www.newadvent.org/cathen/06410a.htm",
+   "kind": "text"
+  },
+  {
+   "name": "Pius XII",
+   "work": "Humani Generis",
+   "url": "https://www.vatican.va/content/pius-xii/en/encyclicals/documents/hf_p-xii_enc_12081950_humani-generis.html",
+   "kind": "text"
+  },
+  {
+   "name": "C. John Collins",
+   "work": "Did Adam and Eve Really Exist?",
+   "url": "https://www.crossway.org/books/did-adam-and-eve-really-exist-tpb/",
+   "kind": "book"
+  },
+  {
+   "name": "John H. Walton",
+   "work": "The Lost World of Adam and Eve",
+   "url": "https://www.thegospelcoalition.org/themelios/article/the-lost-world-of-adam-and-eve-a-review-essay/",
+   "kind": "review"
+  },
+  {
+   "name": "S. Joshua Swamidass",
+   "work": "The Genealogical Adam and Eve",
+   "url": "https://ivpress.com/the-genealogical-adam-and-eve",
+   "kind": "book"
+  },
+  {
+   "name": "Peter Enns",
+   "work": "The Evolution of Adam",
+   "url": "https://search.worldcat.org/oclc/729346790",
+   "kind": "book"
   }
  ]
 }
