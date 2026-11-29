@@ -84,7 +84,7 @@
         "zoom": 4
       },
       "title": "Or choose each layer",
-      "text": "Layers are grouped by question: how people read it, the world of the text, and how it’s written. Below the text are the original words and grammar. On a phone, open the panel with the Layers button. Open this panel any time with the Layers button.",
+      "text": "Layers are grouped by question: how people read it, the world of the text, and how it’s written. Below the text are the original words and grammar. Open this panel any time with the Layers button.",
       "action": "open-layers"
     },
     {
