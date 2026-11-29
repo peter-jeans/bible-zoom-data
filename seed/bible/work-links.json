@@ -327,6 +327,56 @@
    "work": "Four Views on Hell",
    "url": "https://zondervanacademic.com/products/four-views-on-hell1",
    "kind": "book"
+  },
+  {
+   "name": "Basil of Caesarea",
+   "work": "Hexaemeron",
+   "url": "https://www.newadvent.org/fathers/32012.htm",
+   "kind": "text",
+   "note": "Homily II"
+  },
+  {
+   "name": "John C. Whitcomb",
+   "work": "The Genesis Flood",
+   "url": "https://en.wikipedia.org/wiki/The_Genesis_Flood",
+   "kind": "review"
+  },
+  {
+   "name": "Henry M. Morris",
+   "work": "The Genesis Flood",
+   "url": "https://en.wikipedia.org/wiki/The_Genesis_Flood",
+   "kind": "review"
+  },
+  {
+   "name": "Hugh Ross",
+   "work": "A Matter of Days",
+   "url": "https://www.logos.com/product/5290/a-matter-of-days",
+   "kind": "book"
+  },
+  {
+   "name": "Candida R. Moss",
+   "work": "A Note on the Death of Judas in Papias",
+   "url": "https://research.birmingham.ac.uk/files/77433625/Moss_A_note_on_the_death_of_Judas_in_Papias_New_Testament_Studies_2019.pdf",
+   "kind": "article"
+  },
+  {
+   "name": "Bart D. Ehrman",
+   "work": "The Death of Judas in the NT",
+   "url": "https://ehrmanblog.org/the-death-of-judas-in-the-nt/",
+   "kind": "article"
+  },
+  {
+   "name": "Ian Paul",
+   "work": "Does the death of Judas tell us we cannot trust the NT?",
+   "url": "https://www.psephizo.com/biblical-studies/does-the-death-of-judas-tell-us-we-cannot-trust-the-nt/",
+   "kind": "article"
+  },
+  {
+   "name": "Matthew Henry",
+   "work": "Exposition of the Old and New Testaments",
+   "url": "https://www.biblegateway.com/resources/matthew-henry/Acts.1.15-Acts.1.26",
+   "kind": "text",
+   "note": "on Acts 1:15–26"
   }
  ]
 }
