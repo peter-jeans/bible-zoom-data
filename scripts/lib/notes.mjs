@@ -30,6 +30,14 @@ function clean(note) {
     .replace(/\s+/g, ' ')
     .trim();
 }
+// Owner instruction 2026-11-29: readers get what a figure means, not advice to translators. Sentences
+// addressed to translators ("If this would not be clear in your language…") are dropped.
+const FOR_TRANSLATORS = /\b(your language|your translation|your readers|translate (this|these|it|the)|translat(e|ing) (the|these) words|you (could|can|may|should|might) (use|translate|express|state|say|show|indicate|make|write|provide|reword)|in the text of your translation|it may be (helpful|clearer) to)\b/i;
+export function forReaders(text) {
+  const sentences = text.match(/[^.!?]+[.!?]+(\s+|$)|[^.!?]+$/g) || [text];
+  const kept = sentences.filter(x => !FOR_TRANSLATORS.test(x)).join('').trim();
+  return kept || text;
+}
 function firstSentence(text, max) {
   const m = /^(.+?[.!?])(\s|$)/.exec(text);
   let s = (m ? m[1] : text).trim();
@@ -53,7 +61,7 @@ export function notesToTags(tsv) {
     const ref = /^(\d+):(\d+)(?:-(\d+))?$/.exec(f[cRef] || '');
     if (!ref) continue;
     const ch = +ref[1], start = +ref[2], end = +(ref[3] || ref[2]);
-    const text = clean(f[cNote] || '');
+    const text = forReaders(clean(f[cNote] || ''));
     const summary = firstSentence(text, 110);
     const detail = text.length > 400 ? text.slice(0, 399).replace(/\s+\S*$/, '') + '…' : text;
     const base = { start, end, status: 'SETTLED', source: 'uw-tn', witnesses: 1, ref: f[cId] };

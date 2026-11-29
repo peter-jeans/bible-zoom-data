@@ -130,6 +130,20 @@ const lastVerseOf = (book, ch) => textCache[book]?.KJV[ch]?.at(-1)?.number || 0;
 // cover at least the registry threshold of verses is marked "figurative" by rule.
 const litGroup = (registry.groups || []).find(g => g.id === 'Literature');
 const FIG_THRESHOLD = litGroup?.figurative_threshold ?? 0.4;
+const FIG_LIST_MAX = 6;
+function figureList(tropes, a, z) {
+  const inRange = tropes.filter(t => t.start >= a && t.start <= z);
+  const seen = new Set(), lines = [];
+  for (const t of inRange) {
+    const key = `${t.start}|${t.detail}`;
+    if (seen.has(key) || lines.length >= FIG_LIST_MAX) continue;
+    seen.add(key);
+    const v = t.start === t.end ? `Verse ${t.start}` : `Verses ${t.start}–${t.end}`;
+    lines.push(`${v} (${(t.figure || 'figure').toLowerCase()}): ${t.detail || t.label}`);
+  }
+  const more = inRange.length - lines.length;
+  return [`The images in these verses, and what they may mean (from unfoldingWord's translation notes):`, ...lines, ...(more > 0 ? [`…and ${more} more in this passage; open the Imagery or Figures layer to see them all.`] : [])].join('\n\n');
+}
 function figurativeMode(sections = [], tropes, last) {
   const units = sections.filter(t => t.category === 'section');
   const spans = units.length ? units.map(t => [t.start, Math.min(t.end, last)]) : [[1, last]];
@@ -143,7 +157,10 @@ function figurativeMode(sections = [], tropes, last) {
     if (n >= 2 && hit / n >= FIG_THRESHOLD) out.push({
       category: 'symbolic', label: 'figurative (metaphor-rich)', share: Math.round(100 * hit / n), start: a, end: z,
       status: 'SINGLE_PROPOSAL', method: 'rule', rule: 'trope-density', source: 'uw-tn', witnesses: 1,
-      detail: `Found by a rule: ${hit} of ${n} verses here carry a metaphor or simile in unfoldingWord's notes (threshold ${Math.round(FIG_THRESHOLD * 100)}%). Rules can be wrong; check the text.`,
+      // Owner instruction 2026-11-29: lead with substance. The card names each figure and what
+      // unfoldingWord's notes say it means; how the passage was picked goes in method_note.
+      detail: figureList(tropes, a, z),
+      method_note: `Found by a rule: ${hit} of ${n} verses here carry a metaphor or simile in unfoldingWord's notes (threshold ${Math.round(FIG_THRESHOLD * 100)}%). Rules can be wrong; check the text.`,
     });
   }
   return out;
