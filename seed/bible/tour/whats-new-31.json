@@ -72,7 +72,7 @@
       },
       "action": "hl-ask",
       "title": "Ask AI about those words",
-      "text": "The sparkle button asks about the words you selected. Use your own ChatGPT or Claude, or a model on this device. Nothing is sent until you press a button."
+      "text": "Ask a question about the passage or the words you selected. Signed-in readers get an answer here in the app, built from this passage, its layers and Bible Zoom's commentators (a few free each day). You can also use your own ChatGPT or Claude, or a model on this device."
     },
     {
       "id": "notes",

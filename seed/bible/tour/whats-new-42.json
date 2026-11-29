@@ -1,0 +1,64 @@
+{
+  "version": 2,
+  "about": "What's new (spec v0.42): offered once to readers who saw an earlier tour. Sticky Bits, richer layer cards and answers in the app.",
+  "steps": [
+    {
+      "id": "sticky-bits",
+      "target": "sticky-bits",
+      "view": {
+        "book": "GEN",
+        "ch": 1,
+        "verse": 1,
+        "layers": "genre,structure",
+        "fold": "-",
+        "zoom": 4
+      },
+      "title": "Sticky Bits: the hard questions",
+      "text": "Some passages raise questions people struggle with, such as why God allows suffering. Sticky Bits gathers researched answers for the passage you are reading: what the texts say, why the question arises, and the main readings, each named with who holds it and never ranked."
+    },
+    {
+      "id": "card",
+      "target": "reading-guide",
+      "view": {
+        "book": "GEN",
+        "ch": 1,
+        "verse": 1,
+        "layers": "genre,structure",
+        "fold": "-",
+        "zoom": 4
+      },
+      "action": "open-genre",
+      "title": "Open any band",
+      "text": "A band opens with what was found here and what it means, then what commentators from different traditions say about these verses. Each reading shows who holds it, and AI suggestions are always labelled."
+    },
+    {
+      "id": "ask",
+      "target": "ask-bubble",
+      "view": {
+        "book": "GEN",
+        "ch": 1,
+        "verse": 1,
+        "layers": "genre,structure",
+        "fold": "-",
+        "zoom": 4
+      },
+      "action": "hl-ask",
+      "title": "Answers in the app",
+      "text": "Ask a question about the passage or the words you selected. Signed-in readers get an answer here in the app, built from this passage, its layers and Bible Zoom's commentators (a few free each day). You can also use your own ChatGPT or Claude, or a model on this device."
+    },
+    {
+      "id": "done",
+      "target": "share",
+      "view": {
+        "book": "GEN",
+        "ch": 1,
+        "verse": 1,
+        "layers": "genre,structure",
+        "fold": "-",
+        "zoom": 4
+      },
+      "title": "Share, and tell us what you think",
+      "text": "Share Bible Zoom or this passage from here. To report a problem or an idea, use Send feedback at the bottom of the page. Replay this tour any time from the ? button."
+    }
+  ]
+}
