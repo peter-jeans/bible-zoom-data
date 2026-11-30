@@ -1,5 +1,5 @@
 {
- "version": 4,
+ "version": 5,
  "about": "What's new for returning readers (spec v0.46): the Jonah tour, the same steps as the first-visit tour (tour/intro.json). Keep the two in step.",
  "steps": [
   {
@@ -31,20 +31,6 @@
    "text": "These coloured bands are layers. This one shows ways of reading the book: as history, as a comic parable, or as a story of repentance that Jewish communities read every Yom Kippur. Readers have disagreed for centuries, and Bible Zoom shows the readings side by side."
   },
   {
-   "id": "marker",
-   "target": "card-marker",
-   "view": {
-    "book": "JON",
-    "ch": 1,
-    "verse": 17,
-    "layers": "genre,structure",
-    "fold": "-",
-    "zoom": 4
-   },
-   "title": "A ? marks a hard question",
-   "text": "Here is the verse everyone remembers: “Jonah was in the belly of the fish three days and three nights.” The ? above it opens a Hard Question: a researched card on the question people actually ask."
-  },
-  {
    "id": "card",
    "target": "sticky-card",
    "view": {
@@ -57,6 +43,7 @@
    },
    "action": "open-card",
    "title": "Did this really happen?",
+   "prompt": "Here is the verse everyone remembers: “Jonah was in the belly of the fish three days and three nights.” The ? above it opens a Hard Question: a researched card on the question people actually ask. Your turn: click the ? above the verse.",
    "text": "The card sets out the main answers with who holds them: a real event that Jesus took as a sign of his resurrection; a comic, fictional parable; a story about repentance and mercy; a story told with irony. They are listed, not ranked. Scroll to see each one and the works it comes from."
   },
   {
@@ -72,21 +59,51 @@
    },
    "action": "open-genre",
    "title": "Open any band to go deeper",
-   "text": "Tap a band and it opens what was found, who says so, and what it means for reading the verse. Each reading names its source, so you can check it yourself."
+   "text": "Tap a band and it opens what was found, who says so, and what it means for reading the verse. Each reading names its source, so you can check it yourself.",
+   "prompt": "Close readings live in the bands. Your turn: click the name at the start of the highlighted band, Ways of reading, to open it."
   },
   {
-   "id": "places",
-   "target": "stave-places",
+   "id": "layers-open",
+   "target": null,
    "view": {
     "book": "JON",
     "ch": 1,
     "verse": 1,
-    "layers": "genre,places,nature",
+    "layers": "genre,structure",
     "fold": "-",
     "zoom": 2
    },
-   "title": "The world of the text",
-   "text": "Add layers to see the world behind the story. Places: God sends Jonah east to Nineveh, but he heads for Joppa and takes ship for Tarshish, probably in the far west of the Mediterranean, in the opposite direction."
+   "click": ".bz-layers-btn",
+   "keep": true,
+   "advance": true,
+   "title": "The world behind the text",
+   "prompt": "Layers also show the world behind the story: its places, its sea and storm, its people. Your turn: click Layers to open the layer panel.",
+   "text": "The layer panel lists everything Bible Zoom can show."
+  },
+  {
+   "id": "places-on",
+   "target": null,
+   "click": ".bz-layer[data-layer=\"places\"] label",
+   "advance": true,
+   "title": "Turn on Places",
+   "prompt": "This panel lists every layer. Your turn: under World, tick Places to add it to the page.",
+   "text": "Places is now on the page."
+  },
+  {
+   "id": "places",
+   "target": "layer-card",
+   "view": {
+    "book": "JON",
+    "ch": 1,
+    "verse": 1,
+    "layers": "genre,structure,places",
+    "fold": "-",
+    "zoom": 2
+   },
+   "click": "[data-tour=\"stave-places\"] .bz-stave-name",
+   "title": "Where Jonah went",
+   "prompt": "Places is now a band under the text. Your turn: click Places, at the start of its band, to see what it found.",
+   "text": "God sends Jonah east to Nineveh, but he heads for Joppa and takes ship for Tarshish, probably in the far west of the Mediterranean: the opposite direction. The map shows the route, and every place names its source."
   },
   {
    "id": "nature",
@@ -100,7 +117,7 @@
     "zoom": 2
    },
    "title": "Sea, storm and a great fish",
-   "text": "The nature layer tracks the sea, the storm and the animals. The Hebrew says “a great fish”, not a whale. Small details like this are where readings begin to differ."
+   "text": "We have also turned on Nature, which tracks the sea, the storm and the animals. The Hebrew says “a great fish”, not a whale. Small details like this are where readings begin to differ."
   },
   {
    "id": "done",
