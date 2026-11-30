@@ -45,10 +45,10 @@
    },
    "action": "open-card",
    "title": "Did this really happen?",
-   "prompt": "Here is the verse everyone remembers: “Jonah was in the belly of the fish three days and three nights.” The highlighted ? above it is a Hard Question button. It opens a researched card on the question people actually ask about this verse. Your turn: click the ?.",
+   "prompt": "Here is the verse everyone remembers: “Jonah was in the belly of the fish three days and three nights.” The highlighted ? above it opens a ? Card (a Question Card): a researched card on the question people actually ask about this verse. Your turn: click the ?.",
    "text": "The card sets out the main answers with who holds them: a real event that Jesus took as a sign of his resurrection; a comic, fictional parable; a story about repentance and mercy; a story told with irony. They are listed, not ranked. Scroll to see each one and the works it comes from.",
    "place": "bottom-right",
-   "note": "Hard Question"
+   "note": "? Card"
   },
   {
    "id": "readings",
@@ -137,7 +137,7 @@
     "zoom": 2
    },
    "title": "Many perspectives, side by side",
-   "text": "Every way of reading Jonah is an interpretation, including the literal one: deciding that a story is straightforward history is itself a reading. Bible Zoom shows the main perspectives fairly, with their sources, and leaves the judging to you. A ? above a verse opens the Hard Question about that verse; the Hard Questions button above the text lists every one, starting with those for the chapter you are reading. The Guides button, top right, brings this guide back and lists every other guide."
+   "text": "Every way of reading Jonah is an interpretation, including the literal one: deciding that a story is straightforward history is itself a reading. Bible Zoom shows the main perspectives fairly, with their sources, and leaves the judging to you. A ? above a verse opens the ? Card about that verse; the ? Cards button above the text lists every one, starting with those for the chapter you are reading. The Guides button, top right, brings this guide back and lists every other guide."
   }
  ]
 }
