@@ -900,6 +900,30 @@
    "work": "Universe of Faiths",
    "url": "https://en.wikipedia.org/wiki/John_Hick",
    "kind": "review"
+  },
+  {
+   "name": "Josephus",
+   "work": "Antiquities",
+   "url": "https://penelope.uchicago.edu/josephus/ant-6.html",
+   "kind": "text"
+  },
+  {
+   "name": "Richard Bauckham",
+   "work": "Climax of Prophecy",
+   "url": "https://firstthings.com/beastly-number/",
+   "kind": "review"
+  },
+  {
+   "name": "Bryant G. Wood",
+   "work": "Jericho",
+   "url": "https://cojs.org/did_the_israelites_conquer_jericho/",
+   "kind": "article"
+  },
+  {
+   "name": "Kathleen Kenyon",
+   "work": "Digging Up Jericho",
+   "url": "https://www.nationalgeographic.com/history/article/fall-of-jericho-oldest-city-bible-archeology",
+   "kind": "review"
   }
  ]
 }
