@@ -1,5 +1,5 @@
 {
- "version": 6,
+ "version": 7,
  "about": "What's new for returning readers (spec v0.46): the Jonah tour, the same steps as the first-visit tour (tour/intro.json). Keep the two in step.",
  "steps": [
   {
@@ -18,7 +18,7 @@
   },
   {
    "id": "kind",
-   "target": "stave-genre",
+   "target": "layer-card",
    "view": {
     "book": "JON",
     "ch": 1,
@@ -28,9 +28,13 @@
     "zoom": 2
    },
    "title": "What kind of story is this?",
-   "text": "These coloured bands are layers. This one shows ways of reading the book: as history, as a comic parable, or as a story of repentance that Jewish communities read every Yom Kippur. Readers have disagreed for centuries, and Bible Zoom shows the readings side by side.",
+   "text": "Readers have taken Jonah as history, as a comic parable, or as a story of repentance that Jewish communities read every Yom Kippur. The card shows each reading side by side, with its source. Close the card when you are ready to go on.",
    "place": "right-middle",
-   "arrow": true
+   "arrow": true,
+   "action": "open-genre",
+   "close": true,
+   "note": "Ways of reading",
+   "prompt": "These coloured bands are layers. This one, Ways of reading, shows how people have read the book. Your turn: click the name at the start of the band to open it."
   },
   {
    "id": "card",
@@ -45,27 +49,28 @@
    },
    "action": "open-card",
    "title": "Did this really happen?",
-   "prompt": "Here is the verse everyone remembers: “Jonah was in the belly of the fish three days and three nights.” The highlighted ? above it opens a ? Card (a Question Card): a researched card on the question people actually ask about this verse. Your turn: click the ?.",
+   "prompt": "Here is the verse everyone remembers: “Jonah was in the belly of the fish three days and three nights.” The highlighted ? above it is the question button. Your turn: click it to open the ? Card for this verse.",
    "text": "The card sets out the main answers with who holds them: a real event that Jesus took as a sign of his resurrection; a comic, fictional parable; a story about repentance and mercy; a story told with irony. They are listed, not ranked. Scroll to see each one and the works it comes from.",
    "place": "bottom-right",
-   "note": "? Card"
+   "note": "Question button"
   },
   {
-   "id": "readings",
-   "target": "reading-guide",
+   "id": "reception",
+   "target": "layer-card",
    "view": {
     "book": "JON",
     "ch": 1,
     "verse": 17,
-    "layers": "genre,structure",
+    "layers": "genre,structure,reception",
     "fold": "-",
     "zoom": 4
    },
-   "action": "open-genre",
-   "title": "Open any band to go deeper",
-   "text": "Tap a band and it opens what was found, who says so, and what it means for reading the verse. Each reading names its source, so you can check it yourself.",
-   "prompt": "Close readings live in the bands. Your turn: click the name at the start of the highlighted band, Ways of reading, to open it.",
-   "place": "bottom-right"
+   "click": "[data-tour=\"stave-reception\"] .bz-stave-name",
+   "note": "Reception",
+   "place": "bottom-right",
+   "title": "What commentators said",
+   "prompt": "We have added another layer: Reception, how this verse has been read through history. Your turn: click Reception, at the start of its band, to open it.",
+   "text": "Reception gathers what commentators have written on this verse, from Tertullian and the Church Fathers to Matthew Henry, each with a link to their own words. Like every layer, it names its sources so you can check them yourself."
   },
   {
    "id": "layers-open",
