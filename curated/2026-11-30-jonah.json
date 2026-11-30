@@ -1,0 +1,43 @@
+{
+ "batch": "2026-11-30-jonah",
+ "drafted": "2026-11-30",
+ "curated_by": "Owner request for the Jonah first-visit tour, drafted by Claude (Claude Code); each reading names a published proponent. Owner review pending.",
+ "note": "Curated, sourced readings (not AI). Options are equal and unranked. Spans: end 0 = last verse of the chapter.",
+ "groups": [
+  {
+   "layer": "genre",
+   "group": "jon-story",
+   "join": true,
+   "passages": [
+    [
+     "JON",
+     1,
+     1,
+     4,
+     0
+    ]
+   ],
+   "title": "Jonah: what kind of story is it?",
+   "options": [
+    {
+     "category": "historiographic",
+     "label": "Historical narrative",
+     "source": "augustine-ep102",
+     "detail": "Augustine (Letter 102) treats Jonah as a real event: if God works miracles at all, there is no reason to disbelieve this one, and Jesus himself took Jonah's three days in the fish as a sign of his death and resurrection (Matthew 12:39–40)."
+    },
+    {
+     "category": "comic",
+     "label": "Comic parable (satire)",
+     "source": "miles-1975",
+     "detail": "John A. Miles ('Laughing at the Bible: Jonah as Parody', 1975) reads the book as deliberate comedy: a prophet who flees, a fish, a whole city and its cattle repenting, and a prophet sulking at God's mercy. It was told to provoke, not to record history."
+    },
+    {
+     "category": "liturgical",
+     "label": "Story of repentance (read on Yom Kippur)",
+     "source": "karo-sa-622",
+     "detail": "In Jewish practice the whole book is read on the afternoon of Yom Kippur, the Day of Atonement (Shulchan Arukh, Orach Chayim 622:2), because it shows Nineveh repenting and God relenting (Talmud, Megillah 31a)."
+    }
+   ]
+  }
+ ]
+}
