@@ -1,6 +1,6 @@
 {
  "about": "Where readers can check a cited work for themselves (owner request 2026-11-29). Matched by proponent name and a phrase from the work. kind: text = the work itself, free to read; article = the author's own article online; book = where to find the book; review = a description or review of it. Only links checked on the date given.",
- "checked": "2026-11-29",
+ "checked": "2026-11-30",
  "links": [
   {
    "name": "John Calvin",
@@ -695,6 +695,90 @@
    "name": "C. S. Lewis",
    "work": "The Problem of Pain",
    "url": "https://en.wikipedia.org/wiki/The_Problem_of_Pain",
+   "kind": "review"
+  },
+  {
+   "name": "John Owen",
+   "work": "Perseverance",
+   "url": "https://ccel.org/ccel/owen/perseverance",
+   "kind": "text"
+  },
+  {
+   "name": "John Wesley",
+   "work": "Serious Thoughts",
+   "url": "https://wesleyscholar.com/wp-content/uploads/2021/05/08-Serious-Thoughts-Perseverance-of-Saints-1751.pdf",
+   "kind": "text"
+  },
+  {
+   "name": "I. Howard Marshall",
+   "work": "Kept by the Power",
+   "url": "https://openlibrary.org/isbn/0871233045",
+   "kind": "book"
+  },
+  {
+   "name": "Thomas R. Schreiner",
+   "work": "Race Set Before Us",
+   "url": "https://academic.ivpress.com/the-race-set-before-us",
+   "kind": "book"
+  },
+  {
+   "name": "Council of Trent",
+   "work": "Justification",
+   "url": "https://history.hanover.edu/texts/trent/ct06.html",
+   "kind": "text"
+  },
+  {
+   "name": "Rashi",
+   "work": "2 Samuel 21:19",
+   "url": "https://www.sefaria.org/Rashi_on_II_Samuel.21.19",
+   "kind": "text"
+  },
+  {
+   "name": "John H. Walton",
+   "work": "Celestial Omen",
+   "url": "https://biblearchaeology.org/research-articles/joshuas-long-day-and-mesopotamian-celestial-omen-texts/",
+   "kind": "review"
+  },
+  {
+   "name": "Colin J. Humphreys",
+   "work": "Solar eclipse",
+   "url": "https://ui.adsabs.harvard.edu/abs/2017A&G....58e5.39H",
+   "kind": "article"
+  },
+  {
+   "name": "Gordon Oeste",
+   "work": "Day Like No Other",
+   "url": "https://www.galaxie.com/article/jets57-4-02",
+   "kind": "article"
+  },
+  {
+   "name": "Ignatius of Antioch",
+   "work": "Smyrnaeans",
+   "url": "https://www.newadvent.org/fathers/0109.htm",
+   "kind": "text"
+  },
+  {
+   "name": "John Calvin",
+   "work": "4.3.8",
+   "url": "https://ccel.org/ccel/calvin/institutes/institutes.vi.iv.html",
+   "kind": "text"
+  },
+  {
+   "name": "John Calvin",
+   "work": "3.24",
+   "url": "https://ccel.org/ccel/calvin/institutes/institutes.v.xxv.html",
+   "kind": "text"
+  },
+  {
+   "name": "John Cotton",
+   "work": "Keyes",
+   "url": "https://ccel.org/ccel/cotton_john/keyes",
+   "kind": "text"
+  },
+  {
+   "name": "J. B. Lightfoot",
+   "work": "Christian Ministry",
+   "url": "https://www.ccel.org/ccel/lindsay/early_church.xiii.html",
    "kind": "review"
   }
  ]
