@@ -1,6 +1,6 @@
 {
- "version": 5,
- "about": "The first-visit tour (owner request 2026-11-30, spec v0.46): a short dive into Jonah that shows Bible Zoom's key ideas through one story everyone half-knows: the ? card, ways of reading, places and nature layers, and that every reading, including the literal one, is an interpretation. Each feature still has its own first-use guide; the full walkthrough is tour/full.json. Steps with \"click\" or a known \"action\" wait for the reader to click the control themselves (owner 2026-11-30); \"prompt\" is shown until they do. Steps target data-tour attributes; edit wording here, no code change needed.",
+ "version": 6,
+ "about": "The first-visit tour (owner request 2026-11-30, spec v0.46): a short dive into Jonah that shows Bible Zoom's key ideas through one story everyone half-knows: the ? card, ways of reading, places and nature layers, and that every reading, including the literal one, is an interpretation. Each feature still has its own first-use guide; the full walkthrough is tour/full.json. Steps with \"click\" or a known \"action\" wait for the reader to click the control themselves (owner 2026-11-30); \"prompt\" is shown until they do. \"place\" (right-middle, bottom-right, top-right) fixes where the guide card sits, \"arrow\" points it at its target and \"note\" names the control being clicked. Steps target data-tour attributes; edit wording here, no code change needed.",
  "steps": [
   {
    "id": "welcome",
@@ -14,7 +14,7 @@
     "zoom": 2
    },
    "title": "Going deeper: what's with Jonah?",
-   "text": "A prophet runs from God, is swallowed by a great fish, and preaches to the enemy city, who all repent. Then he sulks. Most people know the fish. Few know what the story is really doing. Let's look closer."
+   "text": "A prophet runs from God, is swallowed by a great fish, and preaches to the enemy city, who all repent. Then he sulks. Most people know the fish. But how many know what the story is really doing? Let's look closer."
   },
   {
    "id": "kind",
@@ -28,7 +28,9 @@
     "zoom": 2
    },
    "title": "What kind of story is this?",
-   "text": "These coloured bands are layers. This one shows ways of reading the book: as history, as a comic parable, or as a story of repentance that Jewish communities read every Yom Kippur. Readers have disagreed for centuries, and Bible Zoom shows the readings side by side."
+   "text": "These coloured bands are layers. This one shows ways of reading the book: as history, as a comic parable, or as a story of repentance that Jewish communities read every Yom Kippur. Readers have disagreed for centuries, and Bible Zoom shows the readings side by side.",
+   "place": "right-middle",
+   "arrow": true
   },
   {
    "id": "card",
@@ -43,8 +45,10 @@
    },
    "action": "open-card",
    "title": "Did this really happen?",
-   "prompt": "Here is the verse everyone remembers: “Jonah was in the belly of the fish three days and three nights.” The ? above it opens a Hard Question: a researched card on the question people actually ask. Your turn: click the ? above the verse.",
-   "text": "The card sets out the main answers with who holds them: a real event that Jesus took as a sign of his resurrection; a comic, fictional parable; a story about repentance and mercy; a story told with irony. They are listed, not ranked. Scroll to see each one and the works it comes from."
+   "prompt": "Here is the verse everyone remembers: “Jonah was in the belly of the fish three days and three nights.” The highlighted ? above it is a Hard Question button. It opens a researched card on the question people actually ask about this verse. Your turn: click the ?.",
+   "text": "The card sets out the main answers with who holds them: a real event that Jesus took as a sign of his resurrection; a comic, fictional parable; a story about repentance and mercy; a story told with irony. They are listed, not ranked. Scroll to see each one and the works it comes from.",
+   "place": "bottom-right",
+   "note": "Hard Question"
   },
   {
    "id": "readings",
@@ -60,29 +64,30 @@
    "action": "open-genre",
    "title": "Open any band to go deeper",
    "text": "Tap a band and it opens what was found, who says so, and what it means for reading the verse. Each reading names its source, so you can check it yourself.",
-   "prompt": "Close readings live in the bands. Your turn: click the name at the start of the highlighted band, Ways of reading, to open it."
+   "prompt": "Close readings live in the bands. Your turn: click the name at the start of the highlighted band, Ways of reading, to open it.",
+   "place": "bottom-right"
   },
   {
    "id": "layers-open",
-   "target": null,
+   "target": "layers-button",
    "view": {
     "book": "JON",
     "ch": 1,
-    "verse": 1,
+    "verse": 3,
     "layers": "genre,structure",
     "fold": "-",
-    "zoom": 2
+    "zoom": 3
    },
    "click": ".bz-layers-btn",
    "keep": true,
    "advance": true,
    "title": "The world behind the text",
-   "prompt": "Layers also show the world behind the story: its places, its sea and storm, its people. Your turn: click Layers to open the layer panel.",
+   "prompt": "Now the verses where Jonah runs away (1:1–3), shown as text. Layers also show the world behind the story: its places, its sea and storm. Your turn: click Layers to open the layer panel.",
    "text": "The layer panel lists everything Bible Zoom can show."
   },
   {
    "id": "places-on",
-   "target": null,
+   "target": "layers",
    "click": ".bz-layer[data-layer=\"places\"] label",
    "advance": true,
    "title": "Turn on Places",
@@ -95,15 +100,16 @@
    "view": {
     "book": "JON",
     "ch": 1,
-    "verse": 1,
+    "verse": 3,
     "layers": "genre,structure,places",
     "fold": "-",
-    "zoom": 2
+    "zoom": 3
    },
    "click": "[data-tour=\"stave-places\"] .bz-stave-name",
    "title": "Where Jonah went",
    "prompt": "Places is now a band under the text. Your turn: click Places, at the start of its band, to see what it found.",
-   "text": "God sends Jonah east to Nineveh, but he heads for Joppa and takes ship for Tarshish, probably in the far west of the Mediterranean: the opposite direction. The map shows the route, and every place names its source."
+   "text": "God sends Jonah east to Nineveh, but he heads for Joppa and takes ship for Tarshish, probably in the far west of the Mediterranean: the opposite direction. Each place names its source.",
+   "place": "bottom-right"
   },
   {
    "id": "nature",
@@ -111,10 +117,10 @@
    "view": {
     "book": "JON",
     "ch": 1,
-    "verse": 1,
+    "verse": 3,
     "layers": "genre,places,nature",
     "fold": "-",
-    "zoom": 2
+    "zoom": 3
    },
    "title": "Sea, storm and a great fish",
    "text": "We have also turned on Nature, which tracks the sea, the storm and the animals. The Hebrew says “a great fish”, not a whale. Small details like this are where readings begin to differ."
@@ -131,7 +137,7 @@
     "zoom": 2
    },
    "title": "Many perspectives, side by side",
-   "text": "Every way of reading Jonah is an interpretation, including the literal one: deciding that a story is straightforward history is itself a reading. Bible Zoom shows the main perspectives fairly, with their sources, and leaves the judging to you. Each feature has a short guide the first time you open it, and the ? button brings this tour back."
+   "text": "Every way of reading Jonah is an interpretation, including the literal one: deciding that a story is straightforward history is itself a reading. Bible Zoom shows the main perspectives fairly, with their sources, and leaves the judging to you. A ? above a verse opens the Hard Question about that verse; the Hard Questions button above the text lists every one, starting with those for the chapter you are reading. The Guides button, top right, brings this guide back and lists every other guide."
   }
  ]
 }

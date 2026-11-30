@@ -1,0 +1,15 @@
+{
+ "about": "Guides listed under the Guides button (spec v0.46, owner 2026-11-30). Add a guide by adding tour/<id>.json and a line here; passage guides can be added the same way.",
+ "guides": [
+  {
+   "id": "intro",
+   "title": "Going deeper with Jonah",
+   "blurb": "The first-visit guide: a Hard Question, ways of reading, and the layers behind the story."
+  },
+  {
+   "id": "full",
+   "title": "The full tour",
+   "blurb": "Every part of Bible Zoom, step by step, using Genesis 1."
+  }
+ ]
+}
