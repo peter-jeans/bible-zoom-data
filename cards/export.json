@@ -1,5 +1,138 @@
 {
  "schema": "bible-zoom-cards-export/1",
  "source": "Bible Zoom app (Base44), approved study cards",
- "cards": []
+ "cards": [
+  {
+   "card_id": "two-creation-accounts",
+   "kind": "question",
+   "title": "Why are there two creation accounts in Genesis?",
+   "passages": [
+    "GEN 1:1-31",
+    "GEN 2:1-25"
+   ],
+   "traditions": [
+    "jewish",
+    "critical",
+    "evangelical",
+    "literary"
+   ],
+   "content": {
+    "topic": "contradiction",
+    "support": false,
+    "question": "Why are there two creation accounts in Genesis 1 and 2?",
+    "phrasings": [
+     "two creation stories",
+     "genesis 1 and 2 contradiction",
+     "were animals made before or after man",
+     "two creation accounts genesis",
+     "jahwist and priestly creation",
+     "documentary hypothesis genesis",
+     "why does genesis 2 repeat creation",
+     "order of creation genesis 2",
+     "adam created before animals"
+    ],
+    "texts": "Genesis 1:1–2:3 tells of creation in six days, ending with humans, male and female, made together in God's image (Genesis 1:26–27); it calls God Elohim, 'God'.\n\nGenesis 2:4–25 begins again: 'in the day that the LORD God made the earth and the heavens'. A man is formed from dust and given breath; then a garden is planted, animals are formed and brought to him, and finally the woman is made from his side (Genesis 2:7–22). This account calls God 'the LORD God' (YHWH Elohim).",
+    "arises": "The two accounts differ in style, in the name for God, and apparently in order: in Genesis 1 animals come before humans, and man and woman are made together; in Genesis 2 the man seems to come first, then animals, then the woman. Readers ask whether these are two sources, two complementary angles, or one carefully designed story.",
+    "readings": [
+     {
+      "title": "Two sources, joined",
+      "traditions": [
+       "Historical-critical"
+      ],
+      "summary": "Genesis combines older written sources. Genesis 1 comes from the Priestly source (P), and Genesis 2 from an older source that calls God YHWH (the 'Yahwist', J). The differences in style, divine name and order are the marks of the seam.",
+      "key_texts": [
+       "GEN 2:4",
+       "GEN 1:27",
+       "GEN 2:7"
+      ],
+      "strengths": "Explains the change of name for God, the change of style and the differences in order in one account.",
+      "questions": "Many scholars now doubt the classic four-source model in its details, and others argue the differences are deliberate rather than accidental.",
+      "proponents": [
+       {
+        "name": "Julius Wellhausen",
+        "work": "Prolegomena to the History of Israel",
+        "year": 1883
+       }
+      ]
+     },
+     {
+      "title": "One author, two purposes",
+      "traditions": [
+       "Jewish scholarship",
+       "Conservative"
+      ],
+      "summary": "The differences do not require two sources. The divine names carry different meanings: Elohim for God as Creator of the universe, YHWH for God in personal relationship with people. Genesis 2 is not a second creation story but a closer look at the making of humanity, set within the sixth day.",
+      "key_texts": [
+       "GEN 1:1",
+       "GEN 2:4",
+       "GEN 2:7"
+      ],
+      "strengths": "Accounts for the names and the shift of focus without dividing the text.",
+      "questions": "Critics reply that the apparent differences in order are hard to explain as a change of focus alone.",
+      "proponents": [
+       {
+        "name": "Umberto Cassuto",
+        "work": "The Documentary Hypothesis and the Composition of the Pentateuch",
+        "year": 1941
+       }
+      ]
+     },
+     {
+      "title": "Two sides of every human being",
+      "traditions": [
+       "Jewish thought"
+      ],
+      "summary": "The two accounts portray two sides of human nature. 'Adam the first' (Genesis 1) is made in God's image to master and build the world; 'Adam the second' (Genesis 2) is formed from dust, seeks God and companionship, and is lonely without them. Every person lives with both callings.",
+      "key_texts": [
+       "GEN 1:28",
+       "GEN 2:15",
+       "GEN 2:18"
+      ],
+      "strengths": "Draws spiritual meaning from the differences instead of explaining them away.",
+      "questions": "It is a theological reading and does not try to settle how the text came to be.",
+      "proponents": [
+       {
+        "name": "Joseph B. Soloveitchik",
+        "work": "The Lonely Man of Faith",
+        "year": 1965
+       }
+      ]
+     },
+     {
+      "title": "Composite artistry",
+      "traditions": [
+       "Literary"
+      ],
+      "summary": "Whatever their origin, the two accounts were placed side by side on purpose. Like two views of one object, they show different truths: in Genesis 1, man and woman are equal in God's image and in rule; in Genesis 2, the woman comes as a partner to end the man's aloneness. The tension between the two is part of the meaning.",
+      "key_texts": [
+       "GEN 1:27",
+       "GEN 2:18-23"
+      ],
+      "strengths": "Takes both the sources and the final text seriously, and reads the book as it stands.",
+      "questions": "Some ask whether this credits the editor with more design than can be shown.",
+      "proponents": [
+       {
+        "name": "Robert Alter",
+        "work": "The Art of Biblical Narrative, ch. 7 (Composite Artistry)",
+        "year": 1981
+       }
+      ]
+     }
+    ],
+    "further": [
+     {
+      "label": "How the commentators read Genesis 2 (Reception)",
+      "ref": "GEN 2"
+     },
+     {
+      "label": "Wellhausen, Prolegomena to the History of Israel (public domain)",
+      "url": "https://www.gutenberg.org/ebooks/4732"
+     }
+    ]
+   },
+   "version": 1,
+   "approved": "2026-11-30T00:17:11.906Z",
+   "hash": "89b770d8b541d55b85c8fb8cc2bc12d28bb8da1e04de781a771a40e779c665bb"
+  }
+ ]
 }
