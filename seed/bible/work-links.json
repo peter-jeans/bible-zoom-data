@@ -846,6 +846,60 @@
    "work": "Once or Twice",
    "url": "https://www.galaxie.com/article/jets58-3-05",
    "kind": "article"
+  },
+  {
+   "name": "Augustine of Hippo",
+   "work": "Harmony of the Gospels, book 3",
+   "url": "https://www.newadvent.org/fathers/1602324.htm",
+   "kind": "text"
+  },
+  {
+   "name": "Bart D. Ehrman",
+   "work": "Guards, Visitors",
+   "url": "https://www.bartehrman.com/contradictions-in-jesus-tomb-story/",
+   "kind": "article"
+  },
+  {
+   "name": "Lausanne Covenant",
+   "work": "Article 3",
+   "url": "https://lausanne.org/statement/lausanne-covenant",
+   "kind": "text"
+  },
+  {
+   "name": "Second Vatican Council",
+   "work": "Lumen Gentium",
+   "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html",
+   "kind": "text"
+  },
+  {
+   "name": "Clement of Alexandria",
+   "work": "Rich Man",
+   "url": "https://www.newadvent.org/fathers/0207.htm",
+   "kind": "text"
+  },
+  {
+   "name": "John Chrysostom",
+   "work": "Lazarus",
+   "url": "https://tertullian.org/fathers/chrysostom_four_discourses_02_discourse2.htm",
+   "kind": "text"
+  },
+  {
+   "name": "Craig L. Blomberg",
+   "work": "Neither Poverty",
+   "url": "https://ivpress.com/neither-poverty-nor-riches-ebook",
+   "kind": "book"
+  },
+  {
+   "name": "Carl Drews",
+   "work": "Wind Setdown",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2932978",
+   "kind": "article"
+  },
+  {
+   "name": "John Hick",
+   "work": "Universe of Faiths",
+   "url": "https://en.wikipedia.org/wiki/John_Hick",
+   "kind": "review"
   }
  ]
 }
