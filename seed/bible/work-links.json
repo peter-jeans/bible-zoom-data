@@ -780,6 +780,72 @@
    "work": "Christian Ministry",
    "url": "https://www.ccel.org/ccel/lindsay/early_church.xiii.html",
    "kind": "review"
+  },
+  {
+   "name": "Rashi",
+   "work": "Genesis 7:2",
+   "url": "https://www.sefaria.org/Rashi_on_Genesis.7.2",
+   "kind": "text"
+  },
+  {
+   "name": "Rashi",
+   "work": "Exodus 7:3",
+   "url": "https://www.sefaria.org/Rashi_on_Exodus.7.3",
+   "kind": "text"
+  },
+  {
+   "name": "Moses Maimonides",
+   "work": "Repentance 6:3",
+   "url": "https://www.sefaria.org/Mishneh_Torah,_Repentance.6.3",
+   "kind": "text"
+  },
+  {
+   "name": "Origen",
+   "work": "First Principles",
+   "url": "https://www.newadvent.org/fathers/04123.htm",
+   "kind": "text"
+  },
+  {
+   "name": "Origen",
+   "work": "Commentary on John",
+   "url": "https://www.newadvent.org/fathers/101510.htm",
+   "kind": "text"
+  },
+  {
+   "name": "John Calvin",
+   "work": "Romans",
+   "url": "https://ccel.org/ccel/calvin/calcom38/calcom38.xiii.iv.html",
+   "kind": "text"
+  },
+  {
+   "name": "R. T. Kendall",
+   "work": "Tithing",
+   "url": "https://zondervanacademic.com/products/tithing",
+   "kind": "book"
+  },
+  {
+   "name": "Andreas J. Köstenberger",
+   "work": "Rob God",
+   "url": "https://digitalcommons.liberty.edu/sor_fac_pubs/80",
+   "kind": "article"
+  },
+  {
+   "name": "Catholic Catechism",
+   "work": "2043",
+   "url": "https://www.vatican.va/archive/ENG0015/__P75.HTM",
+   "kind": "text"
+  },
+  {
+   "name": "Augustine of Hippo",
+   "work": "Harmony of the Gospels",
+   "url": "https://www.newadvent.org/fathers/1602267.htm",
+   "kind": "text"
+  },
+  {
+   "name": "Allan Chapple",
+   "work": "Once or Twice",
+   "url": "https://www.galaxie.com/article/jets58-3-05",
+   "kind": "article"
   }
  ]
 }
