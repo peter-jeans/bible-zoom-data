@@ -7,7 +7,10 @@
   "scripts": {
     "build": "node scripts/build.mjs dist",
     "validate": "node scripts/validate.mjs dist",
-    "check": "node scripts/build.mjs dist && node scripts/validate.mjs dist"
+    "check": "node scripts/build.mjs dist && node scripts/validate.mjs dist",
+    "draft": "node scripts/local-draft.mjs"
   },
-  "engines": { "node": ">=20" }
+  "engines": {
+    "node": ">=20"
+  }
 }
