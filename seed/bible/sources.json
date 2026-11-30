@@ -159,6 +159,16 @@
   "attribution": "Place data from OpenBible.info Bible Geocoding Data, CC BY 4.0."
  },
  {
+  "id": "bible-zoom-journeys",
+  "title": "Journeys named in the text (map lines)",
+  "author": "Bible Zoom editor",
+  "date": "2026",
+  "tradition": "Order of places as the verse names them; straight lines, not routes",
+  "license": "CC BY-SA 4.0",
+  "url": "https://github.com/peter-jeans/bible-zoom-data/blob/main/seed/bible/geo/journeys.json",
+  "attribution": "Journey lines join places in the order the cited verse names them; coordinates from OpenBible.info, CC BY 4.0."
+ },
+ {
   "id": "theographic",
   "title": "Theographic Bible Metadata (people, events, verses)",
   "author": "Robert Rouse (viz.bible)",

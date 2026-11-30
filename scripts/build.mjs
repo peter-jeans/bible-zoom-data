@@ -502,9 +502,14 @@ for (const [b, chs] of overviewByBook) await save(`${out}/overview/${b}.json`, b
 const maps = await placeMaps(`${CACHE}/openbible/ancient.jsonl`, books);
 const easton = await loadEaston(`${CACHE}/theographic/easton.json`);
 await save(`${out}/geo/basemap.json`, await json(`${SEED}/geo/basemap.json`));
+const journeySeed = await json(`${SEED}/geo/journeys.json`);
 for (const [b, chs] of overviewByBook) {
   const list = (maps[b] || []).map(p => ({ ...p, ch: Object.fromEntries(Object.entries(p.ch).filter(([c]) => chs.some(x => x.ch === +c))) })).filter(p => Object.keys(p.ch).length);
-  await save(`${out}/geo/books/${b}.json`, { source: 'openbible-geo', places: list });
+  // Journeys the text describes (seed/bible/geo/journeys.json): legs join OpenBible place ids, so
+  // every coordinate is OpenBible's. A leg naming a place the book's data lacks stops the build.
+  const journeys = journeySeed.journeys.filter(j => j.book === b).map(j => ({ ...j, legs: j.legs.filter(l => chs.some(x => x.ch === l.ch)) })).filter(j => j.legs.length);
+  for (const j of journeys) for (const l of j.legs) for (const id of [l.from, l.to]) if (!list.some(p => p.id === id && p.status !== 'unknown')) throw new Error(`Journey ${j.id} ${l.ref}: no mapped OpenBible place ${id} in ${b}`);
+  await save(`${out}/geo/books/${b}.json`, { source: 'openbible-geo', places: list, ...(journeys.length ? { journeys, journey_source: journeySeed.source } : {}) });
   await save(`${out}/background/${b}.json`, background(b, chs.map(c => ({ ...c, verses: textByKey.get(`${b}/${c.ch}`) || [] })), easton, list, dated[b]));
 }
 await save(`${out}/build.json`, { build: BUILD, generated: progress.generated, chapters: Object.keys(ordered).length });

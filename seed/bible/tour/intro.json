@@ -113,7 +113,7 @@
    "click": "[data-tour=\"stave-places\"] .bz-stave-name",
    "title": "Where Jonah went",
    "prompt": "Places is now a band under the text. Your turn: click Places, at the start of its band, to see what it found.",
-   "text": "God sends Jonah east to Nineveh, but he heads for Joppa and takes ship for Tarshish, probably in the far west of the Mediterranean: the opposite direction. Each place names its source.",
+   "text": "God sends Jonah east to Nineveh, but he heads for Joppa and takes ship for Tarshish, probably in the far west of the Mediterranean: the opposite direction. Scroll down the card to the map: each place is pinned, and a dashed arrow shows the voyage Jonah meant to make. Each place names its source.",
    "place": "bottom-right"
   },
   {
