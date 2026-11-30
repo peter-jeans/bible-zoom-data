@@ -103,20 +103,6 @@
    "text": "The nature layer tracks the sea, the storm and the animals. The Hebrew says “a great fish”, not a whale. Small details like this are where readings begin to differ."
   },
   {
-   "id": "profile",
-   "target": "tile-profile",
-   "view": {
-    "book": "JON",
-    "ch": 1,
-    "verse": 1,
-    "layers": "genre,structure",
-    "fold": "-",
-    "zoom": 2
-   },
-   "title": "Which reading sounds like you?",
-   "text": "Everyone reads through some approach, whether they know it or not. The reading profile asks 13 short questions about real passages and takes about four minutes."
-  },
-  {
    "id": "done",
    "target": "help",
    "view": {
@@ -128,7 +114,7 @@
     "zoom": 2
    },
    "title": "Many perspectives, side by side",
-   "text": "Every way of reading Jonah is an interpretation, including the literal one: deciding that a story is straightforward history is itself a reading. Bible Zoom shows the main perspectives fairly, with their sources, and leaves the judging to you. Each feature has a short guide the first time you open it, and this help button brings the tour back."
+   "text": "Every way of reading Jonah is an interpretation, including the literal one: deciding that a story is straightforward history is itself a reading. Bible Zoom shows the main perspectives fairly, with their sources, and leaves the judging to you. Each feature has a short guide the first time you open it, and the ? button brings this tour back."
   }
  ]
 }
