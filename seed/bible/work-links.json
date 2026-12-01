@@ -1470,6 +1470,48 @@
    "work": "3.17",
    "url": "https://ccel.org/ccel/calvin/institutes/institutes.v.xviii.html",
    "kind": "text"
+  },
+  {
+   "name": "John Calvin",
+   "work": "1.17",
+   "url": "https://ccel.org/ccel/calvin/institutes/institutes.iii.xviii.html",
+   "kind": "text"
+  },
+  {
+   "name": "John Calvin",
+   "work": "3.21",
+   "url": "https://ccel.org/ccel/calvin/institutes/institutes.v.xxii.html",
+   "kind": "text"
+  },
+  {
+   "name": "John Calvin",
+   "work": "Romans, on 11",
+   "url": "https://www.ccel.org/ccel/calvin/calcom38/calcom38.xv.vi.html",
+   "kind": "text"
+  },
+  {
+   "name": "Thomas Aquinas",
+   "work": "question 19",
+   "url": "https://www.newadvent.org/summa/1019.htm",
+   "kind": "text"
+  },
+  {
+   "name": "Karl Barth",
+   "work": "II/2",
+   "url": "https://archive.gci.org/articles/karl-barth-the-most-important-election-ever",
+   "kind": "review"
+  },
+  {
+   "name": "John William Burgon",
+   "work": "Causes of the Corruption",
+   "url": "https://ccel.org/ccel/burgon/corruption.iii.xviii.html",
+   "kind": "text"
+  },
+  {
+   "name": "John F. Walvoord",
+   "work": "Israel's Program",
+   "url": "https://walvoord.com/node/141",
+   "kind": "text"
   }
  ]
 }
