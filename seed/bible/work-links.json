@@ -15,6 +15,24 @@
    "kind": "review"
   },
   {
+   "name": "John Calvin",
+   "work": "Institutes of the Christian Religion, Book III, chapter 21",
+   "url": "https://www.ccel.org/ccel/calvin/institutes.v.xxii.html",
+   "kind": "text"
+  },
+  {
+   "name": "John Calvin",
+   "work": "Institutes of the Christian Religion, Book III, chapter 20",
+   "url": "https://www.ccel.org/ccel/calvin/institutes.v.xxi.html",
+   "kind": "text"
+  },
+  {
+   "name": "John Calvin",
+   "work": "Institutes of the Christian Religion, Book I, chapter 17",
+   "url": "https://www.ccel.org/ccel/calvin/institutes.iii.xviii.html",
+   "kind": "text"
+  },
+  {
    "name": "Ian Paul",
    "work": "Does the death of Judas tell us we cannot trust the NT?",
    "url": "https://www.psephizo.com/biblical-studies/does-the-death-of-judas-tell-us-we-cannot-trust-the-nt/",
@@ -113,6 +131,18 @@
    "kind": "book"
   },
   {
+   "name": "Augustine of Hippo",
+   "work": "Expositions on the Psalms, Psalm 137",
+   "url": "https://www.newadvent.org/fathers/1801137.htm",
+   "kind": "text"
+  },
+  {
+   "name": "Thomas Aquinas",
+   "work": "Summa Theologiae II-II, question 83",
+   "url": "https://www.newadvent.org/summa/3083.htm",
+   "kind": "text"
+  },
+  {
    "name": "Martin Luther",
    "work": "Large Catechism, Third Commandment",
    "url": "https://bookofconcord.org/large-catechism/part-i/",
@@ -142,6 +172,12 @@
    "url": "https://www.newadvent.org/fathers/33044.htm",
    "kind": "text",
    "note": "Book IV"
+  },
+  {
+   "name": "Augustine of Hippo",
+   "work": "City of God, Book XI, chapter 22",
+   "url": "https://www.newadvent.org/fathers/120111.htm",
+   "kind": "text"
   },
   {
    "name": "Richard B. Gaffin",
@@ -325,6 +361,12 @@
    "kind": "book"
   },
   {
+   "name": "C. S. Lewis",
+   "work": "Reflections on the Psalms",
+   "url": "https://openlibrary.org/works/OL71151W",
+   "kind": "book"
+  },
+  {
    "name": "John Hick",
    "work": "Evil and the God of Love",
    "url": "https://iep.utm.edu/hick/",
@@ -446,6 +488,12 @@
    "kind": "book"
   },
   {
+   "name": "Paul Copan",
+   "work": "Is God a Moral Monster",
+   "url": "https://www.thegospelcoalition.org/blogs/justin-taylor/the-best-defense-of-old-testament-ethics",
+   "kind": "review"
+  },
+  {
    "name": "Peter Enns",
    "work": "The Evolution of Adam",
    "url": "https://search.worldcat.org/oclc/729346790",
@@ -456,6 +504,18 @@
    "work": "Matthew: A Commentary",
    "url": "https://openlibrary.org/works/OL2636890W",
    "kind": "book"
+  },
+  {
+   "name": "William W. Klein",
+   "work": "The New Chosen People",
+   "url": "https://openlibrary.org/works/OL3440540W",
+   "kind": "book"
+  },
+  {
+   "name": "Hector Avalos",
+   "work": "Slavery, Abolitionism",
+   "url": "https://www.sbl-site.org/wp-content/uploads/2025/01/SlaveryAbolitionism_Avalos_SPP.pdf",
+   "kind": "text"
   },
   {
    "name": "Augustine of Hippo",
@@ -654,6 +714,18 @@
    "kind": "article"
   },
   {
+   "name": "Carl Friedrich Keil",
+   "work": "on 2 Kings 2:23-24",
+   "url": "https://biblehub.com/commentaries/kad/2_kings/2.htm",
+   "kind": "text"
+  },
+  {
+   "name": "Erich Zenger",
+   "work": "A God of Vengeance",
+   "url": "https://openlibrary.org/works/OL2975357W",
+   "kind": "book"
+  },
+  {
    "name": "Geerhardus Vos",
    "work": "Biblical Theology",
    "url": "https://openlibrary.org/books/OL17198785M",
@@ -706,6 +778,24 @@
    "work": "Day Like No Other",
    "url": "https://www.galaxie.com/article/jets57-4-02",
    "kind": "article"
+  },
+  {
+   "name": "O. Palmer Robertson",
+   "work": "The Israel of God",
+   "url": "https://www.thegospelcoalition.org/blogs/erik-raymond/book-review-the-israel-of-god/",
+   "kind": "review"
+  },
+  {
+   "name": "Carl Friedrich Keil",
+   "work": "on Exodus 4:22-23",
+   "url": "https://biblehub.com/commentaries/kad/exodus/4.htm",
+   "kind": "text"
+  },
+  {
+   "name": "C. S. Lewis",
+   "work": "Mere Christianity",
+   "url": "https://openlibrary.org/works/OL71056W",
+   "kind": "book"
   },
   {
    "name": "Christoph Levin",
@@ -774,6 +864,12 @@
    "work": "on Matthew 27:37",
    "url": "https://biblehub.com/commentaries/barnes/matthew/27.htm",
    "kind": "text"
+  },
+  {
+   "name": "Marilyn McCord Adams",
+   "work": "Horrendous Evils",
+   "url": "https://openlibrary.org/works/OL1931287W",
+   "kind": "book"
   },
   {
    "name": "Aaron Koller",
@@ -860,6 +956,12 @@
    "kind": "text"
   },
   {
+   "name": "Matthew Henry",
+   "work": "on Acts 5:1-11",
+   "url": "https://biblehub.com/commentaries/mhc/acts/5.htm",
+   "kind": "text"
+  },
+  {
    "name": "William J. Webb",
    "work": "Slaves, Women",
    "url": "https://ivpress.com/slaves-women-homosexuals",
@@ -904,6 +1006,12 @@
    "kind": "text"
   },
   {
+   "name": "Second Vatican Council",
+   "work": "Nostra Aetate",
+   "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_en.html",
+   "kind": "text"
+  },
+  {
    "name": "Thomas Aquinas",
    "work": "I, q.1, a.10",
    "url": "https://www.newadvent.org/summa/1001.htm",
@@ -938,6 +1046,12 @@
    "work": "INRI Meaning",
    "url": "https://www.bartehrman.com/?p=17930",
    "kind": "article"
+  },
+  {
+   "name": "Babylonian Talmud",
+   "work": "Megillah 10b",
+   "url": "https://www.sefaria.org/Megillah.10b",
+   "kind": "text"
   },
   {
    "name": "Thomas Aquinas",
@@ -985,6 +1099,12 @@
    "name": "Albert Barnes",
    "work": "on Acts 9:7",
    "url": "https://biblehub.com/commentaries/barnes/acts/9.htm",
+   "kind": "text"
+  },
+  {
+   "name": "Albert Barnes",
+   "work": "on Acts 5:5",
+   "url": "https://biblehub.com/commentaries/barnes/acts/5.htm",
    "kind": "text"
   },
   {
@@ -1039,6 +1159,12 @@
    "kind": "text"
   },
   {
+   "name": "John Wesley",
+   "work": "Free Grace",
+   "url": "https://wesley.nnu.edu/john-wesley/the-sermons-of-john-wesley-1872-edition/sermon-128-free-grace/",
+   "kind": "text"
+  },
+  {
    "name": "Rashi",
    "work": "Genesis 6",
    "url": "https://www.sefaria.org/Rashi_on_Genesis.6.9",
@@ -1054,6 +1180,12 @@
    "name": "Lausanne Covenant",
    "work": "Article 3",
    "url": "https://lausanne.org/statement/lausanne-covenant",
+   "kind": "text"
+  },
+  {
+   "name": "Babylonian Talmud",
+   "work": "Sotah 47a",
+   "url": "https://www.sefaria.org/Sotah.47a",
    "kind": "text"
   },
   {
