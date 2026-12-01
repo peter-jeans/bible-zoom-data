@@ -27,6 +27,12 @@
    "kind": "text"
   },
   {
+   "name": "Catholic Catechism",
+   "work": "Catechism of the Catholic Church, paragraphs 2265 and 2306",
+   "url": "https://www.vatican.va/archive/ENG0015/__P7Z.HTM",
+   "kind": "text"
+  },
+  {
    "name": "John Calvin",
    "work": "Institutes of the Christian Religion, Book IV, chapter 20",
    "url": "https://www.ccel.org/ccel/calvin/institutes.vi.xxi.html",
@@ -43,6 +49,30 @@
    "work": "Does the death of Judas tell us we cannot trust the NT?",
    "url": "https://www.psephizo.com/biblical-studies/does-the-death-of-judas-tell-us-we-cannot-trust-the-nt/",
    "kind": "article"
+  },
+  {
+   "name": "Catholic Catechism",
+   "work": "Catechism of the Catholic Church, paragraph 2309",
+   "url": "https://www.vatican.va/archive/ENG0015/__P81.HTM",
+   "kind": "text"
+  },
+  {
+   "name": "Catholic Catechism",
+   "work": "Catechism of the Catholic Church, paragraph 2311",
+   "url": "https://www.vatican.va/archive/ENG0015/__P81.HTM",
+   "kind": "text"
+  },
+  {
+   "name": "Thomas Aquinas",
+   "work": "Summa Theologiae II-II, question 64, article 7",
+   "url": "https://www.newadvent.org/summa/3064.htm",
+   "kind": "text"
+  },
+  {
+   "name": "Basil of Caesarea",
+   "work": "Letter 188 (First Canonical Letter), canon 13",
+   "url": "https://www.newadvent.org/fathers/3202188.htm",
+   "kind": "text"
   },
   {
    "name": "Karl Barth",
@@ -209,6 +239,12 @@
    "kind": "text"
   },
   {
+   "name": "Augustine of Hippo",
+   "work": "The City of God, Book I, chapter 21",
+   "url": "https://www.newadvent.org/fathers/120101.htm",
+   "kind": "text"
+  },
+  {
    "name": "Martin Luther",
    "work": "Large Catechism, Third Commandment",
    "url": "https://bookofconcord.org/large-catechism/part-i/",
@@ -264,6 +300,12 @@
    "kind": "text"
   },
   {
+   "name": "Leo Tolstoy",
+   "work": "The Kingdom of God Is Within You",
+   "url": "https://en.wikipedia.org/wiki/The_Kingdom_of_God_Is_Within_You",
+   "kind": "review"
+  },
+  {
    "name": "Richard B. Gaffin",
    "work": "Are Miraculous Gifts for Today?",
    "url": "https://www.thegospelcoalition.org/themelios/review/are-miraculous-gifts-for-today-four-views/",
@@ -285,6 +327,12 @@
    "name": "Douglas A. Oss",
    "work": "Are Miraculous Gifts for Today?",
    "url": "https://www.thegospelcoalition.org/themelios/review/are-miraculous-gifts-for-today-four-views/",
+   "kind": "review"
+  },
+  {
+   "name": "Bernard of Clairvaux",
+   "work": "In Praise of the New Knighthood",
+   "url": "https://en.wikipedia.org/wiki/Liber_ad_milites_templi_de_laude_novae_militiae",
    "kind": "review"
   },
   {
@@ -359,6 +407,12 @@
    "work": "On Marriage and Concupiscence",
    "url": "https://www.newadvent.org/fathers/15071.htm",
    "kind": "text"
+  },
+  {
+   "name": "Reinhold Niebuhr",
+   "work": "Moral Man and Immoral Society",
+   "url": "https://en.wikipedia.org/wiki/Moral_Man_and_Immoral_Society",
+   "kind": "review"
   },
   {
    "name": "Graeme Goldsworthy",
@@ -467,6 +521,12 @@
    "work": "Annales Veteris Testamenti",
    "url": "https://openlibrary.org/works/OL8614481W",
    "kind": "book"
+  },
+  {
+   "name": "Augustine of Hippo",
+   "work": "Letter 138, to Marcellinus",
+   "url": "https://www.newadvent.org/fathers/1102138.htm",
+   "kind": "text"
   },
   {
    "name": "K. Lawson Younger",
@@ -594,6 +654,12 @@
    "work": "Of Water and the Spirit",
    "url": "https://www.eighthdayinstitute.org/of-water-and-spirit-a-liturgical-study-of-baptism",
    "kind": "review"
+  },
+  {
+   "name": "Tertullian",
+   "work": "On Idolatry, chapter 19",
+   "url": "https://www.newadvent.org/fathers/0302.htm",
+   "kind": "text"
   },
   {
    "name": "Christopher J. H. Wright",
@@ -978,6 +1044,12 @@
    "kind": "review"
   },
   {
+   "name": "G. E. M. Anscombe",
+   "work": "Mr Truman's Degree",
+   "url": "https://en.wikipedia.org/wiki/G._E._M._Anscombe",
+   "kind": "review"
+  },
+  {
    "name": "Geerhardus Vos",
    "work": "Biblical Theology",
    "url": "https://openlibrary.org/books/OL17198785M",
@@ -1145,6 +1217,12 @@
    "name": "Gersonides",
    "work": "Wars of the Lord",
    "url": "https://plato.stanford.edu/entries/gersonides/",
+   "kind": "review"
+  },
+  {
+   "name": "Martin Luther King Jr.",
+   "work": "Strength to Love",
+   "url": "https://en.wikipedia.org/wiki/Strength_to_Love",
    "kind": "review"
   },
   {
