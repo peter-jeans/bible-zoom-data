@@ -984,6 +984,66 @@
    "work": "Textual Commentary",
    "url": "https://bible-researcher.com/endmark.html",
    "kind": "review"
+  },
+  {
+   "name": "Augustine of Hippo",
+   "work": "Harmony of the Gospels, Book II, chapter 65",
+   "url": "https://www.newadvent.org/fathers/1602265.htm",
+   "kind": "text"
+  },
+  {
+   "name": "Augustine of Hippo",
+   "work": "Harmony of the Gospels, Book II, chapter 20",
+   "url": "https://www.newadvent.org/fathers/1602220.htm",
+   "kind": "text"
+  },
+  {
+   "name": "Augustine of Hippo",
+   "work": "Harmony of the Gospels, Book II, chapter 28",
+   "url": "https://www.newadvent.org/fathers/1602228.htm",
+   "kind": "text"
+  },
+  {
+   "name": "Albert Barnes",
+   "work": "on Matthew 20:30",
+   "url": "https://biblehub.com/commentaries/barnes/matthew/20.htm",
+   "kind": "text"
+  },
+  {
+   "name": "Albert Barnes",
+   "work": "on Matthew 27:37",
+   "url": "https://biblehub.com/commentaries/barnes/matthew/27.htm",
+   "kind": "text"
+  },
+  {
+   "name": "Michael R. Licona",
+   "work": "Why Are There Differences in the Gospels",
+   "url": "https://www.thegospelcoalition.org/themelios/review/why-are-there-differences-in-the-gospels-ancient-biography/",
+   "kind": "review"
+  },
+  {
+   "name": "Craig L. Blomberg",
+   "work": "Response to Michael Licona",
+   "url": "https://www.equip.org/articles/how-to-approach-apparent-contradictions-in-the-gospels-a-response-to-michael-licona/",
+   "kind": "article"
+  },
+  {
+   "name": "Bart D. Ehrman",
+   "work": "INRI Meaning",
+   "url": "https://www.bartehrman.com/?p=17930",
+   "kind": "article"
+  },
+  {
+   "name": "Robert H. Gundry",
+   "work": "Matthew: A Commentary",
+   "url": "https://openlibrary.org/works/OL2636890W",
+   "kind": "book"
+  },
+  {
+   "name": "Bart D. Ehrman",
+   "work": "Jesus, Interrupted",
+   "url": "https://openlibrary.org/works/OL14924418W",
+   "kind": "book"
   }
  ]
 }
