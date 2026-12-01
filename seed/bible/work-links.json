@@ -1,369 +1,18 @@
 {
- "about": "Where readers can check a cited work for themselves (owner request 2026-11-29). Matched by proponent name and a phrase from the work. kind: text = the work itself, free to read; article = the author's own article online; book = where to find the book; review = a description or review of it. Only links checked on the date given.",
+ "about": "Where readers can check a cited work for themselves (owner request 2026-11-29). Matched by proponent name and a phrase from the work. kind: text = the work itself, free to read; article = the author's own article online; book = where to find the book; review = a description or review of it. Only links checked on the date given. Listed with the most specific work phrase first, because the app uses the first link that matches.",
  "checked": "2026-11-30",
  "links": [
   {
-   "name": "John Calvin",
-   "work": "Joshua",
-   "url": "https://ccel.org/ccel/calvin/comment3/comm_vol07/htm/iv.htm",
-   "kind": "text"
-  },
-  {
-   "name": "John Calvin",
-   "work": "Genesis",
-   "url": "https://ccel.org/ccel/calvin/comment3/comm_vol01/htm/xxviii.htm",
-   "kind": "text"
-  },
-  {
-   "name": "Thomas Aquinas",
-   "work": "II–II, q.64",
-   "url": "https://www.newadvent.org/summa/3064.htm",
-   "kind": "text"
-  },
-  {
-   "name": "Thomas Aquinas",
-   "work": "I, q.1, a.10",
-   "url": "https://www.newadvent.org/summa/1001.htm",
-   "kind": "text"
-  },
-  {
-   "name": "Origen of Alexandria",
-   "work": "Homilies on Genesis",
-   "url": "https://www.crossroadsinitiative.com/media/articles/abrahams-sacrifice-of-isaac-origen/",
-   "kind": "text"
-  },
-  {
-   "name": "Origen of Alexandria",
-   "work": "Homilies on Joshua",
-   "url": "https://www.uni-muenster.de/FB2/en/origenes/edition/origenesband_5.shtml",
+   "name": "Bruce M. Metzger",
+   "work": "Textual Commentary on the Greek New Testament, on John 7:53-8:11",
+   "url": "https://en.wikipedia.org/wiki/Jesus_and_the_woman_taken_in_adultery",
    "kind": "review"
   },
   {
-   "name": "Rashi",
-   "work": "Genesis 22",
-   "url": "https://www.sefaria.org/Rashi_on_Genesis.22.2",
-   "kind": "text"
-  },
-  {
-   "name": "Rashi",
-   "work": "Torah",
-   "url": "https://www.sefaria.org/Rashi_on_Genesis",
-   "kind": "text"
-  },
-  {
-   "name": "Rashi",
-   "work": "Genesis 6",
-   "url": "https://www.sefaria.org/Rashi_on_Genesis.6.9",
-   "kind": "text"
-  },
-  {
-   "name": "Moses Maimonides",
-   "work": "Kings and Wars",
-   "url": "https://www.sefaria.org/Mishneh_Torah,_Kings_and_Wars.6",
-   "kind": "text"
-  },
-  {
-   "name": "Moses Maimonides",
-   "work": "Guide",
-   "url": "https://sacred-texts.com/jud/gfp/gfp159.htm",
-   "kind": "text"
-  },
-  {
-   "name": "Augustine of Hippo",
-   "work": "Enchiridion",
-   "url": "https://logoslibrary.org/augustine/enchiridion/011.html",
-   "kind": "text"
-  },
-  {
-   "name": "Augustine of Hippo",
-   "work": "City of God",
-   "url": "https://ccel.org/ccel/schaff/npnf102.iv.XV.26.html",
-   "kind": "text"
-  },
-  {
-   "name": "Gregory the Great",
-   "work": "Moralia",
-   "url": "https://faculty.georgetown.edu/jod/texts/moralia1.html",
-   "kind": "text"
-  },
-  {
-   "name": "Immanuel Kant",
-   "work": "Conflict",
-   "url": "https://www.korpora.org/kant/aa07/063.html",
-   "kind": "text",
-   "note": "German original"
-  },
-  {
-   "name": "Isaac Kalimi",
-   "work": "Akedah",
-   "url": "https://www.thetorah.com/article/mitigating-the-akedah",
-   "kind": "article"
-  },
-  {
-   "name": "Christoph Levin",
-   "work": "Binding of Isaac",
-   "url": "https://www.thetorah.com/article/the-binding-of-isaacs-inner-biblical-exegesis",
-   "kind": "article"
-  },
-  {
-   "name": "Aaron Koller",
-   "work": "Unbinding Isaac",
-   "url": "https://muse.jhu.edu/book/74943",
-   "kind": "book"
-  },
-  {
-   "name": "Søren Kierkegaard",
-   "work": "Fear and Trembling",
-   "url": "https://edsitement.neh.gov/launchpad-fear-and-trembling-soren-kierkegaard",
+   "name": "Bruce M. Metzger",
+   "work": "Textual Commentary on the Greek New Testament, on Mark 16:9-20",
+   "url": "https://bible-researcher.com/endmark.html",
    "kind": "review"
-  },
-  {
-   "name": "William Lane Craig",
-   "work": "Canaanites",
-   "url": "https://www.reasonablefaith.org/question-answer/P50/once-more-the-slaughter-of-the-canaanites",
-   "kind": "article"
-  },
-  {
-   "name": "Dominik Markl",
-   "work": "Triumph and Trauma",
-   "url": "https://www.degruyterbrill.com/document/doi/10.1515/opth-2022-0217/html",
-   "kind": "text"
-  },
-  {
-   "name": "Eric A. Seibert",
-   "work": "Disturbing Divine Behavior",
-   "url": "https://directionjournal.org/40/2/introducing-idisturbing-divine-behavior.html",
-   "kind": "article"
-  },
-  {
-   "name": "Gregory A. Boyd",
-   "work": "Warrior God",
-   "url": "https://augsburgfortress.org/store/product/9781506420752/The-Crucifixion-of-the-Warrior-God",
-   "kind": "book"
-  },
-  {
-   "name": "Peter Enns",
-   "work": "Inspiration and Incarnation",
-   "url": "https://bakerpublishinggroup.com/books/inspiration-and-incarnation-2nd-edition/229454",
-   "kind": "book"
-  },
-  {
-   "name": "Christopher J. H. Wright",
-   "work": "God I Don't Understand",
-   "url": "https://preachingtoday.com/skills/2009/april/whataboutthecanaanites.html",
-   "kind": "article"
-  },
-  {
-   "name": "Paul Copan",
-   "work": "Genocide",
-   "url": "https://www.equip.org/articles/israel-commanded-commit-genocide/",
-   "kind": "article"
-  },
-  {
-   "name": "Matthew Flannagan",
-   "work": "Genocide",
-   "url": "https://religionnews.com/2015/01/12/god-command-genocide-bible/",
-   "kind": "review"
-  },
-  {
-   "name": "K. Lawson Younger",
-   "work": "Ancient Conquest Accounts",
-   "url": "https://www.thegospelcoalition.org/themelios/review/ancient-conquest-accounts-a-study-in-ancient-near-eastern-and-biblical-history-writing-jsot-supplement-98/",
-   "kind": "review"
-  },
-  {
-   "name": "William G. Dever",
-   "work": "Early Israelites",
-   "url": "https://www.americamagazine.org/books/2003/06/09/emerging-confederation/",
-   "kind": "review"
-  },
-  {
-   "name": "John Hick",
-   "work": "Evil and the God of Love",
-   "url": "https://iep.utm.edu/hick/",
-   "kind": "review"
-  },
-  {
-   "name": "John K. Roth",
-   "work": "Protest",
-   "url": "https://openlibrary.org/works/OL17782326W",
-   "kind": "book"
-  },
-  {
-   "name": "Walter C. Kaiser",
-   "work": "Exegetical Theology",
-   "url": "https://bakerpublishinggroup.com/books/toward-an-exegetical-theology/148740",
-   "kind": "book"
-  },
-  {
-   "name": "John Barton",
-   "work": "Biblical Criticism",
-   "url": "https://wjkbooks.hymnsam.co.uk/books/9780664225872/nature-of-biblical-criticism",
-   "kind": "book"
-  },
-  {
-   "name": "Brevard S. Childs",
-   "work": "Introduction to the Old Testament",
-   "url": "https://www.thegospelcoalition.org/themelios/review/introduction-to-the-old-testament-as-scripture/",
-   "kind": "review"
-  },
-  {
-   "name": "Geerhardus Vos",
-   "work": "Biblical Theology",
-   "url": "https://openlibrary.org/books/OL17198785M",
-   "kind": "book"
-  },
-  {
-   "name": "Graeme Goldsworthy",
-   "work": "Gospel-Centered Hermeneutics",
-   "url": "https://www.logos.com/product/299204/gospel-centered-hermeneutics-foundations-and-principles-of-evangelical-biblical-interpretation",
-   "kind": "book"
-  },
-  {
-   "name": "Georges Florovsky",
-   "work": "Bible, Church, Tradition",
-   "url": "https://www.cambridge.org/core/journals/church-history/article/bible-church-tradition-an-eastern-orthodox-view-by-georges-florovsky-belmont-massachusetts-nordland-publishing-company-1972-127-pp-595/79CBB1C6BB3B19420BD3D9272BE84CE0",
-   "kind": "review"
-  },
-  {
-   "name": "John Breck",
-   "work": "Scripture in Tradition",
-   "url": "https://www.goodreads.com/book/show/1027525.Scripture_in_Tradition",
-   "kind": "book"
-  },
-  {
-   "name": "C. F. W. Walther",
-   "work": "Law and Gospel",
-   "url": "https://libcat.library.tamu.edu/Record/in00000614296",
-   "kind": "book"
-  },
-  {
-   "name": "O. Palmer Robertson",
-   "work": "Christ of the Covenants",
-   "url": "https://rts.edu/resources/book-notes-the-christ-of-the-covenants/",
-   "kind": "review"
-  },
-  {
-   "name": "Charles C. Ryrie",
-   "work": "Dispensationalism",
-   "url": "https://www.goodreads.com/book/show/23288754",
-   "kind": "book"
-  },
-  {
-   "name": "Robert Alter",
-   "work": "Art of Biblical Narrative",
-   "url": "https://www.goodreads.com/book/show/398085",
-   "kind": "book"
-  },
-  {
-   "name": "William J. Webb",
-   "work": "Slaves, Women",
-   "url": "https://ivpress.com/slaves-women-homosexuals",
-   "kind": "book"
-  },
-  {
-   "name": "Elisabeth Schüssler Fiorenza",
-   "work": "Bread Not Stone",
-   "url": "https://catalog.hathitrust.org/Record/000455226",
-   "kind": "book"
-  },
-  {
-   "name": "Bahya ben Asher",
-   "work": "Torah",
-   "url": "https://www.sefaria.org/Rabbeinu_Bahya",
-   "kind": "text"
-  },
-  {
-   "name": "Origen of Alexandria",
-   "work": "De Principiis",
-   "url": "https://www.newadvent.org/fathers/04121.htm",
-   "kind": "text",
-   "note": "Book I, ch. 6"
-  },
-  {
-   "name": "Rabbi Akiva",
-   "work": "Mishnah Eduyot",
-   "url": "https://www.sefaria.org/Mishnah_Eduyot.2.10",
-   "kind": "text"
-  },
-  {
-   "name": "Alexandre Kalomiros",
-   "work": "The River of Fire",
-   "url": "https://apostoliki-diakonia.gr/en/the-river-of-fire/",
-   "kind": "text"
-  },
-  {
-   "name": "Edward Fudge",
-   "work": "The Fire That Consumes",
-   "url": "https://edwardfudge.com/written-ministry/books/the-fire-that-consumes",
-   "kind": "book"
-  },
-  {
-   "name": "David Bentley Hart",
-   "work": "That All Shall Be Saved",
-   "url": "https://yalebooks.yale.edu/book/9780300246223/that-all-shall-be-saved/",
-   "kind": "book"
-  },
-  {
-   "name": "Denny Burk",
-   "work": "Four Views on Hell",
-   "url": "https://zondervanacademic.com/products/four-views-on-hell1",
-   "kind": "book"
-  },
-  {
-   "name": "John G. Stackhouse",
-   "work": "Four Views on Hell",
-   "url": "https://zondervanacademic.com/products/four-views-on-hell1",
-   "kind": "book"
-  },
-  {
-   "name": "Robin Parry",
-   "work": "Four Views on Hell",
-   "url": "https://zondervanacademic.com/products/four-views-on-hell1",
-   "kind": "book"
-  },
-  {
-   "name": "Jerry L. Walls",
-   "work": "Four Views on Hell",
-   "url": "https://zondervanacademic.com/products/four-views-on-hell1",
-   "kind": "book"
-  },
-  {
-   "name": "Basil of Caesarea",
-   "work": "Hexaemeron",
-   "url": "https://www.newadvent.org/fathers/32012.htm",
-   "kind": "text",
-   "note": "Homily II"
-  },
-  {
-   "name": "John C. Whitcomb",
-   "work": "The Genesis Flood",
-   "url": "https://en.wikipedia.org/wiki/The_Genesis_Flood",
-   "kind": "review"
-  },
-  {
-   "name": "Henry M. Morris",
-   "work": "The Genesis Flood",
-   "url": "https://en.wikipedia.org/wiki/The_Genesis_Flood",
-   "kind": "review"
-  },
-  {
-   "name": "Hugh Ross",
-   "work": "A Matter of Days",
-   "url": "https://www.logos.com/product/5290/a-matter-of-days",
-   "kind": "book"
-  },
-  {
-   "name": "Candida R. Moss",
-   "work": "A Note on the Death of Judas in Papias",
-   "url": "https://research.birmingham.ac.uk/files/77433625/Moss_A_note_on_the_death_of_Judas_in_Papias_New_Testament_Studies_2019.pdf",
-   "kind": "article"
-  },
-  {
-   "name": "Bart D. Ehrman",
-   "work": "The Death of Judas in the NT",
-   "url": "https://ehrmanblog.org/the-death-of-judas-in-the-nt/",
-   "kind": "article"
   },
   {
    "name": "Ian Paul",
@@ -372,11 +21,139 @@
    "kind": "article"
   },
   {
+   "name": "Karl Barth",
+   "work": "The Teaching of the Church Regarding Baptism",
+   "url": "https://www.logos.com/product/125384/the-teaching-of-the-church-regarding-baptism",
+   "kind": "book"
+  },
+  {
+   "name": "Augustine of Hippo",
+   "work": "Harmony of the Gospels, Book II, chapter 65",
+   "url": "https://www.newadvent.org/fathers/1602265.htm",
+   "kind": "text"
+  },
+  {
+   "name": "Augustine of Hippo",
+   "work": "Harmony of the Gospels, Book II, chapter 20",
+   "url": "https://www.newadvent.org/fathers/1602220.htm",
+   "kind": "text"
+  },
+  {
+   "name": "Augustine of Hippo",
+   "work": "Harmony of the Gospels, Book II, chapter 28",
+   "url": "https://www.newadvent.org/fathers/1602228.htm",
+   "kind": "text"
+  },
+  {
+   "name": "Augustine of Hippo",
+   "work": "Harmony of the Gospels, Book III, chapter 6",
+   "url": "https://www.newadvent.org/fathers/1602306.htm",
+   "kind": "text"
+  },
+  {
    "name": "Matthew Henry",
    "work": "Exposition of the Old and New Testaments",
    "url": "https://www.biblegateway.com/resources/matthew-henry/Acts.1.15-Acts.1.26",
    "kind": "text",
    "note": "on Acts 1:15–26"
+  },
+  {
+   "name": "Ulrich Zwingli",
+   "work": "A Clear Instruction on the Lord's Supper",
+   "url": "https://turicumzwingli.github.io/turicum/texts/eineklareunterricht",
+   "kind": "text",
+   "note": "German text"
+  },
+  {
+   "name": "Jonathan Edwards",
+   "work": "The Perpetuity and Change of the Sabbath",
+   "url": "https://ccel.org/ccel/edwards/works2.iv.xv.html",
+   "kind": "text"
+  },
+  {
+   "name": "Michael R. Licona",
+   "work": "Why Are There Differences in the Gospels",
+   "url": "https://www.thegospelcoalition.org/themelios/review/why-are-there-differences-in-the-gospels-ancient-biography/",
+   "kind": "review"
+  },
+  {
+   "name": "Martin Luther",
+   "work": "Large Catechism, Sacrament of the Altar",
+   "url": "https://bookofconcord.org/large-catechism/part-v/",
+   "kind": "text"
+  },
+  {
+   "name": "Candida R. Moss",
+   "work": "A Note on the Death of Judas in Papias",
+   "url": "https://research.birmingham.ac.uk/files/77433625/Moss_A_note_on_the_death_of_Judas_in_Papias_New_Testament_Studies_2019.pdf",
+   "kind": "article"
+  },
+  {
+   "name": "Balthasar Hubmaier",
+   "work": "On the Christian Baptism of Believers",
+   "url": "https://sattler.edu/blog/balthasar-hubmaier-completes-on-the-christian-baptism-of-believers/",
+   "kind": "review"
+  },
+  {
+   "name": "Martin Luther",
+   "work": "Large Catechism, Third Commandment",
+   "url": "https://bookofconcord.org/large-catechism/part-i/",
+   "kind": "text"
+  },
+  {
+   "name": "Brevard S. Childs",
+   "work": "Introduction to the Old Testament",
+   "url": "https://www.thegospelcoalition.org/themelios/review/introduction-to-the-old-testament-as-scripture/",
+   "kind": "review"
+  },
+  {
+   "name": "John of Damascus",
+   "work": "Exposition of the Orthodox Faith",
+   "url": "https://www.newadvent.org/fathers/33044.htm",
+   "kind": "text",
+   "note": "Book IV"
+  },
+  {
+   "name": "Richard B. Gaffin",
+   "work": "Are Miraculous Gifts for Today?",
+   "url": "https://www.thegospelcoalition.org/themelios/review/are-miraculous-gifts-for-today-four-views/",
+   "kind": "review"
+  },
+  {
+   "name": "Robert L. Saucy",
+   "work": "Are Miraculous Gifts for Today?",
+   "url": "https://www.thegospelcoalition.org/themelios/review/are-miraculous-gifts-for-today-four-views/",
+   "kind": "review"
+  },
+  {
+   "name": "Sam Storms",
+   "work": "Are Miraculous Gifts for Today?",
+   "url": "https://www.thegospelcoalition.org/themelios/review/are-miraculous-gifts-for-today-four-views/",
+   "kind": "review"
+  },
+  {
+   "name": "Douglas A. Oss",
+   "work": "Are Miraculous Gifts for Today?",
+   "url": "https://www.thegospelcoalition.org/themelios/review/are-miraculous-gifts-for-today-four-views/",
+   "kind": "review"
+  },
+  {
+   "name": "C. John Collins",
+   "work": "Did Adam and Eve Really Exist?",
+   "url": "https://www.crossway.org/books/did-adam-and-eve-really-exist-tpb/",
+   "kind": "book"
+  },
+  {
+   "name": "John H. Walton",
+   "work": "The Lost World of Adam and Eve",
+   "url": "https://www.thegospelcoalition.org/themelios/article/the-lost-world-of-adam-and-eve-a-review-essay/",
+   "kind": "review"
+  },
+  {
+   "name": "Augustine of Hippo",
+   "work": "Harmony of the Gospels, book 3",
+   "url": "https://www.newadvent.org/fathers/1602324.htm",
+   "kind": "text"
   },
   {
    "name": "George Eldon Ladd",
@@ -403,11 +180,204 @@
    "kind": "book"
   },
   {
-   "name": "Irenaeus",
-   "work": "Against Heresies",
-   "url": "https://www.newadvent.org/fathers/0103532.htm",
+   "name": "Boethius",
+   "work": "The Consolation of Philosophy",
+   "url": "https://ccel.org/ccel/boethius/consolation.vi.html",
    "kind": "text",
-   "note": "Book V, ch. 32–36"
+   "note": "Book V"
+  },
+  {
+   "name": "S. Joshua Swamidass",
+   "work": "The Genealogical Adam and Eve",
+   "url": "https://ivpress.com/the-genealogical-adam-and-eve",
+   "kind": "book"
+  },
+  {
+   "name": "Graeme Goldsworthy",
+   "work": "Gospel-Centered Hermeneutics",
+   "url": "https://www.logos.com/product/299204/gospel-centered-hermeneutics-foundations-and-principles-of-evangelical-biblical-interpretation",
+   "kind": "book"
+  },
+  {
+   "name": "Bart D. Ehrman",
+   "work": "The Death of Judas in the NT",
+   "url": "https://ehrmanblog.org/the-death-of-judas-in-the-nt/",
+   "kind": "article"
+  },
+  {
+   "name": "Peter Enns",
+   "work": "Inspiration and Incarnation",
+   "url": "https://bakerpublishinggroup.com/books/inspiration-and-incarnation-2nd-edition/229454",
+   "kind": "book"
+  },
+  {
+   "name": "John Calvin",
+   "work": "Institutes, Book IV, ch. 17",
+   "url": "https://ccel.org/ccel/calvin/institutes.vi.xviii.html",
+   "kind": "text"
+  },
+  {
+   "name": "Eric A. Seibert",
+   "work": "Disturbing Divine Behavior",
+   "url": "https://directionjournal.org/40/2/introducing-idisturbing-divine-behavior.html",
+   "kind": "article"
+  },
+  {
+   "name": "Umberto Cassuto",
+   "work": "The Documentary Hypothesis",
+   "url": "https://en.wikipedia.org/wiki/Umberto_Cassuto",
+   "kind": "review"
+  },
+  {
+   "name": "Edwin M. Good",
+   "work": "Irony in the Old Testament",
+   "url": "https://www.kirkusreviews.com/book-reviews/edwin-m-good/irony-in-the-old-testament/",
+   "kind": "review"
+  },
+  {
+   "name": "Colin J. Humphreys",
+   "work": "Mystery of the Last Supper",
+   "url": "https://www.cam.ac.uk/research/news/the-penultimate-supper",
+   "kind": "review"
+  },
+  {
+   "name": "Craig L. Blomberg",
+   "work": "Response to Michael Licona",
+   "url": "https://www.equip.org/articles/how-to-approach-apparent-contradictions-in-the-gospels-a-response-to-michael-licona/",
+   "kind": "article"
+  },
+  {
+   "name": "K. Lawson Younger",
+   "work": "Ancient Conquest Accounts",
+   "url": "https://www.thegospelcoalition.org/themelios/review/ancient-conquest-accounts-a-study-in-ancient-near-eastern-and-biblical-history-writing-jsot-supplement-98/",
+   "kind": "review"
+  },
+  {
+   "name": "Robert Alter",
+   "work": "Art of Biblical Narrative",
+   "url": "https://www.goodreads.com/book/show/398085",
+   "kind": "book"
+  },
+  {
+   "name": "John Hick",
+   "work": "Evil and the God of Love",
+   "url": "https://iep.utm.edu/hick/",
+   "kind": "review"
+  },
+  {
+   "name": "Georges Florovsky",
+   "work": "Bible, Church, Tradition",
+   "url": "https://www.cambridge.org/core/journals/church-history/article/bible-church-tradition-an-eastern-orthodox-view-by-georges-florovsky-belmont-massachusetts-nordland-publishing-company-1972-127-pp-595/79CBB1C6BB3B19420BD3D9272BE84CE0",
+   "kind": "review"
+  },
+  {
+   "name": "James M. Hamilton",
+   "work": "The Virgin Will Conceive",
+   "url": "https://textandcanon.org/?p=8754",
+   "kind": "review"
+  },
+  {
+   "name": "Ignatius of Antioch",
+   "work": "Letter to the Magnesians",
+   "url": "https://www.newadvent.org/fathers/0105.htm",
+   "kind": "text",
+   "note": "ch. 9"
+  },
+  {
+   "name": "Joel Marcus",
+   "work": "Passover and Last Supper",
+   "url": "https://www.cambridge.org/core/journals/new-testament-studies/article/passover-and-last-supper-revisited/B7955FEA669F7DD71A36F008A2FE5144",
+   "kind": "article"
+  },
+  {
+   "name": "Moses Maimonides",
+   "work": "Foundations of the Torah",
+   "url": "https://www.sefaria.org/Mishneh_Torah,_Foundations_of_the_Torah.9.1",
+   "kind": "text"
+  },
+  {
+   "name": "Harold Lindsell",
+   "work": "The Battle for the Bible",
+   "url": "https://openlibrary.org/works/OL1187240W",
+   "kind": "book"
+  },
+  {
+   "name": "O. Palmer Robertson",
+   "work": "Christ of the Covenants",
+   "url": "https://rts.edu/resources/book-notes-the-christ-of-the-covenants/",
+   "kind": "review"
+  },
+  {
+   "name": "David Bentley Hart",
+   "work": "That All Shall Be Saved",
+   "url": "https://yalebooks.yale.edu/book/9780300246223/that-all-shall-be-saved/",
+   "kind": "book"
+  },
+  {
+   "name": "Joseph B. Soloveitchik",
+   "work": "The Lonely Man of Faith",
+   "url": "https://en.wikipedia.org/wiki/The_Lonely_Man_of_Faith",
+   "kind": "review"
+  },
+  {
+   "name": "Alexander Schmemann",
+   "work": "Of Water and the Spirit",
+   "url": "https://www.eighthdayinstitute.org/of-water-and-spirit-a-liturgical-study-of-baptism",
+   "kind": "review"
+  },
+  {
+   "name": "Christopher J. H. Wright",
+   "work": "God I Don't Understand",
+   "url": "https://preachingtoday.com/skills/2009/april/whataboutthecanaanites.html",
+   "kind": "article"
+  },
+  {
+   "name": "John Breck",
+   "work": "Scripture in Tradition",
+   "url": "https://www.goodreads.com/book/show/1027525.Scripture_in_Tradition",
+   "kind": "book"
+  },
+  {
+   "name": "Edward Fudge",
+   "work": "The Fire That Consumes",
+   "url": "https://edwardfudge.com/written-ministry/books/the-fire-that-consumes",
+   "kind": "book"
+  },
+  {
+   "name": "Samuele Bacchiocchi",
+   "work": "From Sabbath to Sunday",
+   "url": "https://www.logos.com/product/164051/from-sabbath-to-sunday-a-historical-investigation-of-the-rise-of-sunday-observance-in-early-christianity",
+   "kind": "book"
+  },
+  {
+   "name": "Augustine of Hippo",
+   "work": "Harmony of the Gospels",
+   "url": "https://www.newadvent.org/fathers/1602267.htm",
+   "kind": "text"
+  },
+  {
+   "name": "Charles W. Hedrick",
+   "work": "Paul's Conversion/Call",
+   "url": "https://biblicalstudies.org.uk/pdf/jbl/1981_hedrick.pdf",
+   "kind": "article"
+  },
+  {
+   "name": "Chris Keith",
+   "work": "The Pericope Adulterae",
+   "url": "https://www.degruyterbrill.com/document/isbn/9789047440192/html",
+   "kind": "book"
+  },
+  {
+   "name": "Peter Enns",
+   "work": "The Evolution of Adam",
+   "url": "https://search.worldcat.org/oclc/729346790",
+   "kind": "book"
+  },
+  {
+   "name": "Robert H. Gundry",
+   "work": "Matthew: A Commentary",
+   "url": "https://openlibrary.org/works/OL2636890W",
+   "kind": "book"
   },
   {
    "name": "Augustine of Hippo",
@@ -417,62 +387,6 @@
    "note": "Book XX"
   },
   {
-   "name": "Julius Wellhausen",
-   "work": "Prolegomena",
-   "url": "https://www.gutenberg.org/ebooks/4732",
-   "kind": "text"
-  },
-  {
-   "name": "Umberto Cassuto",
-   "work": "The Documentary Hypothesis",
-   "url": "https://en.wikipedia.org/wiki/Umberto_Cassuto",
-   "kind": "review"
-  },
-  {
-   "name": "Joseph B. Soloveitchik",
-   "work": "The Lonely Man of Faith",
-   "url": "https://en.wikipedia.org/wiki/The_Lonely_Man_of_Faith",
-   "kind": "review"
-  },
-  {
-   "name": "John Calvin",
-   "work": "Institutes",
-   "url": "https://ccel.org/ccel/calvin/institutes.vi.xvii.html",
-   "kind": "text",
-   "note": "Book IV, ch. 16"
-  },
-  {
-   "name": "Martin Luther",
-   "work": "Large Catechism",
-   "url": "https://ccel.org/ccel/luther/largecatechism.vi_2.html",
-   "kind": "text"
-  },
-  {
-   "name": "Balthasar Hubmaier",
-   "work": "On the Christian Baptism of Believers",
-   "url": "https://sattler.edu/blog/balthasar-hubmaier-completes-on-the-christian-baptism-of-believers/",
-   "kind": "review"
-  },
-  {
-   "name": "Karl Barth",
-   "work": "The Teaching of the Church Regarding Baptism",
-   "url": "https://www.logos.com/product/125384/the-teaching-of-the-church-regarding-baptism",
-   "kind": "book"
-  },
-  {
-   "name": "Alexander Schmemann",
-   "work": "Of Water and the Spirit",
-   "url": "https://www.eighthdayinstitute.org/of-water-and-spirit-a-liturgical-study-of-baptism",
-   "kind": "review"
-  },
-  {
-   "name": "Boethius",
-   "work": "The Consolation of Philosophy",
-   "url": "https://ccel.org/ccel/boethius/consolation.vi.html",
-   "kind": "text",
-   "note": "Book V"
-  },
-  {
    "name": "John Calvin",
    "work": "Institutes, Book III",
    "url": "https://ccel.org/ccel/calvin/institutes.v.xxii.html",
@@ -480,10 +394,35 @@
    "note": "Book III, ch. 21"
   },
   {
-   "name": "William Lane Craig",
-   "work": "The Only Wise God",
-   "url": "https://www.thegospelcoalition.org/themelios/review/the-only-wise-god-the-compatibility-of-divine-foreknowledge-and-human-freedom/",
+   "name": "Justin Martyr",
+   "work": "Dialogue with Trypho",
+   "url": "https://bkv.unifr.ch/en/works/cpg-1076/versions/dialogue-of-justin-philosopher-and-martyr-with-trypho-a-jew/divisions/44",
+   "kind": "text",
+   "note": "ch. 43"
+  },
+  {
+   "name": "John F. Walvoord",
+   "work": "The Rapture Question",
+   "url": "https://www.mbu.edu/seminary/?p=5836",
    "kind": "review"
+  },
+  {
+   "name": "B. B. Warfield",
+   "work": "Counterfeit Miracles",
+   "url": "https://archive.org/details/counterfeitmir00warf",
+   "kind": "text"
+  },
+  {
+   "name": "Origen of Alexandria",
+   "work": "Homilies on Genesis",
+   "url": "https://www.crossroadsinitiative.com/media/articles/abrahams-sacrifice-of-isaac-origen/",
+   "kind": "text"
+  },
+  {
+   "name": "Walter C. Kaiser",
+   "work": "Exegetical Theology",
+   "url": "https://bakerpublishinggroup.com/books/toward-an-exegetical-theology/148740",
+   "kind": "book"
   },
   {
    "name": "Clark Pinnock",
@@ -511,208 +450,57 @@
    "kind": "text"
   },
   {
-   "name": "Pius XII",
-   "work": "Humani Generis",
-   "url": "https://www.vatican.va/content/pius-xii/en/encyclicals/documents/hf_p-xii_enc_12081950_humani-generis.html",
-   "kind": "text"
-  },
-  {
-   "name": "C. John Collins",
-   "work": "Did Adam and Eve Really Exist?",
-   "url": "https://www.crossway.org/books/did-adam-and-eve-really-exist-tpb/",
-   "kind": "book"
-  },
-  {
-   "name": "John H. Walton",
-   "work": "The Lost World of Adam and Eve",
-   "url": "https://www.thegospelcoalition.org/themelios/article/the-lost-world-of-adam-and-eve-a-review-essay/",
-   "kind": "review"
-  },
-  {
-   "name": "S. Joshua Swamidass",
-   "work": "The Genealogical Adam and Eve",
-   "url": "https://ivpress.com/the-genealogical-adam-and-eve",
-   "kind": "book"
-  },
-  {
-   "name": "Peter Enns",
-   "work": "The Evolution of Adam",
-   "url": "https://search.worldcat.org/oclc/729346790",
-   "kind": "book"
-  },
-  {
-   "name": "Thomas Aquinas",
-   "work": "Summa Theologiae",
-   "url": "https://www.newadvent.org/summa/4075.htm",
-   "kind": "text",
-   "note": "III, q. 75"
-  },
-  {
-   "name": "John of Damascus",
-   "work": "Exposition of the Orthodox Faith",
-   "url": "https://www.newadvent.org/fathers/33044.htm",
-   "kind": "text",
-   "note": "Book IV"
-  },
-  {
-   "name": "Martin Luther",
-   "work": "Large Catechism, Sacrament of the Altar",
-   "url": "https://bookofconcord.org/large-catechism/part-v/",
-   "kind": "text"
-  },
-  {
-   "name": "John Calvin",
-   "work": "Institutes, Book IV, ch. 17",
-   "url": "https://ccel.org/ccel/calvin/institutes.vi.xviii.html",
-   "kind": "text"
-  },
-  {
-   "name": "Ulrich Zwingli",
-   "work": "A Clear Instruction on the Lord's Supper",
-   "url": "https://turicumzwingli.github.io/turicum/texts/eineklareunterricht",
-   "kind": "text",
-   "note": "German text"
-  },
-  {
-   "name": "Justin Martyr",
-   "work": "Dialogue with Trypho",
-   "url": "https://bkv.unifr.ch/en/works/cpg-1076/versions/dialogue-of-justin-philosopher-and-martyr-with-trypho-a-jew/divisions/44",
-   "kind": "text",
-   "note": "ch. 43"
-  },
-  {
-   "name": "Rashi",
-   "work": "on Isaiah",
-   "url": "https://www.sefaria.org/Rashi_on_Isaiah.7.14",
-   "kind": "text"
-  },
-  {
-   "name": "James M. Hamilton",
-   "work": "The Virgin Will Conceive",
-   "url": "https://textandcanon.org/?p=8754",
-   "kind": "review"
-  },
-  {
-   "name": "John F. Walvoord",
-   "work": "The Rapture Question",
-   "url": "https://www.mbu.edu/seminary/?p=5836",
-   "kind": "review"
-  },
-  {
-   "name": "George Eldon Ladd",
-   "work": "The Blessed Hope",
-   "url": "https://www.galaxie.com/article/bsac113-452-01",
-   "kind": "review"
-  },
-  {
-   "name": "N. T. Wright",
-   "work": "Surprised by Hope",
-   "url": "https://ntwrightpage.com/2016/07/12/farewell-to-the-rapture/",
-   "kind": "article"
-  },
-  {
-   "name": "Richard B. Gaffin",
-   "work": "Are Miraculous Gifts for Today?",
-   "url": "https://www.thegospelcoalition.org/themelios/review/are-miraculous-gifts-for-today-four-views/",
-   "kind": "review"
-  },
-  {
-   "name": "Robert L. Saucy",
-   "work": "Are Miraculous Gifts for Today?",
-   "url": "https://www.thegospelcoalition.org/themelios/review/are-miraculous-gifts-for-today-four-views/",
-   "kind": "review"
-  },
-  {
-   "name": "Sam Storms",
-   "work": "Are Miraculous Gifts for Today?",
-   "url": "https://www.thegospelcoalition.org/themelios/review/are-miraculous-gifts-for-today-four-views/",
-   "kind": "review"
-  },
-  {
-   "name": "Douglas A. Oss",
-   "work": "Are Miraculous Gifts for Today?",
-   "url": "https://www.thegospelcoalition.org/themelios/review/are-miraculous-gifts-for-today-four-views/",
-   "kind": "review"
-  },
-  {
-   "name": "B. B. Warfield",
-   "work": "Counterfeit Miracles",
-   "url": "https://archive.org/details/counterfeitmir00warf",
-   "kind": "text"
-  },
-  {
-   "name": "Augustine of Hippo",
-   "work": "Letter 102",
-   "url": "https://bkv.unifr.ch/works/cpl-262-1/versions/letters-of-st-augustin/divisions/713",
-   "kind": "text",
-   "note": "Question 6, on Jonah"
-  },
-  {
-   "name": "Edwin M. Good",
-   "work": "Irony in the Old Testament",
-   "url": "https://www.kirkusreviews.com/book-reviews/edwin-m-good/irony-in-the-old-testament/",
-   "kind": "review"
-  },
-  {
-   "name": "Joseph Karo",
-   "work": "Shulchan Arukh",
-   "url": "https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.622.2",
-   "kind": "text"
-  },
-  {
-   "name": "Samuele Bacchiocchi",
-   "work": "From Sabbath to Sunday",
-   "url": "https://www.logos.com/product/164051/from-sabbath-to-sunday-a-historical-investigation-of-the-rise-of-sunday-observance-in-early-christianity",
-   "kind": "book"
-  },
-  {
-   "name": "Ignatius of Antioch",
-   "work": "Letter to the Magnesians",
-   "url": "https://www.newadvent.org/fathers/0105.htm",
-   "kind": "text",
-   "note": "ch. 9"
-  },
-  {
-   "name": "Justin Martyr",
-   "work": "First Apology",
-   "url": "https://www.newadvent.org/fathers/0126.htm",
-   "kind": "text",
-   "note": "ch. 67"
-  },
-  {
-   "name": "Jonathan Edwards",
-   "work": "The Perpetuity and Change of the Sabbath",
-   "url": "https://ccel.org/ccel/edwards/works2.iv.xv.html",
-   "kind": "text"
-  },
-  {
-   "name": "Martin Luther",
-   "work": "Large Catechism, Third Commandment",
-   "url": "https://bookofconcord.org/large-catechism/part-i/",
-   "kind": "text"
-  },
-  {
    "name": "C. S. Lewis",
    "work": "The Problem of Pain",
    "url": "https://en.wikipedia.org/wiki/The_Problem_of_Pain",
    "kind": "review"
   },
   {
-   "name": "John Owen",
-   "work": "Perseverance",
-   "url": "https://ccel.org/ccel/owen/perseverance",
+   "name": "Origen of Alexandria",
+   "work": "Homilies on Joshua",
+   "url": "https://www.uni-muenster.de/FB2/en/origenes/edition/origenesband_5.shtml",
+   "kind": "review"
+  },
+  {
+   "name": "Søren Kierkegaard",
+   "work": "Fear and Trembling",
+   "url": "https://edsitement.neh.gov/launchpad-fear-and-trembling-soren-kierkegaard",
+   "kind": "review"
+  },
+  {
+   "name": "Dominik Markl",
+   "work": "Triumph and Trauma",
+   "url": "https://www.degruyterbrill.com/document/doi/10.1515/opth-2022-0217/html",
    "kind": "text"
   },
   {
-   "name": "John Wesley",
-   "work": "Serious Thoughts",
-   "url": "https://wesleyscholar.com/wp-content/uploads/2021/05/08-Serious-Thoughts-Perseverance-of-Saints-1751.pdf",
-   "kind": "text"
+   "name": "John Barton",
+   "work": "Biblical Criticism",
+   "url": "https://wjkbooks.hymnsam.co.uk/books/9780664225872/nature-of-biblical-criticism",
+   "kind": "book"
   },
   {
-   "name": "I. Howard Marshall",
-   "work": "Kept by the Power",
-   "url": "https://openlibrary.org/isbn/0871233045",
+   "name": "Denny Burk",
+   "work": "Four Views on Hell",
+   "url": "https://zondervanacademic.com/products/four-views-on-hell1",
+   "kind": "book"
+  },
+  {
+   "name": "John G. Stackhouse",
+   "work": "Four Views on Hell",
+   "url": "https://zondervanacademic.com/products/four-views-on-hell1",
+   "kind": "book"
+  },
+  {
+   "name": "Robin Parry",
+   "work": "Four Views on Hell",
+   "url": "https://zondervanacademic.com/products/four-views-on-hell1",
+   "kind": "book"
+  },
+  {
+   "name": "Jerry L. Walls",
+   "work": "Four Views on Hell",
+   "url": "https://zondervanacademic.com/products/four-views-on-hell1",
    "kind": "book"
   },
   {
@@ -722,9 +510,221 @@
    "kind": "book"
   },
   {
-   "name": "Council of Trent",
-   "work": "Justification",
-   "url": "https://history.hanover.edu/texts/trent/ct06.html",
+   "name": "J. B. Lightfoot",
+   "work": "Christian Ministry",
+   "url": "https://www.ccel.org/ccel/lindsay/early_church.xiii.html",
+   "kind": "review"
+  },
+  {
+   "name": "Origen",
+   "work": "Commentary on John",
+   "url": "https://www.newadvent.org/fathers/101510.htm",
+   "kind": "text"
+  },
+  {
+   "name": "John Hick",
+   "work": "Universe of Faiths",
+   "url": "https://en.wikipedia.org/wiki/John_Hick",
+   "kind": "review"
+  },
+  {
+   "name": "Richard Bauckham",
+   "work": "Climax of Prophecy",
+   "url": "https://firstthings.com/beastly-number/",
+   "kind": "review"
+  },
+  {
+   "name": "Kathleen Kenyon",
+   "work": "Digging Up Jericho",
+   "url": "https://www.nationalgeographic.com/history/article/fall-of-jericho-oldest-city-bible-archeology",
+   "kind": "review"
+  },
+  {
+   "name": "John William Burgon",
+   "work": "Last Twelve Verses",
+   "url": "https://www.gutenberg.org/ebooks/26134",
+   "kind": "text"
+  },
+  {
+   "name": "Bart D. Ehrman",
+   "work": "Jesus, Interrupted",
+   "url": "https://openlibrary.org/works/OL14924418W",
+   "kind": "book"
+  },
+  {
+   "name": "Geerhardus Vos",
+   "work": "Biblical Theology",
+   "url": "https://openlibrary.org/books/OL17198785M",
+   "kind": "book"
+  },
+  {
+   "name": "Charles C. Ryrie",
+   "work": "Dispensationalism",
+   "url": "https://www.goodreads.com/book/show/23288754",
+   "kind": "book"
+  },
+  {
+   "name": "Alexandre Kalomiros",
+   "work": "The River of Fire",
+   "url": "https://apostoliki-diakonia.gr/en/the-river-of-fire/",
+   "kind": "text"
+  },
+  {
+   "name": "John C. Whitcomb",
+   "work": "The Genesis Flood",
+   "url": "https://en.wikipedia.org/wiki/The_Genesis_Flood",
+   "kind": "review"
+  },
+  {
+   "name": "Henry M. Morris",
+   "work": "The Genesis Flood",
+   "url": "https://en.wikipedia.org/wiki/The_Genesis_Flood",
+   "kind": "review"
+  },
+  {
+   "name": "William Lane Craig",
+   "work": "The Only Wise God",
+   "url": "https://www.thegospelcoalition.org/themelios/review/the-only-wise-god-the-compatibility-of-divine-foreknowledge-and-human-freedom/",
+   "kind": "review"
+  },
+  {
+   "name": "N. T. Wright",
+   "work": "Surprised by Hope",
+   "url": "https://ntwrightpage.com/2016/07/12/farewell-to-the-rapture/",
+   "kind": "article"
+  },
+  {
+   "name": "I. Howard Marshall",
+   "work": "Kept by the Power",
+   "url": "https://openlibrary.org/isbn/0871233045",
+   "kind": "book"
+  },
+  {
+   "name": "Gordon Oeste",
+   "work": "Day Like No Other",
+   "url": "https://www.galaxie.com/article/jets57-4-02",
+   "kind": "article"
+  },
+  {
+   "name": "Christoph Levin",
+   "work": "Binding of Isaac",
+   "url": "https://www.thetorah.com/article/the-binding-of-isaacs-inner-biblical-exegesis",
+   "kind": "article"
+  },
+  {
+   "name": "William G. Dever",
+   "work": "Early Israelites",
+   "url": "https://www.americamagazine.org/books/2003/06/09/emerging-confederation/",
+   "kind": "review"
+  },
+  {
+   "name": "Hugh Ross",
+   "work": "A Matter of Days",
+   "url": "https://www.logos.com/product/5290/a-matter-of-days",
+   "kind": "book"
+  },
+  {
+   "name": "Irenaeus",
+   "work": "Against Heresies",
+   "url": "https://www.newadvent.org/fathers/0103532.htm",
+   "kind": "text",
+   "note": "Book V, ch. 32–36"
+  },
+  {
+   "name": "Thomas Aquinas",
+   "work": "Summa Theologiae",
+   "url": "https://www.newadvent.org/summa/4075.htm",
+   "kind": "text",
+   "note": "III, q. 75"
+  },
+  {
+   "name": "George Eldon Ladd",
+   "work": "The Blessed Hope",
+   "url": "https://www.galaxie.com/article/bsac113-452-01",
+   "kind": "review"
+  },
+  {
+   "name": "John Wesley",
+   "work": "Serious Thoughts",
+   "url": "https://wesleyscholar.com/wp-content/uploads/2021/05/08-Serious-Thoughts-Perseverance-of-Saints-1751.pdf",
+   "kind": "text"
+  },
+  {
+   "name": "Origen",
+   "work": "First Principles",
+   "url": "https://www.newadvent.org/fathers/04123.htm",
+   "kind": "text"
+  },
+  {
+   "name": "Bart D. Ehrman",
+   "work": "Guards, Visitors",
+   "url": "https://www.bartehrman.com/contradictions-in-jesus-tomb-story/",
+   "kind": "article"
+  },
+  {
+   "name": "Albert Barnes",
+   "work": "on Matthew 20:30",
+   "url": "https://biblehub.com/commentaries/barnes/matthew/20.htm",
+   "kind": "text"
+  },
+  {
+   "name": "Albert Barnes",
+   "work": "on Matthew 27:37",
+   "url": "https://biblehub.com/commentaries/barnes/matthew/27.htm",
+   "kind": "text"
+  },
+  {
+   "name": "Aaron Koller",
+   "work": "Unbinding Isaac",
+   "url": "https://muse.jhu.edu/book/74943",
+   "kind": "book"
+  },
+  {
+   "name": "Elisabeth Schüssler Fiorenza",
+   "work": "Bread Not Stone",
+   "url": "https://catalog.hathitrust.org/Record/000455226",
+   "kind": "book"
+  },
+  {
+   "name": "Martin Luther",
+   "work": "Large Catechism",
+   "url": "https://ccel.org/ccel/luther/largecatechism.vi_2.html",
+   "kind": "text"
+  },
+  {
+   "name": "Craig L. Blomberg",
+   "work": "Neither Poverty",
+   "url": "https://ivpress.com/neither-poverty-nor-riches-ebook",
+   "kind": "book"
+  },
+  {
+   "name": "Moses Maimonides",
+   "work": "Kings and Wars",
+   "url": "https://www.sefaria.org/Mishneh_Torah,_Kings_and_Wars.6",
+   "kind": "text"
+  },
+  {
+   "name": "C. F. W. Walther",
+   "work": "Law and Gospel",
+   "url": "https://libcat.library.tamu.edu/Record/in00000614296",
+   "kind": "book"
+  },
+  {
+   "name": "Rabbi Akiva",
+   "work": "Mishnah Eduyot",
+   "url": "https://www.sefaria.org/Mishnah_Eduyot.2.10",
+   "kind": "text"
+  },
+  {
+   "name": "Pius XII",
+   "work": "Humani Generis",
+   "url": "https://www.vatican.va/content/pius-xii/en/encyclicals/documents/hf_p-xii_enc_12081950_humani-generis.html",
+   "kind": "text"
+  },
+  {
+   "name": "Joseph Karo",
+   "work": "Shulchan Arukh",
+   "url": "https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.622.2",
    "kind": "text"
   },
   {
@@ -740,51 +740,176 @@
    "kind": "review"
   },
   {
+   "name": "Moses Maimonides",
+   "work": "Repentance 6:3",
+   "url": "https://www.sefaria.org/Mishneh_Torah,_Repentance.6.3",
+   "kind": "text"
+  },
+  {
+   "name": "William J. Webb",
+   "work": "Slaves, Women",
+   "url": "https://ivpress.com/slaves-women-homosexuals",
+   "kind": "book"
+  },
+  {
+   "name": "Origen of Alexandria",
+   "work": "De Principiis",
+   "url": "https://www.newadvent.org/fathers/04121.htm",
+   "kind": "text",
+   "note": "Book I, ch. 6"
+  },
+  {
+   "name": "Justin Martyr",
+   "work": "First Apology",
+   "url": "https://www.newadvent.org/fathers/0126.htm",
+   "kind": "text",
+   "note": "ch. 67"
+  },
+  {
+   "name": "Council of Trent",
+   "work": "Justification",
+   "url": "https://history.hanover.edu/texts/trent/ct06.html",
+   "kind": "text"
+  },
+  {
    "name": "Colin J. Humphreys",
    "work": "Solar eclipse",
    "url": "https://ui.adsabs.harvard.edu/abs/2017A&G....58e5.39H",
    "kind": "article"
   },
   {
-   "name": "Gordon Oeste",
-   "work": "Day Like No Other",
-   "url": "https://www.galaxie.com/article/jets57-4-02",
+   "name": "Allan Chapple",
+   "work": "Once or Twice",
+   "url": "https://www.galaxie.com/article/jets58-3-05",
    "kind": "article"
   },
   {
-   "name": "Ignatius of Antioch",
-   "work": "Smyrnaeans",
-   "url": "https://www.newadvent.org/fathers/0109.htm",
+   "name": "Second Vatican Council",
+   "work": "Lumen Gentium",
+   "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html",
    "kind": "text"
   },
   {
-   "name": "John Calvin",
-   "work": "4.3.8",
-   "url": "https://ccel.org/ccel/calvin/institutes/institutes.vi.iv.html",
+   "name": "Thomas Aquinas",
+   "work": "I, q.1, a.10",
+   "url": "https://www.newadvent.org/summa/1001.htm",
    "kind": "text"
   },
   {
-   "name": "John Calvin",
-   "work": "3.24",
-   "url": "https://ccel.org/ccel/calvin/institutes/institutes.v.xxv.html",
+   "name": "John Owen",
+   "work": "Perseverance",
+   "url": "https://ccel.org/ccel/owen/perseverance",
    "kind": "text"
   },
   {
-   "name": "John Cotton",
-   "work": "Keyes",
-   "url": "https://ccel.org/ccel/cotton_john/keyes",
+   "name": "Carl Drews",
+   "work": "Wind Setdown",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2932978",
+   "kind": "article"
+  },
+  {
+   "name": "Martin Luther",
+   "work": "Regard Moses",
+   "url": "https://reporter.lcms.org/2016/how-christians-should-regard-moses/",
    "kind": "text"
   },
   {
-   "name": "J. B. Lightfoot",
-   "work": "Christian Ministry",
-   "url": "https://www.ccel.org/ccel/lindsay/early_church.xiii.html",
-   "kind": "review"
+   "name": "Thomas Aquinas",
+   "work": "question 103",
+   "url": "https://www.newadvent.org/summa/2103.htm",
+   "kind": "text"
+  },
+  {
+   "name": "Bart D. Ehrman",
+   "work": "INRI Meaning",
+   "url": "https://www.bartehrman.com/?p=17930",
+   "kind": "article"
+  },
+  {
+   "name": "Thomas Aquinas",
+   "work": "II–II, q.64",
+   "url": "https://www.newadvent.org/summa/3064.htm",
+   "kind": "text"
+  },
+  {
+   "name": "Augustine of Hippo",
+   "work": "Enchiridion",
+   "url": "https://logoslibrary.org/augustine/enchiridion/011.html",
+   "kind": "text"
+  },
+  {
+   "name": "Augustine of Hippo",
+   "work": "City of God",
+   "url": "https://ccel.org/ccel/schaff/npnf102.iv.XV.26.html",
+   "kind": "text"
+  },
+  {
+   "name": "Gregory A. Boyd",
+   "work": "Warrior God",
+   "url": "https://augsburgfortress.org/store/product/9781506420752/The-Crucifixion-of-the-Warrior-God",
+   "kind": "book"
+  },
+  {
+   "name": "Julius Wellhausen",
+   "work": "Prolegomena",
+   "url": "https://www.gutenberg.org/ebooks/4732",
+   "kind": "text"
   },
   {
    "name": "Rashi",
    "work": "Genesis 7:2",
    "url": "https://www.sefaria.org/Rashi_on_Genesis.7.2",
+   "kind": "text"
+  },
+  {
+   "name": "Josephus",
+   "work": "Antiquities",
+   "url": "https://penelope.uchicago.edu/josephus/ant-6.html",
+   "kind": "text"
+  },
+  {
+   "name": "Albert Barnes",
+   "work": "on Acts 9:7",
+   "url": "https://biblehub.com/commentaries/barnes/acts/9.htm",
+   "kind": "text"
+  },
+  {
+   "name": "Rashi",
+   "work": "Genesis 22",
+   "url": "https://www.sefaria.org/Rashi_on_Genesis.22.2",
+   "kind": "text"
+  },
+  {
+   "name": "William Lane Craig",
+   "work": "Canaanites",
+   "url": "https://www.reasonablefaith.org/question-answer/P50/once-more-the-slaughter-of-the-canaanites",
+   "kind": "article"
+  },
+  {
+   "name": "Basil of Caesarea",
+   "work": "Hexaemeron",
+   "url": "https://www.newadvent.org/fathers/32012.htm",
+   "kind": "text",
+   "note": "Homily II"
+  },
+  {
+   "name": "John Calvin",
+   "work": "Institutes",
+   "url": "https://ccel.org/ccel/calvin/institutes.vi.xvii.html",
+   "kind": "text",
+   "note": "Book IV, ch. 16"
+  },
+  {
+   "name": "Augustine of Hippo",
+   "work": "Letter 102",
+   "url": "https://bkv.unifr.ch/works/cpl-262-1/versions/letters-of-st-augustin/divisions/713",
+   "kind": "text",
+   "note": "Question 6, on Jonah"
+  },
+  {
+   "name": "Ignatius of Antioch",
+   "work": "Smyrnaeans",
+   "url": "https://www.newadvent.org/fathers/0109.htm",
    "kind": "text"
   },
   {
@@ -794,28 +919,71 @@
    "kind": "text"
   },
   {
-   "name": "Moses Maimonides",
-   "work": "Repentance 6:3",
-   "url": "https://www.sefaria.org/Mishneh_Torah,_Repentance.6.3",
+   "name": "Westminster Confession",
+   "work": "chapter 19",
+   "url": "https://www.apuritansmind.com/westminster-standards/chapter-19/",
    "kind": "text"
   },
   {
-   "name": "Origen",
-   "work": "First Principles",
-   "url": "https://www.newadvent.org/fathers/04123.htm",
+   "name": "Rashi",
+   "work": "Genesis 6",
+   "url": "https://www.sefaria.org/Rashi_on_Genesis.6.9",
    "kind": "text"
   },
   {
-   "name": "Origen",
-   "work": "Commentary on John",
-   "url": "https://www.newadvent.org/fathers/101510.htm",
+   "name": "Rashi",
+   "work": "on Isaiah",
+   "url": "https://www.sefaria.org/Rashi_on_Isaiah.7.14",
+   "kind": "text"
+  },
+  {
+   "name": "Lausanne Covenant",
+   "work": "Article 3",
+   "url": "https://lausanne.org/statement/lausanne-covenant",
+   "kind": "text"
+  },
+  {
+   "name": "Immanuel Kant",
+   "work": "Conflict",
+   "url": "https://www.korpora.org/kant/aa07/063.html",
+   "kind": "text",
+   "note": "German original"
+  },
+  {
+   "name": "Paul Copan",
+   "work": "Genocide",
+   "url": "https://www.equip.org/articles/israel-commanded-commit-genocide/",
+   "kind": "article"
+  },
+  {
+   "name": "Matthew Flannagan",
+   "work": "Genocide",
+   "url": "https://religionnews.com/2015/01/12/god-command-genocide-bible/",
+   "kind": "review"
+  },
+  {
+   "name": "Clement of Alexandria",
+   "work": "Rich Man",
+   "url": "https://www.newadvent.org/fathers/0207.htm",
    "kind": "text"
   },
   {
    "name": "John Calvin",
-   "work": "Romans",
-   "url": "https://ccel.org/ccel/calvin/calcom38/calcom38.xiii.iv.html",
+   "work": "Genesis",
+   "url": "https://ccel.org/ccel/calvin/comment3/comm_vol01/htm/xxviii.htm",
    "kind": "text"
+  },
+  {
+   "name": "Gregory the Great",
+   "work": "Moralia",
+   "url": "https://faculty.georgetown.edu/jod/texts/moralia1.html",
+   "kind": "text"
+  },
+  {
+   "name": "John K. Roth",
+   "work": "Protest",
+   "url": "https://openlibrary.org/works/OL17782326W",
+   "kind": "book"
   },
   {
    "name": "R. T. Kendall",
@@ -830,88 +998,10 @@
    "kind": "article"
   },
   {
-   "name": "Catholic Catechism",
-   "work": "2043",
-   "url": "https://www.vatican.va/archive/ENG0015/__P75.HTM",
-   "kind": "text"
-  },
-  {
-   "name": "Augustine of Hippo",
-   "work": "Harmony of the Gospels",
-   "url": "https://www.newadvent.org/fathers/1602267.htm",
-   "kind": "text"
-  },
-  {
-   "name": "Allan Chapple",
-   "work": "Once or Twice",
-   "url": "https://www.galaxie.com/article/jets58-3-05",
-   "kind": "article"
-  },
-  {
-   "name": "Augustine of Hippo",
-   "work": "Harmony of the Gospels, book 3",
-   "url": "https://www.newadvent.org/fathers/1602324.htm",
-   "kind": "text"
-  },
-  {
-   "name": "Bart D. Ehrman",
-   "work": "Guards, Visitors",
-   "url": "https://www.bartehrman.com/contradictions-in-jesus-tomb-story/",
-   "kind": "article"
-  },
-  {
-   "name": "Lausanne Covenant",
-   "work": "Article 3",
-   "url": "https://lausanne.org/statement/lausanne-covenant",
-   "kind": "text"
-  },
-  {
-   "name": "Second Vatican Council",
-   "work": "Lumen Gentium",
-   "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html",
-   "kind": "text"
-  },
-  {
-   "name": "Clement of Alexandria",
-   "work": "Rich Man",
-   "url": "https://www.newadvent.org/fathers/0207.htm",
-   "kind": "text"
-  },
-  {
    "name": "John Chrysostom",
    "work": "Lazarus",
    "url": "https://tertullian.org/fathers/chrysostom_four_discourses_02_discourse2.htm",
    "kind": "text"
-  },
-  {
-   "name": "Craig L. Blomberg",
-   "work": "Neither Poverty",
-   "url": "https://ivpress.com/neither-poverty-nor-riches-ebook",
-   "kind": "book"
-  },
-  {
-   "name": "Carl Drews",
-   "work": "Wind Setdown",
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2932978",
-   "kind": "article"
-  },
-  {
-   "name": "John Hick",
-   "work": "Universe of Faiths",
-   "url": "https://en.wikipedia.org/wiki/John_Hick",
-   "kind": "review"
-  },
-  {
-   "name": "Josephus",
-   "work": "Antiquities",
-   "url": "https://penelope.uchicago.edu/josephus/ant-6.html",
-   "kind": "text"
-  },
-  {
-   "name": "Richard Bauckham",
-   "work": "Climax of Prophecy",
-   "url": "https://firstthings.com/beastly-number/",
-   "kind": "review"
   },
   {
    "name": "Bryant G. Wood",
@@ -920,130 +1010,76 @@
    "kind": "article"
   },
   {
-   "name": "Kathleen Kenyon",
-   "work": "Digging Up Jericho",
-   "url": "https://www.nationalgeographic.com/history/article/fall-of-jericho-oldest-city-bible-archeology",
-   "kind": "review"
-  },
-  {
-   "name": "Joel Marcus",
-   "work": "Passover and Last Supper",
-   "url": "https://www.cambridge.org/core/journals/new-testament-studies/article/passover-and-last-supper-revisited/B7955FEA669F7DD71A36F008A2FE5144",
-   "kind": "article"
-  },
-  {
-   "name": "Colin J. Humphreys",
-   "work": "Mystery of the Last Supper",
-   "url": "https://www.cam.ac.uk/research/news/the-penultimate-supper",
-   "kind": "review"
-  },
-  {
-   "name": "John Calvin",
-   "work": "3.17",
-   "url": "https://ccel.org/ccel/calvin/institutes/institutes.v.xviii.html",
-   "kind": "text"
-  },
-  {
    "name": "Martin Luther",
    "work": "Preface",
    "url": "https://thegospelcoalition.org/themelios/article/the-epistle-of-straw-reflections-on-luther-and-the-epistle-of-james",
    "kind": "review"
   },
   {
-   "name": "Martin Luther",
-   "work": "Regard Moses",
-   "url": "https://reporter.lcms.org/2016/how-christians-should-regard-moses/",
+   "name": "John Calvin",
+   "work": "Joshua",
+   "url": "https://ccel.org/ccel/calvin/comment3/comm_vol07/htm/iv.htm",
    "kind": "text"
   },
   {
-   "name": "Westminster Confession",
-   "work": "chapter 19",
-   "url": "https://www.apuritansmind.com/westminster-standards/chapter-19/",
+   "name": "Isaac Kalimi",
+   "work": "Akedah",
+   "url": "https://www.thetorah.com/article/mitigating-the-akedah",
+   "kind": "article"
+  },
+  {
+   "name": "John Calvin",
+   "work": "Romans",
+   "url": "https://ccel.org/ccel/calvin/calcom38/calcom38.xiii.iv.html",
    "kind": "text"
   },
   {
-   "name": "Thomas Aquinas",
-   "work": "question 103",
-   "url": "https://www.newadvent.org/summa/2103.htm",
+   "name": "Rashi",
+   "work": "Torah",
+   "url": "https://www.sefaria.org/Rashi_on_Genesis",
    "kind": "text"
   },
   {
    "name": "Moses Maimonides",
-   "work": "Foundations of the Torah",
-   "url": "https://www.sefaria.org/Mishneh_Torah,_Foundations_of_the_Torah.9.1",
+   "work": "Guide",
+   "url": "https://sacred-texts.com/jud/gfp/gfp159.htm",
    "kind": "text"
   },
   {
-   "name": "John William Burgon",
-   "work": "Last Twelve Verses",
-   "url": "https://www.gutenberg.org/ebooks/26134",
+   "name": "Bahya ben Asher",
+   "work": "Torah",
+   "url": "https://www.sefaria.org/Rabbeinu_Bahya",
    "kind": "text"
   },
   {
-   "name": "Bruce M. Metzger",
-   "work": "Textual Commentary",
-   "url": "https://bible-researcher.com/endmark.html",
-   "kind": "review"
-  },
-  {
-   "name": "Augustine of Hippo",
-   "work": "Harmony of the Gospels, Book II, chapter 65",
-   "url": "https://www.newadvent.org/fathers/1602265.htm",
+   "name": "John Calvin",
+   "work": "4.3.8",
+   "url": "https://ccel.org/ccel/calvin/institutes/institutes.vi.iv.html",
    "kind": "text"
   },
   {
-   "name": "Augustine of Hippo",
-   "work": "Harmony of the Gospels, Book II, chapter 20",
-   "url": "https://www.newadvent.org/fathers/1602220.htm",
+   "name": "John Cotton",
+   "work": "Keyes",
+   "url": "https://ccel.org/ccel/cotton_john/keyes",
    "kind": "text"
   },
   {
-   "name": "Augustine of Hippo",
-   "work": "Harmony of the Gospels, Book II, chapter 28",
-   "url": "https://www.newadvent.org/fathers/1602228.htm",
+   "name": "John Calvin",
+   "work": "3.24",
+   "url": "https://ccel.org/ccel/calvin/institutes/institutes.v.xxv.html",
    "kind": "text"
   },
   {
-   "name": "Albert Barnes",
-   "work": "on Matthew 20:30",
-   "url": "https://biblehub.com/commentaries/barnes/matthew/20.htm",
+   "name": "Catholic Catechism",
+   "work": "2043",
+   "url": "https://www.vatican.va/archive/ENG0015/__P75.HTM",
    "kind": "text"
   },
   {
-   "name": "Albert Barnes",
-   "work": "on Matthew 27:37",
-   "url": "https://biblehub.com/commentaries/barnes/matthew/27.htm",
+   "name": "John Calvin",
+   "work": "3.17",
+   "url": "https://ccel.org/ccel/calvin/institutes/institutes.v.xviii.html",
    "kind": "text"
-  },
-  {
-   "name": "Michael R. Licona",
-   "work": "Why Are There Differences in the Gospels",
-   "url": "https://www.thegospelcoalition.org/themelios/review/why-are-there-differences-in-the-gospels-ancient-biography/",
-   "kind": "review"
-  },
-  {
-   "name": "Craig L. Blomberg",
-   "work": "Response to Michael Licona",
-   "url": "https://www.equip.org/articles/how-to-approach-apparent-contradictions-in-the-gospels-a-response-to-michael-licona/",
-   "kind": "article"
-  },
-  {
-   "name": "Bart D. Ehrman",
-   "work": "INRI Meaning",
-   "url": "https://www.bartehrman.com/?p=17930",
-   "kind": "article"
-  },
-  {
-   "name": "Robert H. Gundry",
-   "work": "Matthew: A Commentary",
-   "url": "https://openlibrary.org/works/OL2636890W",
-   "kind": "book"
-  },
-  {
-   "name": "Bart D. Ehrman",
-   "work": "Jesus, Interrupted",
-   "url": "https://openlibrary.org/works/OL14924418W",
-   "kind": "book"
   }
  ]
 }
