@@ -70,5 +70,6 @@ export function cardIndex(cards) {
     const r = parseRef(ref); if (!r) continue;
     (passages[`${r.book} ${r.ch}`] ||= []).push({ id: c.card_id, kind: c.kind, v: r.v || 1 });
   }
-  return { schema: 'bible-zoom-cards-index/1', cards: cards.map(c => ({ id: c.card_id, kind: c.kind, title: c.title, topic: c.content?.topic || null, passages: c.passages || [], question: c.content?.question || '', phrasings: c.content?.phrasings || [] })), passages };
+  // family (owner 2026-12-01): a super card lists the ids of its parts, so each part can say it belongs to it.
+  return { schema: 'bible-zoom-cards-index/1', cards: cards.map(c => ({ id: c.card_id, kind: c.kind, title: c.title, topic: c.content?.topic || null, passages: c.passages || [], question: c.content?.question || '', phrasings: c.content?.phrasings || [], ...(Array.isArray(c.content?.family) && c.content.family.length ? { family: c.content.family.map(x => x.id) } : {}) })), passages };
 }
