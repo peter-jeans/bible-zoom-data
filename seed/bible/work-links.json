@@ -51,6 +51,12 @@
    "kind": "text"
   },
   {
+   "name": "Augustine of Hippo",
+   "work": "Harmony of the Gospels, Book II, chapter 5",
+   "url": "https://www.newadvent.org/fathers/1602205.htm",
+   "kind": "text"
+  },
+  {
    "name": "Matthew Henry",
    "work": "Exposition of the Old and New Testaments",
    "url": "https://www.biblegateway.com/resources/matthew-henry/Acts.1.15-Acts.1.26",
@@ -99,6 +105,12 @@
    "work": "Large Catechism, Third Commandment",
    "url": "https://bookofconcord.org/large-catechism/part-i/",
    "kind": "text"
+  },
+  {
+   "name": "John W. Wenham",
+   "work": "Large Numbers in the Old Testament",
+   "url": "https://tyndalebulletin.org/article/30680-large-numbers-in-the-old-testament",
+   "kind": "article"
   },
   {
    "name": "Brevard S. Childs",
@@ -247,6 +259,18 @@
    "kind": "article"
   },
   {
+   "name": "Bart D. Ehrman",
+   "work": "Jesus: Apocalyptic Prophet",
+   "url": "https://en.wikipedia.org/wiki/Nativity_of_Jesus",
+   "kind": "review"
+  },
+  {
+   "name": "Rashi",
+   "work": "Commentary on Exodus 21:24",
+   "url": "https://www.sefaria.org/Rashi_on_Exodus.21.24",
+   "kind": "text"
+  },
+  {
    "name": "K. Lawson Younger",
    "work": "Ancient Conquest Accounts",
    "url": "https://www.thegospelcoalition.org/themelios/review/ancient-conquest-accounts-a-study-in-ancient-near-eastern-and-biblical-history-writing-jsot-supplement-98/",
@@ -299,6 +323,12 @@
    "name": "Harold Lindsell",
    "work": "The Battle for the Bible",
    "url": "https://openlibrary.org/works/OL1187240W",
+   "kind": "book"
+  },
+  {
+   "name": "Raymond E. Brown",
+   "work": "The Birth of the Messiah",
+   "url": "https://openlibrary.org/works/OL633854W",
    "kind": "book"
   },
   {
@@ -413,6 +443,12 @@
    "kind": "text"
   },
   {
+   "name": "Carl Friedrich Keil",
+   "work": "on 2 Chronicles 22:2",
+   "url": "https://biblehub.com/commentaries/kad/2_chronicles/22.htm",
+   "kind": "text"
+  },
+  {
    "name": "Origen of Alexandria",
    "work": "Homilies on Genesis",
    "url": "https://www.crossroadsinitiative.com/media/articles/abrahams-sacrifice-of-isaac-origen/",
@@ -454,6 +490,12 @@
    "work": "The Problem of Pain",
    "url": "https://en.wikipedia.org/wiki/The_Problem_of_Pain",
    "kind": "review"
+  },
+  {
+   "name": "Walter Wink",
+   "work": "Engaging the Powers",
+   "url": "https://openlibrary.org/works/OL2720688W",
+   "kind": "book"
   },
   {
    "name": "Origen of Alexandria",
@@ -696,6 +738,12 @@
    "work": "Neither Poverty",
    "url": "https://ivpress.com/neither-poverty-nor-riches-ebook",
    "kind": "book"
+  },
+  {
+   "name": "Albert Barnes",
+   "work": "on Matthew 5:38",
+   "url": "https://biblehub.com/commentaries/barnes/matthew/5.htm",
+   "kind": "text"
   },
   {
    "name": "Moses Maimonides",
