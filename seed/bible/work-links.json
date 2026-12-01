@@ -27,6 +27,12 @@
    "kind": "book"
   },
   {
+   "name": "Gordon D. Fee",
+   "work": "The Disease of the Health and Wealth Gospels",
+   "url": "https://openlibrary.org/works/OL2920288W",
+   "kind": "book"
+  },
+  {
    "name": "Augustine of Hippo",
    "work": "Harmony of the Gospels, Book II, chapter 65",
    "url": "https://www.newadvent.org/fathers/1602265.htm",
@@ -101,6 +107,12 @@
    "kind": "review"
   },
   {
+   "name": "Rudolf Bultmann",
+   "work": "The History of the Synoptic Tradition",
+   "url": "https://openlibrary.org/search?q=history+of+the+synoptic+tradition+bultmann",
+   "kind": "book"
+  },
+  {
    "name": "Martin Luther",
    "work": "Large Catechism, Third Commandment",
    "url": "https://bookofconcord.org/large-catechism/part-i/",
@@ -110,6 +122,12 @@
    "name": "John W. Wenham",
    "work": "Large Numbers in the Old Testament",
    "url": "https://tyndalebulletin.org/article/30680-large-numbers-in-the-old-testament",
+   "kind": "article"
+  },
+  {
+   "name": "N. T. Wright",
+   "work": "The Resurrection of the Son of God",
+   "url": "https://ntwrightpage.com/2016/07/12/jesus-resurrection-and-christian-origins/",
    "kind": "article"
   },
   {
@@ -205,6 +223,12 @@
    "kind": "book"
   },
   {
+   "name": "John H. Walton",
+   "work": "The Lost World of Genesis One",
+   "url": "https://openlibrary.org/works/OL2651611W",
+   "kind": "book"
+  },
+  {
    "name": "Graeme Goldsworthy",
    "work": "Gospel-Centered Hermeneutics",
    "url": "https://www.logos.com/product/299204/gospel-centered-hermeneutics-foundations-and-principles-of-evangelical-biblical-interpretation",
@@ -227,6 +251,18 @@
    "work": "Institutes, Book IV, ch. 17",
    "url": "https://ccel.org/ccel/calvin/institutes.vi.xviii.html",
    "kind": "text"
+  },
+  {
+   "name": "Tremper Longman III",
+   "work": "The Lost World of the Flood",
+   "url": "https://ivpress.com/the-lost-world-of-the-flood-ebook",
+   "kind": "book"
+  },
+  {
+   "name": "John H. Walton",
+   "work": "The Lost World of the Flood",
+   "url": "https://ivpress.com/the-lost-world-of-the-flood-ebook",
+   "kind": "book"
   },
   {
    "name": "Eric A. Seibert",
@@ -269,6 +305,12 @@
    "work": "Commentary on Exodus 21:24",
    "url": "https://www.sefaria.org/Rashi_on_Exodus.21.24",
    "kind": "text"
+  },
+  {
+   "name": "James Ussher",
+   "work": "Annales Veteris Testamenti",
+   "url": "https://openlibrary.org/works/OL8614481W",
+   "kind": "book"
   },
   {
    "name": "K. Lawson Younger",
@@ -330,6 +372,12 @@
    "work": "The Birth of the Messiah",
    "url": "https://openlibrary.org/works/OL633854W",
    "kind": "book"
+  },
+  {
+   "name": "Cape Town Commitment",
+   "work": "The Cape Town Commitment",
+   "url": "https://lausanne.org/statement/ctcommitment",
+   "kind": "text"
   },
   {
    "name": "O. Palmer Robertson",
@@ -447,6 +495,12 @@
    "work": "on 2 Chronicles 22:2",
    "url": "https://biblehub.com/commentaries/kad/2_chronicles/22.htm",
    "kind": "text"
+  },
+  {
+   "name": "Bart D. Ehrman",
+   "work": "How Jesus Became God",
+   "url": "https://openlibrary.org/works/OL24236867W",
+   "kind": "book"
   },
   {
    "name": "Origen of Alexandria",
@@ -592,6 +646,12 @@
    "work": "Jesus, Interrupted",
    "url": "https://openlibrary.org/works/OL14924418W",
    "kind": "book"
+  },
+  {
+   "name": "Hugh Ross",
+   "work": "Navigating Genesis",
+   "url": "https://reasons.org/explore/blogs/todays-new-reason-to-believe/does-the-bible-say-noah-s-flood-was-global-or-universal",
+   "kind": "article"
   },
   {
    "name": "Geerhardus Vos",
@@ -744,6 +804,12 @@
    "work": "on Matthew 5:38",
    "url": "https://biblehub.com/commentaries/barnes/matthew/5.htm",
    "kind": "text"
+  },
+  {
+   "name": "Kenneth E. Hagin",
+   "work": "The Midas Touch",
+   "url": "https://openlibrary.org/works/OL2368555W",
+   "kind": "book"
   },
   {
    "name": "Moses Maimonides",
