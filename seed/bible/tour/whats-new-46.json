@@ -1,6 +1,6 @@
 {
- "version": 7,
- "about": "What's new for returning readers (spec v0.46): the Jonah tour, the same steps as the first-visit tour (tour/intro.json). Keep the two in step.",
+ "version": 8,
+ "about": "What's new for returning readers (spec v0.46): the Jonah tour, the same steps as the first-visit tour (tour/intro.json). Keep the two in step. Owner 2026-12-01: the guide first points out the three feature cards, and ends by showing where to create a free account.",
  "steps": [
   {
    "id": "welcome",
@@ -15,6 +15,54 @@
    },
    "title": "Going deeper: what's with Jonah?",
    "text": "A prophet runs from God, is swallowed by a great fish, and preaches to the enemy city, who all repent. Then he sulks. Most people know the fish. But how many know what the story is really doing? Let's look closer."
+  },
+  {
+   "id": "tile-layers",
+   "target": "tile-layers",
+   "view": {
+    "book": "JON",
+    "ch": 1,
+    "verse": 1,
+    "layers": "genre,structure",
+    "fold": "-",
+    "zoom": 2
+   },
+   "place": "bottom-right",
+   "arrow": true,
+   "title": "Three ways in: Layers",
+   "text": "These three cards above the text are Bible Zoom's main ways in. Layers adds coloured bands under the text: ways of reading, the outline, places, people, nature and the original words. Turn on as many or as few as you like."
+  },
+  {
+   "id": "tile-profile",
+   "target": "tile-profile",
+   "view": {
+    "book": "JON",
+    "ch": 1,
+    "verse": 1,
+    "layers": "genre,structure",
+    "fold": "-",
+    "zoom": 2
+   },
+   "place": "bottom-right",
+   "arrow": true,
+   "title": "Your reading profile",
+   "text": "Thirteen short questions about real passages show which of sixteen ways of reading the Bible are closest to yours. A mirror, not a verdict: no way of reading is ranked above another."
+  },
+  {
+   "id": "tile-sticky",
+   "target": "tile-sticky",
+   "view": {
+    "book": "JON",
+    "ch": 1,
+    "verse": 1,
+    "layers": "genre,structure",
+    "fold": "-",
+    "zoom": 2
+   },
+   "place": "bottom-right",
+   "arrow": true,
+   "title": "? Cards: the hard questions",
+   "text": "Every ? Card takes a question people actually ask, such as “Did Jonah really live inside a fish?”, and sets the main answers side by side, with who holds them and where to read more. Ones you have read turn green. You can collapse this row of cards whenever you want more room."
   },
   {
    "id": "kind",
@@ -142,7 +190,21 @@
     "zoom": 2
    },
    "title": "Many perspectives, side by side",
-   "text": "Every way of reading Jonah is an interpretation, including the literal one: deciding that a story is straightforward history is itself a reading. Bible Zoom shows the main perspectives fairly, with their sources, and leaves the judging to you. A ? above a verse opens the ? Card about that verse; the ? Cards button above the text lists every one, starting with those for the chapter you are reading. The Guides button, top right, brings this guide back and lists every other guide."
+   "text": "Every way of reading Jonah is an interpretation, including the literal one: deciding that a story is straightforward history is itself a reading. Bible Zoom shows the main perspectives fairly, with their sources, and leaves the judging to you. A ? above a verse opens the ? Card about that verse; the ? Cards button above the text lists every one, starting with those for the chapter you are reading. The Guides button, top right, brings this guide back and lists every other guide. One last thing before you go…"
+  },
+  {
+   "id": "signup",
+   "target": "account",
+   "view": {
+    "book": "JON",
+    "ch": 1,
+    "verse": 1,
+    "layers": "genre,structure",
+    "fold": "-",
+    "zoom": 2
+   },
+   "title": "Keep what you find, free",
+   "text": "Bible Zoom is free to read, with no ads. Create a free account here to save your layers, notes, highlights and reading profile, and pick up where you left off on any device."
   }
  ]
 }
