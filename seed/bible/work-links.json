@@ -28,6 +28,12 @@
   },
   {
    "name": "John Calvin",
+   "work": "Institutes of the Christian Religion, Book IV, chapter 20",
+   "url": "https://www.ccel.org/ccel/calvin/institutes.vi.xxi.html",
+   "kind": "text"
+  },
+  {
+   "name": "John Calvin",
    "work": "Institutes of the Christian Religion, Book I, chapter 17",
    "url": "https://www.ccel.org/ccel/calvin/institutes.iii.xviii.html",
    "kind": "text"
@@ -161,6 +167,18 @@
    "kind": "text"
   },
   {
+   "name": "David Instone-Brewer",
+   "work": "Divorce and Remarriage in the Bible",
+   "url": "https://thegospelcoalition.org/themelios/review/divorce-and-remarriage-in-the-bible-the-social-and-literary-context",
+   "kind": "review"
+  },
+  {
+   "name": "Thomas Aquinas",
+   "work": "Summa Theologiae II-II, question 40",
+   "url": "https://www.newadvent.org/summa/3040.htm",
+   "kind": "text"
+  },
+  {
    "name": "Martin Luther",
    "work": "Large Catechism, Third Commandment",
    "url": "https://bookofconcord.org/large-catechism/part-i/",
@@ -182,6 +200,18 @@
    "name": "Brevard S. Childs",
    "work": "Introduction to the Old Testament",
    "url": "https://www.thegospelcoalition.org/themelios/review/introduction-to-the-old-testament-as-scripture/",
+   "kind": "review"
+  },
+  {
+   "name": "Robert A. J. Gagnon",
+   "work": "The Bible and Homosexual Practice",
+   "url": "https://openlibrary.org/works/OL8314080W",
+   "kind": "book"
+  },
+  {
+   "name": "Barmen Declaration",
+   "work": "Theological Declaration of Barmen",
+   "url": "https://en.wikipedia.org/wiki/Barmen_Declaration",
    "kind": "review"
   },
   {
@@ -287,6 +317,12 @@
    "work": "The Lost World of Genesis One",
    "url": "https://openlibrary.org/works/OL2651611W",
    "kind": "book"
+  },
+  {
+   "name": "Augustine of Hippo",
+   "work": "On Marriage and Concupiscence",
+   "url": "https://www.newadvent.org/fathers/15071.htm",
+   "kind": "text"
   },
   {
    "name": "Graeme Goldsworthy",
@@ -464,6 +500,12 @@
    "kind": "text"
   },
   {
+   "name": "James V. Brownson",
+   "work": "Bible, Gender, Sexuality",
+   "url": "https://www.thegospelcoalition.org/themelios/review/bible-gender-sexuality-reframing-the-churchs-debate-on-same-sex-relationshi/",
+   "kind": "review"
+  },
+  {
    "name": "O. Palmer Robertson",
    "work": "Christ of the Covenants",
    "url": "https://rts.edu/resources/book-notes-the-christ-of-the-covenants/",
@@ -566,6 +608,12 @@
    "kind": "text"
   },
   {
+   "name": "John Howard Yoder",
+   "work": "The Politics of Jesus",
+   "url": "https://openlibrary.org/works/OL2000969W",
+   "kind": "book"
+  },
+  {
    "name": "Augustine of Hippo",
    "work": "City of God, Book XX",
    "url": "https://www.newadvent.org/fathers/120120.htm",
@@ -609,6 +657,18 @@
    "work": "How Jesus Became God",
    "url": "https://openlibrary.org/works/OL24236867W",
    "kind": "book"
+  },
+  {
+   "name": "Catholic Catechism",
+   "work": "Paragraphs 2382-2386",
+   "url": "https://www.vatican.va/archive/ENG0015/__P87.HTM",
+   "kind": "text"
+  },
+  {
+   "name": "Catholic Catechism",
+   "work": "Paragraphs 2357-2359",
+   "url": "https://www.vatican.va/archive/ENG0015/__P85.HTM",
+   "kind": "text"
   },
   {
    "name": "Origen of Alexandria",
@@ -932,6 +992,12 @@
    "kind": "book"
   },
   {
+   "name": "Martin Luther",
+   "work": "De Wette II, 459",
+   "url": "https://en.wikipedia.org/wiki/Polygamy_in_Christianity",
+   "kind": "review"
+  },
+  {
    "name": "Aaron Koller",
    "work": "Unbinding Isaac",
    "url": "https://muse.jhu.edu/book/74943",
@@ -1234,6 +1300,12 @@
    "name": "John Wesley",
    "work": "Free Grace",
    "url": "https://wesley.nnu.edu/john-wesley/the-sermons-of-john-wesley-1872-edition/sermon-128-free-grace/",
+   "kind": "text"
+  },
+  {
+   "name": "Westminster Confession",
+   "work": "chapter 24",
+   "url": "https://www.apuritansmind.com/westminster-standards/chapter-24/",
    "kind": "text"
   },
   {
