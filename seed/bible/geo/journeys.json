@@ -282,6 +282,308 @@
    ]
   },
   {
+   "id": "wilderness-camps",
+   "book": "NUM",
+   "title": "The forty years: every camp from Egypt to the Jordan (Numbers 33)",
+   "note": "Numbers 33 lists the camps of the whole journey, from Rameses in Egypt to the plains of Moab across the Jordan from Jericho, “by the commandment of the LORD” (33:2). Each line joins one camp to the next as the chapter names them; the chapter names the camps, not the roads. Many camps are known only from this list, and most have several proposed sites or none certain, so the map shows every candidate as an equal pin. Aaron dies at Mount Hor (33:38–39).",
+   "legs": [
+    {
+     "from": "a079b21",
+     "to": "aa28709",
+     "ch": 33,
+     "ref": "33:5",
+     "kind": "travel"
+    },
+    {
+     "from": "aa28709",
+     "to": "a27d0e0",
+     "ch": 33,
+     "ref": "33:6",
+     "kind": "travel"
+    },
+    {
+     "from": "a27d0e0",
+     "to": "ababfd2",
+     "ch": 33,
+     "ref": "33:7",
+     "kind": "travel"
+    },
+    {
+     "from": "ababfd2",
+     "to": "ad3970d",
+     "ch": 33,
+     "ref": "33:8",
+     "kind": "travel"
+    },
+    {
+     "from": "ad3970d",
+     "to": "a2410c1",
+     "ch": 33,
+     "ref": "33:9",
+     "kind": "travel"
+    },
+    {
+     "from": "a2410c1",
+     "to": "a3ba698",
+     "ch": 33,
+     "ref": "33:10",
+     "kind": "travel"
+    },
+    {
+     "from": "a3ba698",
+     "to": "a0f54e4",
+     "ch": 33,
+     "ref": "33:11",
+     "kind": "travel"
+    },
+    {
+     "from": "a0f54e4",
+     "to": "a070c7b",
+     "ch": 33,
+     "ref": "33:12",
+     "kind": "travel"
+    },
+    {
+     "from": "a070c7b",
+     "to": "a32397f",
+     "ch": 33,
+     "ref": "33:13",
+     "kind": "travel"
+    },
+    {
+     "from": "a32397f",
+     "to": "a05ebb7",
+     "ch": 33,
+     "ref": "33:14",
+     "kind": "travel"
+    },
+    {
+     "from": "a05ebb7",
+     "to": "ae50cf1",
+     "ch": 33,
+     "ref": "33:15",
+     "kind": "travel"
+    },
+    {
+     "from": "ae50cf1",
+     "to": "ae7836a",
+     "ch": 33,
+     "ref": "33:16",
+     "kind": "travel"
+    },
+    {
+     "from": "ae7836a",
+     "to": "a1b6474",
+     "ch": 33,
+     "ref": "33:17",
+     "kind": "travel"
+    },
+    {
+     "from": "a1b6474",
+     "to": "a2e73ba",
+     "ch": 33,
+     "ref": "33:18",
+     "kind": "travel"
+    },
+    {
+     "from": "a2e73ba",
+     "to": "ac79b33",
+     "ch": 33,
+     "ref": "33:19",
+     "kind": "travel"
+    },
+    {
+     "from": "ac79b33",
+     "to": "a3e94bd",
+     "ch": 33,
+     "ref": "33:20",
+     "kind": "travel"
+    },
+    {
+     "from": "a3e94bd",
+     "to": "af04ad9",
+     "ch": 33,
+     "ref": "33:21",
+     "kind": "travel"
+    },
+    {
+     "from": "af04ad9",
+     "to": "a32d25a",
+     "ch": 33,
+     "ref": "33:22",
+     "kind": "travel"
+    },
+    {
+     "from": "a32d25a",
+     "to": "a39fe14",
+     "ch": 33,
+     "ref": "33:23",
+     "kind": "travel"
+    },
+    {
+     "from": "a39fe14",
+     "to": "a73af5f",
+     "ch": 33,
+     "ref": "33:24",
+     "kind": "travel"
+    },
+    {
+     "from": "a73af5f",
+     "to": "ac1fbba",
+     "ch": 33,
+     "ref": "33:25",
+     "kind": "travel"
+    },
+    {
+     "from": "ac1fbba",
+     "to": "abe40d1",
+     "ch": 33,
+     "ref": "33:26",
+     "kind": "travel"
+    },
+    {
+     "from": "abe40d1",
+     "to": "a944b90",
+     "ch": 33,
+     "ref": "33:27",
+     "kind": "travel"
+    },
+    {
+     "from": "a944b90",
+     "to": "aa5f658",
+     "ch": 33,
+     "ref": "33:28",
+     "kind": "travel"
+    },
+    {
+     "from": "aa5f658",
+     "to": "aaa8a88",
+     "ch": 33,
+     "ref": "33:29",
+     "kind": "travel"
+    },
+    {
+     "from": "aaa8a88",
+     "to": "a88331e",
+     "ch": 33,
+     "ref": "33:30",
+     "kind": "travel"
+    },
+    {
+     "from": "a88331e",
+     "to": "a0fe2be",
+     "ch": 33,
+     "ref": "33:31",
+     "kind": "travel"
+    },
+    {
+     "from": "a0fe2be",
+     "to": "a5e36e6",
+     "ch": 33,
+     "ref": "33:32",
+     "kind": "travel"
+    },
+    {
+     "from": "a5e36e6",
+     "to": "a7384d7",
+     "ch": 33,
+     "ref": "33:33",
+     "kind": "travel"
+    },
+    {
+     "from": "a7384d7",
+     "to": "a7560c2",
+     "ch": 33,
+     "ref": "33:34",
+     "kind": "travel"
+    },
+    {
+     "from": "a7560c2",
+     "to": "a8e53d5",
+     "ch": 33,
+     "ref": "33:35",
+     "kind": "travel"
+    },
+    {
+     "from": "a8e53d5",
+     "to": "ac2cef0",
+     "ch": 33,
+     "ref": "33:36",
+     "kind": "travel"
+    },
+    {
+     "from": "ac2cef0",
+     "to": "ad8027f",
+     "ch": 33,
+     "ref": "33:37",
+     "kind": "travel"
+    },
+    {
+     "from": "ad8027f",
+     "to": "a1c6a50",
+     "ch": 33,
+     "ref": "33:41",
+     "kind": "travel"
+    },
+    {
+     "from": "a1c6a50",
+     "to": "a9ecc26",
+     "ch": 33,
+     "ref": "33:42",
+     "kind": "travel"
+    },
+    {
+     "from": "a9ecc26",
+     "to": "a0ef1e1",
+     "ch": 33,
+     "ref": "33:43",
+     "kind": "travel"
+    },
+    {
+     "from": "a0ef1e1",
+     "to": "a0574da",
+     "ch": 33,
+     "ref": "33:44",
+     "kind": "travel"
+    },
+    {
+     "from": "a0574da",
+     "to": "a0d784a",
+     "ch": 33,
+     "ref": "33:45",
+     "kind": "travel"
+    },
+    {
+     "from": "a0d784a",
+     "to": "aeb052c",
+     "ch": 33,
+     "ref": "33:46",
+     "kind": "travel"
+    },
+    {
+     "from": "aeb052c",
+     "to": "aa8275b",
+     "ch": 33,
+     "ref": "33:47",
+     "kind": "travel"
+    },
+    {
+     "from": "aa8275b",
+     "to": "a30f37b",
+     "ch": 33,
+     "ref": "33:48–49",
+     "kind": "travel"
+    },
+    {
+     "from": "a30f37b",
+     "to": "a51d1fa",
+     "ch": 33,
+     "ref": "33:49",
+     "kind": "travel"
+    }
+   ]
+  },
+  {
    "id": "ark-journey",
    "book": "1SA",
    "title": "The journey of the ark",
