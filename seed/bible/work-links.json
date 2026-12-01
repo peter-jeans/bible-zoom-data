@@ -57,6 +57,12 @@
    "kind": "book"
   },
   {
+   "name": "Jerry L. Walls",
+   "work": "Purgatory: The Logic of Total Transformation",
+   "url": "https://openlibrary.org/works/OL29377378W",
+   "kind": "book"
+  },
+  {
    "name": "Augustine of Hippo",
    "work": "Harmony of the Gospels, Book II, chapter 65",
    "url": "https://www.newadvent.org/fathers/1602265.htm",
@@ -81,6 +87,12 @@
    "kind": "text"
   },
   {
+   "name": "Salvifici Doloris",
+   "work": "On the Christian Meaning of Human Suffering",
+   "url": "https://www.vatican.va/content/john-paul-ii/en/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html",
+   "kind": "text"
+  },
+  {
    "name": "Augustine of Hippo",
    "work": "Harmony of the Gospels, Book II, chapter 5",
    "url": "https://www.newadvent.org/fathers/1602205.htm",
@@ -90,6 +102,12 @@
    "name": "John Piper",
    "work": "Recovering Biblical Manhood and Womanhood",
    "url": "https://www.desiringgod.org/books/recovering-biblical-manhood-and-womanhood",
+   "kind": "text"
+  },
+  {
+   "name": "John Chrysostom",
+   "work": "Homilies on Second Corinthians, Homily 26",
+   "url": "https://www.newadvent.org/fathers/220226.htm",
    "kind": "text"
   },
   {
@@ -158,6 +176,12 @@
    "name": "Gordon D. Fee",
    "work": "The First Epistle to the Corinthians",
    "url": "https://openlibrary.org/works/OL2920304W",
+   "kind": "book"
+  },
+  {
+   "name": "William J. Dalton",
+   "work": "Christ's Proclamation to the Spirits",
+   "url": "https://openlibrary.org/works/OL18491711W",
    "kind": "book"
   },
   {
@@ -373,6 +397,12 @@
    "kind": "article"
   },
   {
+   "name": "Rudolf Bultmann",
+   "work": "New Testament and Mythology",
+   "url": "https://en.wikipedia.org/wiki/Demythologization",
+   "kind": "review"
+  },
+  {
    "name": "Eric A. Seibert",
    "work": "Disturbing Divine Behavior",
    "url": "https://directionjournal.org/40/2/introducing-idisturbing-divine-behavior.html",
@@ -506,6 +536,12 @@
    "kind": "review"
   },
   {
+   "name": "John William Burgon",
+   "work": "Causes of the Corruption",
+   "url": "https://ccel.org/ccel/burgon/corruption.iii.xviii.html",
+   "kind": "text"
+  },
+  {
    "name": "O. Palmer Robertson",
    "work": "Christ of the Covenants",
    "url": "https://rts.edu/resources/book-notes-the-christ-of-the-covenants/",
@@ -584,6 +620,12 @@
    "kind": "article"
   },
   {
+   "name": "Albert Barnes",
+   "work": "on 1 Corinthians 15:22",
+   "url": "https://biblehub.com/commentaries/barnes/1_corinthians/15.htm",
+   "kind": "text"
+  },
+  {
    "name": "Peter Enns",
    "work": "The Evolution of Adam",
    "url": "https://search.worldcat.org/oclc/729346790",
@@ -612,6 +654,12 @@
    "work": "The Politics of Jesus",
    "url": "https://openlibrary.org/works/OL2000969W",
    "kind": "book"
+  },
+  {
+   "name": "Albert Barnes",
+   "work": "on 2 Corinthians 12:7",
+   "url": "https://biblehub.com/commentaries/barnes/2_corinthians/12.htm",
+   "kind": "text"
   },
   {
    "name": "Augustine of Hippo",
@@ -668,6 +716,12 @@
    "name": "Catholic Catechism",
    "work": "Paragraphs 2357-2359",
    "url": "https://www.vatican.va/archive/ENG0015/__P85.HTM",
+   "kind": "text"
+  },
+  {
+   "name": "Catholic Catechism",
+   "work": "Paragraphs 1030-1032",
+   "url": "https://www.vatican.va/archive/ENG0015/__P2N.HTM",
    "kind": "text"
   },
   {
@@ -846,6 +900,24 @@
    "kind": "book"
   },
   {
+   "name": "Catholic Catechism",
+   "work": "Paragraphs 632-635",
+   "url": "https://www.vatican.va/archive/ENG0015/__P1R.HTM",
+   "kind": "text"
+  },
+  {
+   "name": "Graham H. Twelftree",
+   "work": "Jesus the Exorcist",
+   "url": "https://openlibrary.org/works/OL3405714W",
+   "kind": "book"
+  },
+  {
+   "name": "Joni Eareckson Tada",
+   "work": "A Place of Healing",
+   "url": "https://openlibrary.org/works/OL20460893W",
+   "kind": "book"
+  },
+  {
    "name": "Geerhardus Vos",
    "work": "Biblical Theology",
    "url": "https://openlibrary.org/books/OL17198785M",
@@ -998,6 +1070,12 @@
    "kind": "review"
   },
   {
+   "name": "John F. Walvoord",
+   "work": "Israel's Program",
+   "url": "https://walvoord.com/node/141",
+   "kind": "text"
+  },
+  {
    "name": "Aaron Koller",
    "work": "Unbinding Isaac",
    "url": "https://muse.jhu.edu/book/74943",
@@ -1094,6 +1172,12 @@
    "kind": "text"
   },
   {
+   "name": "Catholic Catechism",
+   "work": "Paragraph 1673",
+   "url": "https://www.vatican.va/archive/ENG0015/__P58.HTM",
+   "kind": "text"
+  },
+  {
    "name": "William J. Webb",
    "work": "Slaves, Women",
    "url": "https://ivpress.com/slaves-women-homosexuals",
@@ -1141,6 +1225,12 @@
    "name": "Second Vatican Council",
    "work": "Nostra Aetate",
    "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_en.html",
+   "kind": "text"
+  },
+  {
+   "name": "John Calvin",
+   "work": "Romans, on 11",
+   "url": "https://www.ccel.org/ccel/calvin/calcom38/calcom38.xv.vi.html",
    "kind": "text"
   },
   {
@@ -1246,6 +1336,12 @@
    "kind": "text"
   },
   {
+   "name": "Thomas Aquinas",
+   "work": "question 19",
+   "url": "https://www.newadvent.org/summa/1019.htm",
+   "kind": "text"
+  },
+  {
    "name": "Rashi",
    "work": "Genesis 22",
    "url": "https://www.sefaria.org/Rashi_on_Genesis.22.2",
@@ -1306,6 +1402,18 @@
    "name": "Westminster Confession",
    "work": "chapter 24",
    "url": "https://www.apuritansmind.com/westminster-standards/chapter-24/",
+   "kind": "text"
+  },
+  {
+   "name": "Westminster Confession",
+   "work": "chapter 32",
+   "url": "https://www.apuritansmind.com/westminster-standards/chapter-32/",
+   "kind": "text"
+  },
+  {
+   "name": "Augustine of Hippo",
+   "work": "Letter 164",
+   "url": "https://www.newadvent.org/fathers/1102164.htm",
    "kind": "text"
   },
   {
@@ -1484,34 +1592,58 @@
    "kind": "text"
   },
   {
-   "name": "John Calvin",
-   "work": "Romans, on 11",
-   "url": "https://www.ccel.org/ccel/calvin/calcom38/calcom38.xv.vi.html",
-   "kind": "text"
-  },
-  {
-   "name": "Thomas Aquinas",
-   "work": "question 19",
-   "url": "https://www.newadvent.org/summa/1019.htm",
-   "kind": "text"
-  },
-  {
    "name": "Karl Barth",
    "work": "II/2",
    "url": "https://archive.gci.org/articles/karl-barth-the-most-important-election-ever",
    "kind": "review"
   },
   {
-   "name": "John William Burgon",
-   "work": "Causes of the Corruption",
-   "url": "https://ccel.org/ccel/burgon/corruption.iii.xviii.html",
+   "name": "John Wesley",
+   "work": "On Predestination",
+   "url": "https://ccel.org/ccel/wesley/sermons.vi.v.html",
    "kind": "text"
   },
   {
-   "name": "John F. Walvoord",
-   "work": "Israel's Program",
-   "url": "https://walvoord.com/node/141",
+   "name": "Jacobus Arminius",
+   "work": "Declaration of Sentiments",
+   "url": "https://dbts.edu/2015/06/13/arminiuss-declaration-of-sentiments",
+   "kind": "review"
+  },
+  {
+   "name": "John Polkinghorne",
+   "work": "Science and Providence",
+   "url": "https://thomasjayoord.com/polkinghornes-path-to-open-and-relational-thought/",
+   "kind": "review"
+  },
+  {
+   "name": "Richard Swinburne",
+   "work": "Coherence of Theism",
+   "url": "https://www.cambridge.org/core/journals/religious-studies/article/divine-selflimitation-in-swinburnes-doctrine-of-omniscience/0152C3D116A366A8644BCD834255CC55",
+   "kind": "review"
+  },
+  {
+   "name": "Gersonides",
+   "work": "Wars of the Lord",
+   "url": "https://plato.stanford.edu/entries/gersonides/",
+   "kind": "review"
+  },
+  {
+   "name": "Formula of Concord",
+   "work": "Election",
+   "url": "https://bookofconcord.org/solid-declaration/election/",
    "kind": "text"
+  },
+  {
+   "name": "William Lane Craig",
+   "work": "Middle Knowledge and Prayer",
+   "url": "https://reasonablefaith.org/question-answer/P90/middle-knowledge-and-prayer",
+   "kind": "article"
+  },
+  {
+   "name": "William Lane Craig",
+   "work": "Doctrine of Creation",
+   "url": "https://www.reasonablefaith.org/podcasts/defenders-podcast-series-3/doctrine-of-god-part-1/doctrine-of-creation-part-12/",
+   "kind": "article"
   }
  ]
 }
