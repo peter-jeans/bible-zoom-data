@@ -81,6 +81,12 @@
    "kind": "text"
   },
   {
+   "name": "John Piper",
+   "work": "Recovering Biblical Manhood and Womanhood",
+   "url": "https://www.desiringgod.org/books/recovering-biblical-manhood-and-womanhood",
+   "kind": "text"
+  },
+  {
    "name": "Matthew Henry",
    "work": "Exposition of the Old and New Testaments",
    "url": "https://www.biblegateway.com/resources/matthew-henry/Acts.1.15-Acts.1.26",
@@ -113,6 +119,12 @@
    "kind": "text"
   },
   {
+   "name": "Wayne Grudem",
+   "work": "Evangelical Feminism and Biblical Truth",
+   "url": "https://voice.dts.edu/review/wayne-grudem-evangelical-feminism-and-biblical-truth/",
+   "kind": "review"
+  },
+  {
    "name": "Candida R. Moss",
    "work": "A Note on the Death of Judas in Papias",
    "url": "https://research.birmingham.ac.uk/files/77433625/Moss_A_note_on_the_death_of_Judas_in_Papias_New_Testament_Studies_2019.pdf",
@@ -135,6 +147,12 @@
    "work": "Expositions on the Psalms, Psalm 137",
    "url": "https://www.newadvent.org/fathers/1801137.htm",
    "kind": "text"
+  },
+  {
+   "name": "Gordon D. Fee",
+   "work": "The First Epistle to the Corinthians",
+   "url": "https://openlibrary.org/works/OL2920304W",
+   "kind": "book"
   },
   {
    "name": "Thomas Aquinas",
@@ -222,6 +240,12 @@
    "kind": "text"
   },
   {
+   "name": "Eldon J. Epp",
+   "work": "Junia: The First Woman Apostle",
+   "url": "https://en.wikipedia.org/wiki/Junia_(New_Testament_person)",
+   "kind": "review"
+  },
+  {
    "name": "George Eldon Ladd",
    "work": "The Meaning of the Millennium",
    "url": "https://ivpress.com/the-meaning-of-the-millennium",
@@ -277,6 +301,12 @@
    "kind": "article"
   },
   {
+   "name": "Philip B. Payne",
+   "work": "Man and Woman, One in Christ",
+   "url": "https://openlibrary.org/works/OL18648722W",
+   "kind": "book"
+  },
+  {
    "name": "Peter Enns",
    "work": "Inspiration and Incarnation",
    "url": "https://bakerpublishinggroup.com/books/inspiration-and-incarnation-2nd-edition/229454",
@@ -299,6 +329,12 @@
    "work": "The Lost World of the Flood",
    "url": "https://ivpress.com/the-lost-world-of-the-flood-ebook",
    "kind": "book"
+  },
+  {
+   "name": "Daniel B. Wallace",
+   "work": "Was Junia Really an Apostle",
+   "url": "https://bible.org/article/was-junia-really-apostle-re-examination-rom-167",
+   "kind": "article"
   },
   {
    "name": "Eric A. Seibert",
@@ -365,6 +401,12 @@
    "work": "Reflections on the Psalms",
    "url": "https://openlibrary.org/works/OL71151W",
    "kind": "book"
+  },
+  {
+   "name": "Tertullian",
+   "work": "On the Veiling of Virgins",
+   "url": "https://www.newadvent.org/fathers/0403.htm",
+   "kind": "text"
   },
   {
    "name": "John Hick",
@@ -494,6 +536,12 @@
    "kind": "review"
   },
   {
+   "name": "D. A. Carson",
+   "work": "Silent in the Churches",
+   "url": "https://www.christianstudylibrary.org/link/1-corinthians-1433b-36-silent-churches-role-women",
+   "kind": "article"
+  },
+  {
    "name": "Peter Enns",
    "work": "The Evolution of Adam",
    "url": "https://search.worldcat.org/oclc/729346790",
@@ -610,6 +658,18 @@
    "work": "Engaging the Powers",
    "url": "https://openlibrary.org/works/OL2720688W",
    "kind": "book"
+  },
+  {
+   "name": "Andreas J. Köstenberger",
+   "work": "Women in the Church",
+   "url": "https://openlibrary.org/works/OL18167812W",
+   "kind": "book"
+  },
+  {
+   "name": "Matthew Henry",
+   "work": "on 1 Corinthians 11",
+   "url": "https://biblehub.com/commentaries/mhc/1_corinthians/11.htm",
+   "kind": "text"
   },
   {
    "name": "Origen of Alexandria",
@@ -962,6 +1022,12 @@
    "kind": "text"
   },
   {
+   "name": "Catholic Catechism",
+   "work": "Paragraph 1577",
+   "url": "https://www.vatican.va/content/john-paul-ii/en/apost_letters/1994/documents/hf_jp-ii_apl_19940522_ordinatio-sacerdotalis.html",
+   "kind": "text"
+  },
+  {
    "name": "William J. Webb",
    "work": "Slaves, Women",
    "url": "https://ivpress.com/slaves-women-homosexuals",
@@ -1052,6 +1118,12 @@
    "work": "Megillah 10b",
    "url": "https://www.sefaria.org/Megillah.10b",
    "kind": "text"
+  },
+  {
+   "name": "Richard Bauckham",
+   "work": "Gospel Women",
+   "url": "https://openlibrary.org/works/OL852584W",
+   "kind": "book"
   },
   {
    "name": "Thomas Aquinas",
