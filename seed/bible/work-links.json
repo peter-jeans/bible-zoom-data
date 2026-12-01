@@ -203,6 +203,12 @@
    "kind": "text"
   },
   {
+   "name": "Thomas Aquinas",
+   "work": "Summa Theologiae I-II, question 108",
+   "url": "https://www.newadvent.org/summa/2108.htm",
+   "kind": "text"
+  },
+  {
    "name": "Martin Luther",
    "work": "Large Catechism, Third Commandment",
    "url": "https://bookofconcord.org/large-catechism/part-i/",
@@ -237,6 +243,12 @@
    "work": "Theological Declaration of Barmen",
    "url": "https://en.wikipedia.org/wiki/Barmen_Declaration",
    "kind": "review"
+  },
+  {
+   "name": "Augustine of Hippo",
+   "work": "City of God, Book XXI, chapter 23",
+   "url": "https://www.newadvent.org/fathers/120121.htm",
+   "kind": "text"
   },
   {
    "name": "John of Damascus",
@@ -403,6 +415,12 @@
    "kind": "review"
   },
   {
+   "name": "William Lane Craig",
+   "work": "Middle Knowledge and Prayer",
+   "url": "https://reasonablefaith.org/question-answer/P90/middle-knowledge-and-prayer",
+   "kind": "article"
+  },
+  {
    "name": "Eric A. Seibert",
    "work": "Disturbing Divine Behavior",
    "url": "https://directionjournal.org/40/2/introducing-idisturbing-divine-behavior.html",
@@ -473,6 +491,18 @@
    "work": "On the Veiling of Virgins",
    "url": "https://www.newadvent.org/fathers/0403.htm",
    "kind": "text"
+  },
+  {
+   "name": "Jacobus Arminius",
+   "work": "Declaration of Sentiments",
+   "url": "https://dbts.edu/2015/06/13/arminiuss-declaration-of-sentiments",
+   "kind": "review"
+  },
+  {
+   "name": "Basil of Caesarea",
+   "work": "I Will Pull Down My Barns",
+   "url": "https://en.wikipedia.org/wiki/Basil_of_Caesarea",
+   "kind": "review"
   },
   {
    "name": "John Hick",
@@ -626,6 +656,12 @@
    "kind": "text"
   },
   {
+   "name": "John Polkinghorne",
+   "work": "Science and Providence",
+   "url": "https://thomasjayoord.com/polkinghornes-path-to-open-and-relational-thought/",
+   "kind": "review"
+  },
+  {
    "name": "Peter Enns",
    "work": "The Evolution of Adam",
    "url": "https://search.worldcat.org/oclc/729346790",
@@ -725,6 +761,12 @@
    "kind": "text"
   },
   {
+   "name": "William Lane Craig",
+   "work": "Doctrine of Creation",
+   "url": "https://www.reasonablefaith.org/podcasts/defenders-podcast-series-3/doctrine-of-god-part-1/doctrine-of-creation-part-12/",
+   "kind": "article"
+  },
+  {
    "name": "Origen of Alexandria",
    "work": "Homilies on Genesis",
    "url": "https://www.crossroadsinitiative.com/media/articles/abrahams-sacrifice-of-isaac-origen/",
@@ -783,6 +825,18 @@
    "name": "Matthew Henry",
    "work": "on 1 Corinthians 11",
    "url": "https://biblehub.com/commentaries/mhc/1_corinthians/11.htm",
+   "kind": "text"
+  },
+  {
+   "name": "Richard Swinburne",
+   "work": "Coherence of Theism",
+   "url": "https://www.cambridge.org/core/journals/religious-studies/article/divine-selflimitation-in-swinburnes-doctrine-of-omniscience/0152C3D116A366A8644BCD834255CC55",
+   "kind": "review"
+  },
+  {
+   "name": "Clement of Alexandria",
+   "work": "Who Is the Rich Man",
+   "url": "https://www.newadvent.org/fathers/0207.htm",
    "kind": "text"
   },
   {
@@ -918,6 +972,12 @@
    "kind": "book"
   },
   {
+   "name": "Dietrich Bonhoeffer",
+   "work": "Sermon on Psalm 58",
+   "url": "https://en.wikipedia.org/wiki/Imprecatory_Psalms",
+   "kind": "review"
+  },
+  {
    "name": "Geerhardus Vos",
    "work": "Biblical Theology",
    "url": "https://openlibrary.org/books/OL17198785M",
@@ -988,6 +1048,12 @@
    "work": "Mere Christianity",
    "url": "https://openlibrary.org/works/OL71056W",
    "kind": "book"
+  },
+  {
+   "name": "John Wesley",
+   "work": "On Predestination",
+   "url": "https://ccel.org/ccel/wesley/sermons.vi.v.html",
+   "kind": "text"
   },
   {
    "name": "Christoph Levin",
@@ -1074,6 +1140,12 @@
    "work": "Israel's Program",
    "url": "https://walvoord.com/node/141",
    "kind": "text"
+  },
+  {
+   "name": "Gersonides",
+   "work": "Wars of the Lord",
+   "url": "https://plato.stanford.edu/entries/gersonides/",
+   "kind": "review"
   },
   {
    "name": "Aaron Koller",
@@ -1466,6 +1538,12 @@
    "kind": "text"
   },
   {
+   "name": "Formula of Concord",
+   "work": "Election",
+   "url": "https://bookofconcord.org/solid-declaration/election/",
+   "kind": "text"
+  },
+  {
    "name": "John Calvin",
    "work": "Genesis",
    "url": "https://ccel.org/ccel/calvin/comment3/comm_vol01/htm/xxviii.htm",
@@ -1596,54 +1674,6 @@
    "work": "II/2",
    "url": "https://archive.gci.org/articles/karl-barth-the-most-important-election-ever",
    "kind": "review"
-  },
-  {
-   "name": "John Wesley",
-   "work": "On Predestination",
-   "url": "https://ccel.org/ccel/wesley/sermons.vi.v.html",
-   "kind": "text"
-  },
-  {
-   "name": "Jacobus Arminius",
-   "work": "Declaration of Sentiments",
-   "url": "https://dbts.edu/2015/06/13/arminiuss-declaration-of-sentiments",
-   "kind": "review"
-  },
-  {
-   "name": "John Polkinghorne",
-   "work": "Science and Providence",
-   "url": "https://thomasjayoord.com/polkinghornes-path-to-open-and-relational-thought/",
-   "kind": "review"
-  },
-  {
-   "name": "Richard Swinburne",
-   "work": "Coherence of Theism",
-   "url": "https://www.cambridge.org/core/journals/religious-studies/article/divine-selflimitation-in-swinburnes-doctrine-of-omniscience/0152C3D116A366A8644BCD834255CC55",
-   "kind": "review"
-  },
-  {
-   "name": "Gersonides",
-   "work": "Wars of the Lord",
-   "url": "https://plato.stanford.edu/entries/gersonides/",
-   "kind": "review"
-  },
-  {
-   "name": "Formula of Concord",
-   "work": "Election",
-   "url": "https://bookofconcord.org/solid-declaration/election/",
-   "kind": "text"
-  },
-  {
-   "name": "William Lane Craig",
-   "work": "Middle Knowledge and Prayer",
-   "url": "https://reasonablefaith.org/question-answer/P90/middle-knowledge-and-prayer",
-   "kind": "article"
-  },
-  {
-   "name": "William Lane Craig",
-   "work": "Doctrine of Creation",
-   "url": "https://www.reasonablefaith.org/podcasts/defenders-podcast-series-3/doctrine-of-god-part-1/doctrine-of-creation-part-12/",
-   "kind": "article"
   }
  ]
 }
