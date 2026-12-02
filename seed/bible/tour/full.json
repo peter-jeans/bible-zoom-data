@@ -1,5 +1,5 @@
 {
- "version": 3,
+ "version": 4,
  "about": "The full walkthrough (spec v0.31; kept in v0.45 as the full tour). Owner 2026-12-02: introduces the Guides button first, then the reading profile and ? Cards tiles, then the rest; the reader ticks layers themselves and opens one on the reading page; Instant Bible Study is shown on a layer card and on selected words. Steps target data-tour attributes; \"click\" waits for the reader, \"keep\" leaves what the step opened, \"close\" moves on when the card is closed, \"closeLayers\" closes the layer drawer. Edit wording here; no code change needed.",
  "steps": [
   {
@@ -90,6 +90,20 @@
    "text": "Go from the whole Bible down to single words. Section shows labelled bands; Sentence shows every word, with its Hebrew or Greek."
   },
   {
+   "id": "original",
+   "target": "stave-original",
+   "view": {
+    "book": "GEN",
+    "ch": 1,
+    "verse": 1,
+    "layers": "genre,original",
+    "fold": "-",
+    "zoom": 5
+   },
+   "title": "Down to the original words",
+   "text": "At Sentence zoom the Original words layer sets the Hebrew or Greek under every English word: here “bereshit bara elohim”, “In the beginning God created”. Tap a word for its meaning and every other place it appears."
+  },
+  {
    "id": "size",
    "target": "version",
    "view": {
@@ -148,7 +162,8 @@
    "advance": true,
    "note": "Layers",
    "title": "Choose your own layers",
-   "prompt": "Every layer is listed in the Layers panel. Your turn: click Layers to open it."
+   "prompt": "Every layer is listed in the Layers panel. Your turn: click Layers to open it.",
+   "text": "The Layers panel lists every layer, grouped by question."
   },
   {
    "id": "tick-nature",
@@ -158,7 +173,8 @@
    "advance": true,
    "note": "Nature",
    "title": "Tick a layer",
-   "prompt": "Layers are grouped by question: how people read it, the world of the text, and how it's written. Your turn: under “The world of the text”, tick Nature."
+   "prompt": "Layers are grouped by question: how people read it, the world of the text, and how it's written. Your turn: under “The world of the text”, tick Nature.",
+   "text": "Nature is on the page."
   },
   {
    "id": "tick-figures",
@@ -167,7 +183,8 @@
    "advance": true,
    "note": "Figures & images",
    "title": "Tick another",
-   "prompt": "Nature is on. Now tick one more: under “How it's written”, tick Figures & images."
+   "prompt": "Nature is on. Now tick one more: under “How it's written”, tick Figures & images.",
+   "text": "Figures & images is on the page too."
   },
   {
    "id": "band",

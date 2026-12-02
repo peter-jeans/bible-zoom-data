@@ -1,5 +1,5 @@
 {
- "version": 9,
+ "version": 10,
  "about": "The first-visit tour (owner request 2026-11-30, spec v0.46): a short dive into Jonah that shows Bible Zoom's key ideas through one story everyone half-knows: the ? card, ways of reading, places and nature layers, and that every reading, including the literal one, is an interpretation. Each feature still has its own first-use guide; the full walkthrough is tour/full.json. Steps with \"click\" or a known \"action\" wait for the reader to click the control themselves (owner 2026-11-30); \"prompt\" is shown until they do. \"place\" (right-middle, bottom-right, top-right) fixes where the guide card sits, \"arrow\" points it at its target and \"note\" names the control being clicked. Steps target data-tour attributes; edit wording here, no code change needed. Owner 2026-12-01: the guide first points out the three feature cards, and ends by showing where to create a free account. Owner 2026-12-02: the Layers tile is gone (its step is dropped); the guide introduces the Guides button first, then the reading profile and ? Cards; Instant Bible Study is shown on the ? Card.",
  "steps": [
   {
@@ -185,6 +185,20 @@
    },
    "title": "Sea, storm and a great fish",
    "text": "We have also turned on Nature, which tracks the sea, the storm and the animals. The Hebrew says “a great fish”, not a whale. Small details like this are where readings begin to differ."
+  },
+  {
+   "id": "original",
+   "target": "stave-original",
+   "view": {
+    "book": "JON",
+    "ch": 1,
+    "verse": 3,
+    "layers": "genre,original",
+    "fold": "-",
+    "zoom": 5
+   },
+   "title": "The original words",
+   "text": "At Sentence zoom, Original words sets the Hebrew under each English word, with its dictionary form and meaning. Tap any word to see where else it is used. You don't need to know Hebrew or Greek to follow the story behind the translation."
   },
   {
    "id": "done",

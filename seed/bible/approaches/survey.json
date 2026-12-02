@@ -1,6 +1,6 @@
 {
  "schema": "bible-zoom-reading-profile/2",
- "about": "The reading-approach survey (spec v0.43-v0.45; SCOPE-hermeneutics.md parts 2-3). Approach profiles match the approach cards. Results are worked out on the reader's device; nothing is sent. v2 (owner review 2026-11-29, spec v0.46): three axes added (I Israel and the church, J law and gospel, K God speaking today), the tradition question rewritten in plain terms, an optional second answer per question, and for each approach what it means, what it sees and what it can miss. Owner 2026-12-02 (tested on 16 reader profiles): ten follow-up questions (\"extras\", one per axis) are asked, up to three, only when the closest approaches are near each other, choosing the axes where they differ most; seven more tie-breakers; Covenantal and Law and gospel moved to the middle of the tradition axis, matching the survey's own description of Reformed and Lutheran readers. Owner 2026-12-02 (v3 scales, accepted from docs/READING-PROFILE-SCALES-PROPOSAL.md): K reframed as The Spirit and experience; new scales L (How it is told) and M (Did it happen as told), with core and follow-up questions; a 17th approach, Pentecostal and charismatic (proponents to verify before its card is written); two more tie-breakers.",
+ "about": "The reading-approach survey (spec v0.43-v0.45; SCOPE-hermeneutics.md parts 2-3). Approach profiles match the approach cards. Results are worked out on the reader's device; nothing is sent. v2 (owner review 2026-11-29, spec v0.46): three axes added (I Israel and the church, J law and gospel, K God speaking today), the tradition question rewritten in plain terms, an optional second answer per question, and for each approach what it means, what it sees and what it can miss. Owner 2026-12-02 (tested on 16 reader profiles): ten follow-up questions (\"extras\", one per axis) are asked, up to three, only when the closest approaches are near each other, choosing the axes where they differ most; seven more tie-breakers; Covenantal and Law and gospel moved to the middle of the tradition axis, matching the survey's own description of Reformed and Lutheran readers. Owner 2026-12-02 (v3 scales, accepted from docs/READING-PROFILE-SCALES-PROPOSAL.md): K reframed as The Spirit and experience; new scales L (How it is told) and M (Did it happen as told), with core and follow-up questions; a 17th approach, Pentecostal and charismatic (proponents to verify before its card is written); two more tie-breakers. Owner 2026-12-02: each approach names the movements it most reflects (\"movements\", shown in brackets) and, where one exists, the doctrinal statement it rests on (\"basis\"); approaches are reading approaches, not denominations, and many readers in each movement read otherwise.",
  "axes": [
   {
    "id": "A",
@@ -97,7 +97,8 @@
    "card_id": "approach-impression",
    "means": "You expect God to speak to you directly through the words you read, today.",
    "sees": "It keeps the Bible personal and prayerful, and expects God to be at work in reading.",
-   "misses": "A verse can be made to say what it never meant; context and the wider Bible act as a check."
+   "misses": "A verse can be made to say what it never meant; context and the wider Bible act as a check.",
+   "movements": "devotional reading, common across many churches"
   },
   {
    "id": "grammatical-historical",
@@ -120,7 +121,9 @@
    "card_id": "approach-grammatical-historical",
    "means": "You start with what the human author meant to the first readers, using grammar and history.",
    "sees": "It guards against reading our own ideas into the text and takes each passage's setting seriously.",
-   "misses": "It can stop at 'then' and leave readers unsure how ancient texts speak now, or how the whole Bible fits together."
+   "misses": "It can stop at 'then' and leave readers unsure how ancient texts speak now, or how the whole Bible fits together.",
+   "movements": "conservative evangelical, Baptist",
+   "basis": "Chicago Statement on Biblical Inerrancy (1978), Article XVIII: grammatico-historical exegesis"
   },
   {
    "id": "historical-critical",
@@ -143,7 +146,8 @@
    "card_id": "approach-historical-critical",
    "means": "You ask how a text came to be: its sources, date and setting, before what it means for faith.",
    "sees": "It explains features of the text others smooth over, and is honest about history.",
-   "misses": "It can leave the text in the past, and its results are often debated among scholars themselves."
+   "misses": "It can leave the text in the past, and its results are often debated among scholars themselves.",
+   "movements": "academic biblical studies, mainline Protestant"
   },
   {
    "id": "canonical",
@@ -166,7 +170,8 @@
    "card_id": "approach-canonical",
    "means": "You read each passage as part of the whole Bible in its final shape, letting books interpret each other.",
    "sees": "It hears the Bible as one book and uses Scripture to interpret Scripture.",
-   "misses": "It can blur the distinct voices of individual books and the history behind them."
+   "misses": "It can blur the distinct voices of individual books and the history behind them.",
+   "movements": "some mainline and evangelical scholars"
   },
   {
    "id": "christ-centred",
@@ -189,7 +194,8 @@
    "card_id": "approach-christ-centred",
    "means": "You read the whole Bible as one story that leads to Jesus, and ask how each passage points to him.",
    "sees": "It holds the Bible together and keeps Christ at its heart.",
-   "misses": "It can rush past a passage's own meaning to get to Christ, or find him where the text does not point."
+   "misses": "It can rush past a passage's own meaning to get to Christ, or find him where the text does not point.",
+   "movements": "Reformed evangelical"
   },
   {
    "id": "four-senses",
@@ -212,7 +218,9 @@
    "card_id": "approach-four-senses",
    "means": "You read on several levels: the literal sense, and what it teaches about Christ, how to live, and the life to come.",
    "sees": "It finds rich spiritual meaning and joins you to centuries of Christian reading.",
-   "misses": "Without the literal sense as an anchor, allegory can make a text say almost anything."
+   "misses": "Without the literal sense as an anchor, allegory can make a text say almost anything.",
+   "movements": "patristic and medieval; Catholic and Orthodox",
+   "basis": "Catechism of the Catholic Church §§115–119: the literal and spiritual senses"
   },
   {
    "id": "jewish",
@@ -235,7 +243,9 @@
    "card_id": "approach-jewish",
    "means": "You read the Bible within Jewish tradition: the Torah as God's gift, with the rabbis' many voices in conversation.",
    "sees": "It values close reading, debate and many interpretations held together, and the Hebrew Bible on its own terms.",
-   "misses": "Christians differ from it on how the Hebrew Bible relates to Jesus and the New Testament."
+   "misses": "Christians differ from it on how the Hebrew Bible relates to Jesus and the New Testament.",
+   "movements": "Rabbinic Judaism",
+   "basis": "Rabbinic tradition of the Oral Torah (Mishnah and Talmud)"
   },
   {
    "id": "catholic",
@@ -245,7 +255,7 @@
     2,
     1,
     2,
-    1,
+    2,
     0,
     -1,
     -1,
@@ -258,7 +268,9 @@
    "card_id": "approach-catholic",
    "means": "You read Scripture within the Church's living tradition and teaching, which guard its meaning.",
    "sees": "It reads in communion with the whole Church across centuries, not alone.",
-   "misses": "Protestants ask whether tradition can end up overruling Scripture."
+   "misses": "Protestants ask whether tradition can end up overruling Scripture.",
+   "movements": "Roman Catholic",
+   "basis": "Dei Verbum (Second Vatican Council, 1965) §§9–12: Scripture, Tradition and the Magisterium; attention to literary forms"
   },
   {
    "id": "orthodox",
@@ -281,11 +293,13 @@
    "card_id": "approach-orthodox",
    "means": "You read Scripture in the worship and shared mind of the Church Fathers, as part of one living tradition.",
    "sees": "It keeps prayer, worship and theology together, and reads with the early church.",
-   "misses": "Others ask how the tradition is tested when it seems to differ from Scripture."
+   "misses": "Others ask how the tradition is tested when it seems to differ from Scripture.",
+   "movements": "Eastern Orthodox",
+   "basis": "Scripture read within Holy Tradition: the ecumenical councils and the consensus of the Fathers"
   },
   {
    "id": "law-and-gospel",
-   "label": "Law and gospel (Lutheran)",
+   "label": "Law and gospel",
    "profile": [
     1,
     0,
@@ -304,7 +318,9 @@
    "card_id": "approach-law-and-gospel",
    "means": "You hear in every passage either God's command, which shows our need, or God's promise, which gives Christ freely.",
    "sees": "It keeps grace free and protects troubled consciences.",
-   "misses": "Others ask whether it can flatten texts where command and promise belong together, such as the Psalms' delight in the law."
+   "misses": "Others ask whether it can flatten texts where command and promise belong together, such as the Psalms' delight in the law.",
+   "movements": "Lutheran",
+   "basis": "Formula of Concord (1577), Article V: the distinction of law and gospel"
   },
   {
    "id": "covenantal",
@@ -327,7 +343,9 @@
    "card_id": "approach-covenantal",
    "means": "You read the Bible as one unfolding covenant of grace, from Abraham to Christ, with one people of God.",
    "sees": "It shows the unity of the Old and New Testaments and explains why the church includes believers' children.",
-   "misses": "Others ask whether it does justice to the promises made specifically to Israel."
+   "misses": "Others ask whether it does justice to the promises made specifically to Israel.",
+   "movements": "Reformed, Presbyterian",
+   "basis": "Westminster Confession of Faith (1646), chapter 1 and chapters 7–8: Scripture interprets Scripture; one covenant of grace"
   },
   {
    "id": "dispensational",
@@ -350,7 +368,9 @@
    "card_id": "approach-dispensational",
    "means": "You read prophecy as literally as possible and keep God's promises to Israel distinct from the church.",
    "sees": "It takes the Old Testament promises to Israel at face value and reads prophecy carefully.",
-   "misses": "Others question the sharp distinction between Israel and the church, and the detailed end-times timeline."
+   "misses": "Others question the sharp distinction between Israel and the church, and the detailed end-times timeline.",
+   "movements": "many Baptist, Brethren and Bible churches",
+   "basis": "Dallas Theological Seminary doctrinal statement: consistent literal interpretation; Israel and the church distinct"
   },
   {
    "id": "narrative",
@@ -373,7 +393,8 @@
    "card_id": "approach-narrative",
    "means": "You read the Bible as stories with plot, character and craft, noticing how they are told.",
    "sees": "It notices what a story shows rather than says, and honours the Bible as literature.",
-   "misses": "Others ask how literary readings settle questions of history and doctrine."
+   "misses": "Others ask how literary readings settle questions of history and doctrine.",
+   "movements": "postliberal (Yale school), literary scholars"
   },
   {
    "id": "trajectory",
@@ -396,7 +417,8 @@
    "card_id": "approach-trajectory",
    "means": "You look at the direction Scripture moves in over time and follow that direction beyond the original commands.",
    "sees": "It explains how the Bible itself moves (for example on slavery) and applies that movement today.",
-   "misses": "Others ask who decides the direction, and whether it lets readers go beyond what Scripture says."
+   "misses": "Others ask who decides the direction, and whether it lets readers go beyond what Scripture says.",
+   "movements": "evangelical egalitarian"
   },
   {
    "id": "liberation",
@@ -419,7 +441,8 @@
    "card_id": "approach-liberation",
    "means": "You read from the side of the poor and oppressed, asking how the text speaks about justice and power.",
    "sees": "It hears the Bible's concern for the poor and notices whose voices are missing.",
-   "misses": "Others ask whether present concerns can set the agenda for the text."
+   "misses": "Others ask whether present concerns can set the agenda for the text.",
+   "movements": "liberation and feminist theology"
   },
   {
    "id": "christ-as-criterion",
@@ -442,7 +465,9 @@
    "card_id": "approach-christ-as-criterion",
    "means": "You test everything said about God by what God is like in Jesus, especially at the cross.",
    "sees": "It takes Jesus as the clearest picture of God and faces violent texts honestly.",
-   "misses": "Others ask whether it sets parts of Scripture against others and how it decides what is 'Christlike'."
+   "misses": "Others ask whether it sets parts of Scripture against others and how it decides what is 'Christlike'.",
+   "movements": "progressive Anabaptist",
+   "basis": "Confession of Faith in a Mennonite Perspective (1995), Article 4: Scripture interpreted in harmony with Jesus Christ"
   },
   {
    "id": "pentecostal",
@@ -465,7 +490,9 @@
    "card_id": "approach-pentecostal",
    "means": "You read expecting the Spirit to make the text live now, and you let your experience of God and the church's testimony shape and test your reading.",
    "sees": "It takes seriously that Scripture is read with the same Spirit who inspired it, and keeps reading prayerful, communal and expectant.",
-   "misses": "Experience can be read into the text; Pentecostal scholars themselves stress testing every impression by the meaning of Scripture and the wider church."
+   "misses": "Experience can be read into the text; Pentecostal scholars themselves stress testing every impression by the meaning of Scripture and the wider church.",
+   "movements": "Pentecostal, charismatic",
+   "basis": "Assemblies of God Statement of Fundamental Truths (1916), Articles 1 and 7: Scripture inspired; baptism in the Holy Spirit"
   }
  ],
  "core": [
