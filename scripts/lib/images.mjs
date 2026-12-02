@@ -8,7 +8,8 @@
 // Every file is checked on Commons; anything without a free licence (CC0, public domain, CC BY,
 // CC BY-SA, GFDL) is left out.
 import { readFile } from 'node:fs/promises';
-import { NATURE, OBJECTS } from './world.mjs';
+import { NATURE, OBJECTS, MATERIALS } from './world.mjs';
+import { IDENT } from './words.mjs';
 
 const UA = 'BibleZoomDataBuild/1.0 (https://github.com/peter-jeans/bible-zoom-data; open-data build)';
 const THUMB = 320;
@@ -50,6 +51,16 @@ const ARTICLE = {
   ark: null, harp: 'Kinnor', lamp: 'Oil lamp', candlestick: 'Menorah (Temple)',
   talent: 'Talent (measurement)', penny: 'Denarius', pence: 'Denarius', mite: "Widow's mite", homer: 'Homer (unit)', omer: 'Omer (unit)',
   hin: null, bath: null, measure: null, measures: null, span: null, furlong: null, furlongs: null,
+  // Nature sweep (2026-12-03): words the KJV names in a way that misleads; the picture follows the identification
+  // in words.mjs. null where the identification is uncertain.
+  coney: 'Rock hyrax', conies: 'Rock hyrax', badger: null, badgers: null, shittim: 'Vachellia tortilis', camphire: 'Henna', gopher: null,
+  whale: null, cockatrice: null, satyr: null, pygarg: null, chamois: null,
+  husks: 'Carob', tares: 'Lolium temulentum', brass: 'Bronze', brasen: 'Bronze', steel: 'Bronze', glass: 'Ancient Roman glass',
+  purple: 'Tyrian purple', scarlet: 'Kermes (dye)', linen: 'Linen', flax: 'Flax', potter: "Potter's wheel", potters: "Potter's wheel",
+  millstone: 'Millstone', winepress: 'Winepress', furnace: 'Bloomery', plummet: 'Plumb bob', plumbline: 'Plumb bob', dross: 'Dross',
+  pitch: 'Bitumen', slime: 'Bitumen', nitre: 'Natron', sapphire: 'Lapis lazuli', sapphires: 'Lapis lazuli', onyx: 'Onyx',
+  myrrh: 'Myrrh', frankincense: 'Frankincense', spikenard: 'Spikenard', balm: 'Balm of Gilead', mandrakes: 'Mandragora officinarum',
+  shekel: 'Shekel', bulrushes: 'Cyperus papyrus', ink: 'Iron gall ink', inkhorn: 'Inkwell', scroll: 'Scroll', roll: 'Scroll',
   pot: 'Pottery', vessel: 'Pottery', pitcher: 'Jug', cruse: 'Jug', bottle: 'Wineskin', basin: 'Bowl', laver: 'Brazen laver',
 };
 
@@ -59,7 +70,7 @@ function singular(word, all) {
 }
 export function wordArticles() {
   const out = {};
-  for (const table of [NATURE, OBJECTS]) for (const [, [, words]] of Object.entries(table)) {
+  for (const table of [NATURE, OBJECTS, MATERIALS]) for (const [, [, words]] of Object.entries(table)) {
     const all = new Set(words);
     for (const w of words) {
       const one = singular(w, all);
@@ -67,6 +78,9 @@ export function wordArticles() {
       if (title) out[w] = title;
     }
   }
+  for (const [w, title] of Object.entries(ARTICLE)) if (title && !(w in out)) out[w] = title;
+  // Identified species (words.mjs): the scientific name finds the right article where the list did not.
+  for (const [w, x] of Object.entries(IDENT)) if (x.sci && !(w in out) && !(w in ARTICLE)) out[w] = x.sci.split(/ \(| or |, e\.g\./)[0].replace(/ species$/, '');
   return out;
 }
 
@@ -74,7 +88,9 @@ export function wordArticles() {
 async function fileInfo(files) {
   const info = {};
   for (const batch of chunks([...new Set(files)], 50)) {
-    const j = await api('commons.wikimedia.org', { action: 'query', prop: 'imageinfo', iiprop: 'url|extmetadata', iiurlwidth: String(THUMB), titles: batch.map(f => `File:${f}`).join('|') });
+    // Commons files are also served through Wikipedia's API (shared file repository), used if Commons refuses.
+    const q = { action: 'query', prop: 'imageinfo', iiprop: 'url|extmetadata', iiurlwidth: String(THUMB), titles: batch.map(f => `File:${f}`).join('|') };
+    const j = await api('commons.wikimedia.org', q, 2).catch(() => api('en.wikipedia.org', q));
     const norm = Object.fromEntries((j.query?.normalized || []).map(n => [n.to, n.from]));
     for (const p of j.query?.pages || []) {
       const ii = p.imageinfo?.[0];

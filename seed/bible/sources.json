@@ -528,5 +528,97 @@
   "tradition": "Lutheran (confessional)",
   "license": "Link only",
   "url": "https://search.worldcat.org/search?q=Biblical%20Commentary%20on%20the%20Old%20Testament%20Keil%20Delitzsch"
+ },
+ {
+  "id": "macula-hebrew",
+  "title": "MACULA Hebrew Linguistic Datasets (semantic domains from the Semantic Dictionary of Biblical Hebrew, UBS, used with permission)",
+  "author": "Biblica, Inc. / Clear Bible",
+  "date": "2022–2024",
+  "tradition": "Linguistic data (syntax, morphology, semantic domains)",
+  "license": "CC BY 4.0",
+  "url": "https://github.com/Clear-Bible/macula-hebrew",
+  "attribution": "MACULA Hebrew Linguistic Datasets, available at https://github.com/Clear-Bible/macula-hebrew/ (CC BY 4.0)."
+ },
+ {
+  "id": "macula-greek",
+  "title": "MACULA Greek Linguistic Datasets (Louw–Nida semantic domains, UBS, used with permission)",
+  "author": "Biblica, Inc. / Clear Bible",
+  "date": "2022–2024",
+  "tradition": "Linguistic data (syntax, morphology, semantic domains)",
+  "license": "CC BY 4.0",
+  "url": "https://github.com/Clear-Bible/macula-greek",
+  "attribution": "MACULA Greek Linguistic Datasets, available at https://github.com/Clear-Bible/macula-greek/ (CC BY 4.0)."
+ },
+ {
+  "id": "king-stager-2001",
+  "title": "Life in Biblical Israel",
+  "author": "Philip J. King and Lawrence E. Stager",
+  "date": "2001",
+  "tradition": "Archaeology of ancient Israel",
+  "license": "Link only",
+  "url": "https://search.worldcat.org/search?q=Life%20in%20Biblical%20Israel%20King%20Stager"
+ },
+ {
+  "id": "meiggs-1982",
+  "title": "Trees and Timber in the Ancient Mediterranean World",
+  "author": "Russell Meiggs",
+  "date": "1982",
+  "tradition": "Ancient history (forests and timber trade)",
+  "license": "Link only",
+  "url": "https://search.worldcat.org/search?q=Trees%20and%20Timber%20in%20the%20Ancient%20Mediterranean%20World%20Meiggs"
+ },
+ {
+  "id": "zohary-1982",
+  "title": "Plants of the Bible",
+  "author": "Michael Zohary",
+  "date": "1982",
+  "tradition": "Botany of the Bible lands",
+  "license": "Link only",
+  "url": "https://search.worldcat.org/search?q=Plants%20of%20the%20Bible%20Michael%20Zohary"
+ },
+ {
+  "id": "tigay-deut-1996",
+  "title": "Deuteronomy (JPS Torah Commentary)",
+  "author": "Jeffrey H. Tigay",
+  "date": "1996",
+  "tradition": "Jewish biblical scholarship",
+  "license": "Link only",
+  "url": "https://search.worldcat.org/search?q=JPS%20Torah%20Commentary%20Deuteronomy%20Tigay"
+ },
+ {
+  "id": "cogan-tadmor-1988",
+  "title": "II Kings (Anchor Bible 11)",
+  "author": "Mordechai Cogan and Hayim Tadmor",
+  "date": "1988",
+  "tradition": "Historical-critical commentary (Assyriology)",
+  "license": "Link only",
+  "url": "https://search.worldcat.org/search?q=II%20Kings%20Anchor%20Bible%20Cogan%20Tadmor"
+ },
+ {
+  "id": "clines-job-2006",
+  "title": "Job 21–37 (Word Biblical Commentary 18A)",
+  "author": "David J. A. Clines",
+  "date": "2006",
+  "tradition": "Critical commentary",
+  "license": "Link only",
+  "url": "https://search.worldcat.org/search?q=Job%2021-37%20Word%20Biblical%20Commentary%20Clines"
+ },
+ {
+  "id": "block-ezek-1998",
+  "title": "The Book of Ezekiel, Chapters 25–48 (NICOT)",
+  "author": "Daniel I. Block",
+  "date": "1998",
+  "tradition": "Evangelical commentary",
+  "license": "Link only",
+  "url": "https://search.worldcat.org/search?q=Book%20of%20Ezekiel%20Chapters%2025-48%20Block"
+ },
+ {
+  "id": "nun-1989",
+  "title": "The Sea of Galilee and Its Fishermen in the New Testament",
+  "author": "Mendel Nun",
+  "date": "1989",
+  "tradition": "Local history and fishing methods",
+  "license": "Link only",
+  "url": "https://search.worldcat.org/search?q=Sea%20of%20Galilee%20and%20Its%20Fishermen%20in%20the%20New%20Testament%20Mendel%20Nun"
  }
 ]

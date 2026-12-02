@@ -45,7 +45,7 @@ export function chapterOverview(book, ch, layers, last) {
     themes: tally(L('themes'), t => t.topic || head(t.label), 5),
     links: [...L('intertext').flatMap(t => (t.links || []).map(x => ({ ref: x.ref, votes: x.votes || 0, start: t.start })))].sort((a, b) => b.votes - a.votes).slice(0, 5),
     setting: L('history').filter(settled).slice(0, 4).map(t => ({ label: short(t.label, 160), start: t.start, end: Math.min(t.end, last) })),
-    pictures: [...new Set([...L('nature'), ...L('objects')].flatMap(t => t.words || []))].filter(w => !AMBIGUOUS.has(w)).slice(0, 8),
+    pictures: [...new Set([...L('nature'), ...L('objects'), ...L('materials')].flatMap(t => t.words || []))].filter(w => !AMBIGUOUS.has(w)).slice(0, 8),
     counts: Object.fromEntries(Object.entries(layers).filter(([, v]) => v.length).map(([k, v]) => [k, v.length])),
   };
 }
@@ -74,7 +74,7 @@ export function bookOverview(book, chapters, genreLabels) {
     kinds: [...kindMix.entries()].sort((a, b) => b[1] - a[1]).slice(0, 6).map(([k, n]) => ({ category: k, label: genreLabels[k] || k, chapters: n })),
     // v0.32: distinct sourced sets only; AI-suggested sets and uncertain sites are counted apart.
     contested: distinct('sourced', g => `${g.layer}|${g.group}`), contested_ai: distinct('ai', (g, ch) => `${ch}|${g.layer}|${g.group}`), contested_places: distinct('places', g => /^place-[a-z0-9]+/.exec(g.group)?.[0] || g.group),
-    pictures: pictureWords(['nature', 'objects']), picture_places: picturePlaces(),
+    pictures: pictureWords(['nature', 'objects', 'materials']), picture_places: picturePlaces(),
     people: perChapter('names', t => t.label, 10, single),
     places: perChapter('places', t => place(t.label), 10),
     themes: perChapter('themes', t => t.topic || head(t.label), 8),

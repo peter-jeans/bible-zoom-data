@@ -1,0 +1,395 @@
+{
+ "batch": "2026-12-03-world-passages",
+ "drafted": "2026-12-03",
+ "curated_by": "Owner request (2026-12-03, Nature sweep step 3) for notes on deforestation, mining, trade and building. Drafted by Claude (Claude Code) in its own words; each note names the reference work it follows. Citations are tentative until editorial review.",
+ "note": "Curated, sourced background notes (not AI-generated at runtime). Owner review pending.",
+ "groups": [],
+ "statements": [
+  {
+   "layer": "nature",
+   "book": "DEU",
+   "ch": 20,
+   "start": 19,
+   "end": 20,
+   "category": "plant",
+   "label": "Do not cut down fruit trees in a siege",
+   "source": "tigay-deut-1996",
+   "detail": "Deuteronomy forbids an army besieging a city to cut down its fruit trees: they may eat from them, and only trees that bear no food may be felled for siege works. Jeffrey Tigay (JPS Torah Commentary) notes that cutting down an enemy’s orchards was a common way to punish a land in the ancient Near East; Assyrian kings boast of it. The law limits the damage of war to what is needed, and later Jewish teaching widened it into the principle against needless destruction (bal tashchit)."
+  },
+  {
+   "layer": "nature",
+   "book": "2KI",
+   "ch": 19,
+   "start": 23,
+   "end": 23,
+   "category": "plant",
+   "label": "Assyria boasts of felling Lebanon’s cedars",
+   "source": "cogan-tadmor-1988",
+   "detail": "In the taunt Isaiah puts in Sennacherib’s mouth, the Assyrian king boasts that he has climbed Lebanon and cut down its tallest cedars and choicest cypresses. Mordechai Cogan and Hayim Tadmor (II Kings, Anchor Bible) point out that the boast echoes the language of Assyrian royal inscriptions, in which kings record expeditions to the Lebanon and Amanus mountains to fell cedar for their palaces. The same words recur in Isaiah 37:24."
+  },
+  {
+   "layer": "nature",
+   "book": "ISA",
+   "ch": 37,
+   "start": 24,
+   "end": 24,
+   "category": "plant",
+   "label": "Lebanon’s forests as a trophy of empire",
+   "source": "meiggs-1982",
+   "detail": "This is the same boast as 2 Kings 19:23. Russell Meiggs (Trees and Timber in the Ancient Mediterranean World) traces how Egypt, Mesopotamia and later empires sought cedar and other timber from Lebanon for temples, palaces and ships over many centuries, and how this heavy demand thinned the mountain forests. Only scattered groves of the cedar of Lebanon survive today."
+  },
+  {
+   "layer": "nature",
+   "book": "ISA",
+   "ch": 14,
+   "start": 8,
+   "end": 8,
+   "category": "plant",
+   "label": "The trees rejoice when the woodcutter is gone",
+   "source": "meiggs-1982",
+   "detail": "In the taunt over the fallen king of Babylon, the cypresses and the cedars of Lebanon rejoice that “no feller is come up against us”. The poem pictures the forests themselves as victims of imperial logging. Russell Meiggs (Trees and Timber in the Ancient Mediterranean World) describes how Mesopotamian kings took timber from Lebanon, which is the background to the image."
+  },
+  {
+   "layer": "nature",
+   "book": "HAB",
+   "ch": 2,
+   "start": 17,
+   "end": 17,
+   "category": "plant",
+   "label": "The violence done to Lebanon",
+   "source": "meiggs-1982",
+   "detail": "Habakkuk warns Babylon that “the violence of Lebanon” will cover it, along with the destruction of its animals. Many interpreters take this to mean the stripping of Lebanon’s forests and the killing of its wildlife by invading armies, which needed timber for siege works and buildings. Russell Meiggs (Trees and Timber in the Ancient Mediterranean World) documents this exploitation of the Lebanon forests by the empires of the period."
+  },
+  {
+   "layer": "materials",
+   "book": "JOB",
+   "ch": 28,
+   "start": 1,
+   "end": 11,
+   "category": "metal",
+   "label": "Mining and smelting in Job 28",
+   "source": "clines-job-2006",
+   "detail": "Job 28 opens with one of the oldest descriptions of mining: there is a mine for silver and a place where gold is refined; iron is taken from the earth and copper smelted from ore. Miners cut shafts far from where people live, hang on ropes, break into rock and turn back the flow of water. David Clines (Job 21–37, Word Biblical Commentary) reads the opening of the poem as a description of the miner’s craft. The point of the poem is that people can dig out hidden treasure but cannot find wisdom that way."
+  },
+  {
+   "layer": "materials",
+   "book": "DEU",
+   "ch": 8,
+   "start": 9,
+   "end": 9,
+   "category": "metal",
+   "label": "A land whose hills yield copper",
+   "source": "king-stager-2001",
+   "detail": "Moses describes the promised land as one “whose stones are iron, and out of whose hills thou mayest dig brass” (copper). Philip King and Lawrence Stager (Life in Biblical Israel) describe the copper mining and smelting sites of the Arabah, south of the Dead Sea, at Timna and Faynan, which were worked intensively in the early Iron Age. True brass was not used in Bible times; the Hebrew word means copper or bronze."
+  },
+  {
+   "layer": "materials",
+   "book": "1SA",
+   "ch": 13,
+   "start": 19,
+   "end": 22,
+   "category": "metal",
+   "label": "Iron working and the Philistine control of smiths",
+   "source": "king-stager-2001",
+   "detail": "There was no smith in Israel: the Philistines kept the Israelites from making swords and spears, so farmers went down to them to sharpen ploughshares, mattocks, axes and goads, paying a pim. Philip King and Lawrence Stager (Life in Biblical Israel) note that small stone weights inscribed pym, about two-thirds of a shekel, have been found, confirming the meaning of a word later readers no longer understood. Iron came into general use in the land in this period."
+  },
+  {
+   "layer": "materials",
+   "book": "EZK",
+   "ch": 27,
+   "start": 12,
+   "end": 24,
+   "category": "metal",
+   "label": "Tyre’s trade in metals, timber, cloth and spices",
+   "source": "block-ezek-1998",
+   "detail": "Ezekiel’s lament over Tyre lists the trading partners of the great Phoenician port and what they brought: silver, iron, tin and lead from Tarshish; bronze vessels and slaves from Javan, Tubal and Meshech; horses and mules; ivory and ebony; emeralds, purple, embroidered work, fine linen, coral and rubies; wheat, honey, oil and balm from Judah and Israel; wine and wool; spices, precious stones and gold from Arabia. Daniel Block (The Book of Ezekiel 25–48) discusses the places and goods named, which map the trade network of the eastern Mediterranean and the Near East."
+  },
+  {
+   "layer": "materials",
+   "book": "EZK",
+   "ch": 27,
+   "start": 5,
+   "end": 7,
+   "category": "textile",
+   "label": "How Tyre’s ships were built",
+   "source": "block-ezek-1998",
+   "detail": "Tyre is pictured as a merchant ship: planks of fir from Senir (Mount Hermon), a mast of cedar from Lebanon, oars of oak from Bashan, deck inlaid with ivory, sails of embroidered Egyptian linen, and awnings of blue and purple. Daniel Block (The Book of Ezekiel 25–48) notes that each material is the best of its kind from a known source, so the ship stands for the wealth gathered by Tyre’s trade."
+  },
+  {
+   "layer": "objects",
+   "book": "1KI",
+   "ch": 5,
+   "start": 6,
+   "end": 18,
+   "category": "building",
+   "label": "Building the temple: cedar and cut stone",
+   "source": "king-stager-2001",
+   "detail": "Solomon’s workers, with Hiram of Tyre’s men, felled cedars and cypresses in Lebanon and floated them by sea in rafts, while quarrymen cut great dressed stones for the foundations. Philip King and Lawrence Stager (Life in Biblical Israel) describe this Phoenician style of building: walls of finely dressed ashlar masonry, often with courses of cedar beams laid between the stone courses (compare 1 Kings 6:36; 7:12)."
+  },
+  {
+   "layer": "objects",
+   "book": "EXO",
+   "ch": 25,
+   "start": 3,
+   "end": 7,
+   "category": "building",
+   "label": "What the tabernacle was made of",
+   "source": "king-stager-2001",
+   "detail": "The offering for the tabernacle lists its materials: gold, silver and bronze; blue, purple and scarlet yarn and fine linen; goats’ hair, rams’ skins dyed red and tachash skins; acacia wood; olive oil, spices and incense; onyx and other stones for the priest’s garments. Philip King and Lawrence Stager (Life in Biblical Israel) explain how these crafts were practised: metalworking, dyeing and weaving, and leatherwork."
+  },
+  {
+   "layer": "materials",
+   "book": "JER",
+   "ch": 18,
+   "start": 1,
+   "end": 6,
+   "category": "craft",
+   "label": "At the potter’s house",
+   "source": "king-stager-2001",
+   "detail": "Jeremiah watches a potter shaping a vessel “on the wheels”; when it is spoiled he reworks the clay into another vessel. Philip King and Lawrence Stager (Life in Biblical Israel) describe the potter’s wheel of the period, a pair of stones turned by hand or foot, and the kiln firing that followed. The craft gives the prophet his picture of God’s freedom to reshape a nation."
+  },
+  {
+   "layer": "materials",
+   "book": "JOB",
+   "ch": 28,
+   "start": 17,
+   "end": 17,
+   "category": "glass",
+   "label": "Glass, the only mention in the Old Testament",
+   "source": "easton",
+   "detail": "Job 28:17 sets zekukith beside gold as something precious that still cannot buy wisdom. The KJV has “crystal”; Easton’s Bible Dictionary (1897) follows the Revised Version in reading “glass”, and notes that this is the only mention of glass in the Old Testament. Glass was made in Egypt and Mesopotamia from at least about 1500 BC, but only for small luxury vessels until glassblowing was invented in the first century BC. The “looking-glasses” of Exodus 38:8 were mirrors of polished bronze."
+  },
+  {
+   "layer": "nature",
+   "book": "LUK",
+   "ch": 5,
+   "start": 4,
+   "end": 7,
+   "category": "animal",
+   "label": "Fishing on the Sea of Galilee",
+   "source": "nun-1989",
+   "detail": "Simon’s crew had worked all night with nets and caught nothing; at Jesus’ word they let down the nets and caught so many fish that the nets began to break. Mendel Nun (The Sea of Galilee and Its Fishermen in the New Testament) explains the methods behind the Gospel scenes: night fishing with the trammel net, the cast net used from the shore, and the large dragnet (seine) hauled by several men, and the main kinds of fish caught, including the musht or tilapia, sardines and barbels."
+  },
+  {
+   "layer": "nature",
+   "book": "DEU",
+   "ch": 8,
+   "start": 7,
+   "end": 8,
+   "category": "plant",
+   "label": "The seven kinds of the land",
+   "source": "zohary-1982",
+   "detail": "Deuteronomy praises a land of wheat and barley, vines, figs and pomegranates, olive oil and honey. These are the “seven species” of later Jewish tradition. Michael Zohary (Plants of the Bible) describes them as the staple crops of the land, the honey here likely being date syrup. Together they marked the agricultural year from the barley harvest in spring to the olive harvest in autumn."
+  },
+  {
+   "layer": "materials",
+   "book": "EXO",
+   "ch": 28,
+   "start": 17,
+   "end": 20,
+   "category": "stone",
+   "label": "The twelve stones of the breastpiece: a table",
+   "source": "bsb",
+   "detail": "The high priest’s breastpiece held twelve stones in four rows, one for each tribe. Many of the Hebrew names cannot be matched with certainty to modern gemstones, so translations differ: the table sets the Hebrew word beside the King James Version and the Berean Standard Bible. Ancient names were often given by colour rather than mineral, so a modern name is a best guess.",
+   "table": {
+    "caption": "Exodus 28:17–20 in two translations. The KJV and BSB words are from the texts in Bible Zoom; the Hebrew names are transliterated.",
+    "cols": [
+     "Row",
+     "Hebrew",
+     "KJV (1611)",
+     "BSB (modern)"
+    ],
+    "rows": [
+     [
+      "1",
+      "odem",
+      "sardius",
+      "ruby"
+     ],
+     [
+      "1",
+      "pitdah",
+      "topaz",
+      "topaz"
+     ],
+     [
+      "1",
+      "bareqet",
+      "carbuncle",
+      "emerald"
+     ],
+     [
+      "2",
+      "nophek",
+      "emerald",
+      "turquoise"
+     ],
+     [
+      "2",
+      "sappir",
+      "sapphire",
+      "sapphire"
+     ],
+     [
+      "2",
+      "yahalom",
+      "diamond",
+      "diamond"
+     ],
+     [
+      "3",
+      "leshem",
+      "ligure",
+      "jacinth"
+     ],
+     [
+      "3",
+      "shevo",
+      "agate",
+      "agate"
+     ],
+     [
+      "3",
+      "achlamah",
+      "amethyst",
+      "amethyst"
+     ],
+     [
+      "4",
+      "tarshish",
+      "beryl",
+      "beryl"
+     ],
+     [
+      "4",
+      "shoham",
+      "onyx",
+      "onyx"
+     ],
+     [
+      "4",
+      "yashpeh",
+      "jasper",
+      "jasper"
+     ]
+    ]
+   }
+  },
+  {
+   "layer": "materials",
+   "book": "NUM",
+   "ch": 31,
+   "start": 22,
+   "end": 22,
+   "category": "metal",
+   "label": "The six metals of the Bible: a table",
+   "source": "king-stager-2001",
+   "detail": "Numbers 31:22 names all six metals known in ancient Israel. The table gathers where the Bible says each came from and what it was used for. Philip King and Lawrence Stager (Life in Biblical Israel) describe the mining and metalworking behind them. The KJV’s “brass” means copper or bronze (copper alloyed with tin).",
+   "table": {
+    "caption": "Sources and uses as the Bible names them.",
+    "cols": [
+     "Metal",
+     "Hebrew",
+     "Where it came from (in the Bible)",
+     "Uses"
+    ],
+    "rows": [
+     [
+      "Gold",
+      "zahav",
+      "Havilah (Genesis 2:11–12), Ophir (1 Kings 9:28), Sheba (1 Kings 10:10)",
+      "Jewellery, overlay of the ark and temple, vessels"
+     ],
+     [
+      "Silver",
+      "kesef",
+      "Tarshish (Jeremiah 10:9; Ezekiel 27:12), mines (Job 28:1)",
+      "Money weighed out by the shekel, vessels, idols"
+     ],
+     [
+      "Copper and bronze",
+      "nechoshet",
+      "The hills of the land (Deuteronomy 8:9), the Arabah mines",
+      "Tools, weapons, armour, the temple’s pillars and basins"
+     ],
+     [
+      "Iron",
+      "barzel",
+      "The land’s stones (Deuteronomy 8:9)",
+      "Tools, weapons, chariot fittings (Judges 1:19)"
+     ],
+     [
+      "Tin",
+      "bedil",
+      "Tarshish (Ezekiel 27:12)",
+      "Alloyed with copper to make bronze"
+     ],
+     [
+      "Lead",
+      "oferet",
+      "Tarshish (Ezekiel 27:12)",
+      "Refining silver (Jeremiah 6:29), weights (Zechariah 5:7–8)"
+     ]
+    ]
+   }
+  },
+  {
+   "layer": "objects",
+   "book": "EXO",
+   "ch": 38,
+   "start": 25,
+   "end": 26,
+   "category": "money",
+   "label": "Weights and money: a table",
+   "source": "king-stager-2001",
+   "detail": "Before coins, silver and gold were weighed out. The Bible gives the ratios: a shekel is 20 gerahs (Exodus 30:13), a beka is half a shekel (Exodus 38:26), and these verses imply a talent of 3,000 shekels (603,550 men at half a shekel each come to 100 talents and 1,775 shekels). Philip King and Lawrence Stager (Life in Biblical Israel) describe the inscribed stone weights found in excavations, which give a shekel of about 11.4 grams. Weights varied by time and place, so the grams are approximate.",
+   "table": {
+    "caption": "Ratios from the texts named; grams from excavated weights (approximate).",
+    "cols": [
+     "Unit",
+     "In shekels",
+     "About",
+     "Where named"
+    ],
+    "rows": [
+     [
+      "Gerah",
+      "1/20",
+      "0.6 g",
+      "Exodus 30:13"
+     ],
+     [
+      "Beka",
+      "1/2",
+      "5.7 g",
+      "Genesis 24:22; Exodus 38:26"
+     ],
+     [
+      "Pim",
+      "about 2/3",
+      "7.6 g",
+      "1 Samuel 13:21"
+     ],
+     [
+      "Shekel",
+      "1",
+      "11.4 g",
+      "Genesis 23:15–16"
+     ],
+     [
+      "Mina (maneh)",
+      "50 or 60",
+      "0.6–0.7 kg",
+      "Ezekiel 45:12"
+     ],
+     [
+      "Talent",
+      "3,000",
+      "about 34 kg",
+      "Exodus 38:25–27"
+     ]
+    ]
+   }
+  }
+ ]
+}

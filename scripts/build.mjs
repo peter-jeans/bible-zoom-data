@@ -31,7 +31,8 @@ import { SEFARIA_WRITERS, sefariaWriters } from './lib/sefaria.mjs';
 import { buildScholars } from './lib/scholars.mjs';
 import { recheck, cardIndex } from './lib/cards.mjs';
 import { loadTahot, originalTags, grammarTags, manuscriptTags, loadTagnt, greekOriginalTags, greekGrammarTags, greekVariantTags } from './lib/stepbible.mjs';
-import { natureTags, objectTags } from './lib/world.mjs';
+import { natureTags, objectTags, materialTags, countMeaningWord, learnMeaningWords } from './lib/world.mjs';
+import { wordCollector, wordNotes } from './lib/words.mjs';
 import { placeMaps, background, loadEaston } from './lib/background.mjs';
 import { chapterOverview, bookOverview } from './lib/overview.mjs';
 
@@ -171,12 +172,13 @@ const xref = await crossReferences(`${CACHE}/openbible/xref/cross_references.txt
 const geo = await places(`${CACHE}/openbible/ancient.jsonl`, books);
 const strongCount = new Map();
 const occurrences = new Map();
-for (const b of books) for (const [c, vs] of Object.entries((await bookText(b.id)).KJV)) for (const v of vs) for (const w of v.words) if (w.strong) {
+for (const b of books) for (const [c, vs] of Object.entries((await bookText(b.id)).KJV)) for (const v of vs) for (const w of v.words) if (countMeaningWord(w), w.strong) {
   strongCount.set(w.strong, (strongCount.get(w.strong) || 0) + 1);
   if (!occurrences.has(w.strong)) occurrences.set(w.strong, []);
   const list = occurrences.get(w.strong);
   if (list.length < 500) list.push({ book: b.id, ch: +c, verse: v.number, text: w.text.replace(/[^\p{L}'’-]/gu, ''), id: w.id });
 }
+console.log(`World words by meaning: ${learnMeaningWords()} English words qualify.`);
 const tahotFiles = existsSync(`${CACHE}/stepbible`) ? (await readdir(`${CACHE}/stepbible`)).filter(f => f.startsWith('tahot-')).map(f => `${CACHE}/stepbible/${f}`) : [];
 const tahot = await loadTahot(tahotFiles, books);
 const [hebrew, parsing, ketiv] = [originalTags(tahot), grammarTags(tahot), manuscriptTags(tahot)];
@@ -324,6 +326,7 @@ for (const entry of Object.values(seedCoverage)) for (const [from, to] of Object
 const coverage = {};
 const layerIds = registry.layers.map(l => l.id);
 let builtCount = 0;
+const worldWords = wordCollector();
 for (const key of queue.filter(k => toBuild.has(k))) {
   const [id, chs] = key.split('/'); const ch = +chs;
   const seed = seedCoverage[key] || null;
@@ -363,10 +366,11 @@ for (const key of queue.filter(k => toBuild.has(k))) {
     structure: extras.outline[ch], history, themes: topical[id]?.[ch],
     form: formWithFamilies(formsFor(id, ch, kjv, extras.noteForms), genreFor(id, ch), last),
     original: hebrew[id]?.[ch] || greek[id]?.[ch], grammar: parsing[id]?.[ch] || greekParsing[id]?.[ch], manuscripts: ketiv[id]?.[ch] || greekVariants[id]?.[ch],
-    nature: natureTags(kjv), objects: objectTags(kjv),
+    nature: natureTags(kjv), objects: objectTags(kjv), materials: materialTags(kjv),
     names: (names[id]?.[ch] || []).filter(t => t.category !== 'speaker'),
     voice: [...(names[id]?.[ch] || []).filter(t => t.category === 'speaker'), ...(extras.voice[ch] || []), ...speechFormulas(kjv)].sort((a, b) => a.start - b.start),
   };
+  worldWords.note(kjv, generated);
   for (const [layer, tags] of Object.entries(generated)) {
     if (!tags?.length) continue;
     // Curated seed tags come first; for the note-based layers the canonical tags are added after
@@ -399,7 +403,7 @@ for (const key of queue.filter(k => toBuild.has(k))) {
   for (const x of statements.filter(x => x.layer !== 'history' && x.book === id && x.ch === ch && Number.isInteger(x.start))) {
     const file = `${out}/layers/${x.layer}/${id}/${ch}.json`;
     const existing = existsSync(file) ? JSON.parse(await readFile(file, 'utf8')) : [];
-    const tag = { category: x.category, label: x.label, start: Math.min(x.start, last), end: Math.min(x.end || x.start, last), status: 'SETTLED', source: x.source, witnesses: 1, detail: x.detail, statement: 'text' };
+    const tag = { category: x.category, label: x.label, start: Math.min(x.start, last), end: Math.min(x.end || x.start, last), status: 'SETTLED', source: x.source, witnesses: 1, detail: x.detail, statement: 'text', ...(x.table ? { table: x.table } : {}) };
     await save(file, [...existing, tag].sort((a, b) => a.start - b.start));
     if (!entry[x.layer]) entry[x.layer] = tag.category;
   }
@@ -510,6 +514,9 @@ for (const [b, chs] of overviewByBook) await save(`${out}/overview/${b}.json`, b
 // Spec v0.33: maps and background per book.
 const maps = await placeMaps(`${CACHE}/openbible/ancient.jsonl`, books);
 const easton = await loadEaston(`${CACHE}/theographic/easton.json`);
+// Nature sweep step 2 (2026-12-03): one short note per tagged world word, unreviewed.
+await save(`${out}/library/words.json`, wordNotes(worldWords.seen, easton, s => hebrewLex.get(s) || greekLex.get(s), translitOf));
+console.log(`World word notes: ${worldWords.seen.size} words.`);
 await save(`${out}/geo/basemap.json`, await json(`${SEED}/geo/basemap.json`));
 const journeySeed = await json(`${SEED}/geo/journeys.json`);
 for (const [b, chs] of overviewByBook) {
