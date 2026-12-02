@@ -39,5 +39,18 @@
     }
    ]
   }
+ ],
+ "statements": [
+  {
+   "layer": "nature",
+   "book": "JON",
+   "ch": 1,
+   "start": 17,
+   "end": 17,
+   "category": "animal",
+   "label": "A great fish, not a whale",
+   "source": "bdb",
+   "detail": "The Hebrew is dag gadol, “a great fish” (Jonah 1:17; 2:1 in Hebrew Bibles). It names no species. The idea of a whale comes from Matthew 12:40, where Jesus uses the Greek kētos, a great sea creature, which older English Bibles such as the King James Version translated “whale”. Modern translations read “great fish” in Jonah and “huge fish” or “sea monster” in Matthew. Readers who take the story as history, and those who read it as a parable, both work from the same words: a great fish that God provided."
+  }
  ]
 }

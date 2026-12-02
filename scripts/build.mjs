@@ -394,6 +394,15 @@ for (const key of queue.filter(k => toBuild.has(k))) {
     await save(file, [...existing, ...tags]);
     if (!entry[a.g.layer]) entry[a.g.layer] = tags[0].category;
   }
+  // Owner 2026-12-02: a curated statement can also sit on any other layer at given verses ("start"/"end"),
+  // e.g. the Nature layer's note that Jonah's "great fish" is not a whale. Same rules: named source, settled.
+  for (const x of statements.filter(x => x.layer !== 'history' && x.book === id && x.ch === ch && Number.isInteger(x.start))) {
+    const file = `${out}/layers/${x.layer}/${id}/${ch}.json`;
+    const existing = existsSync(file) ? JSON.parse(await readFile(file, 'utf8')) : [];
+    const tag = { category: x.category, label: x.label, start: Math.min(x.start, last), end: Math.min(x.end || x.start, last), status: 'SETTLED', source: x.source, witnesses: 1, detail: x.detail, statement: 'text' };
+    await save(file, [...existing, tag].sort((a, b) => a.start - b.start));
+    if (!entry[x.layer]) entry[x.layer] = tag.category;
+  }
   for (const c of exportByChapter.get(key) || []) {
     const layer = registry.layers.find(l => l.id === c.layer);
     if (!layer) continue;
