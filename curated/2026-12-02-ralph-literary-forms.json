@@ -1,0 +1,68 @@
+{
+ "batch": "2026-12-02-ralph-literary-forms",
+ "drafted": "2026-12-02",
+ "curated_by": "Owner request (2026-12-02) to list Margaret Nutting Ralph's literary forms, drafted by Claude (Claude Code) from the owner's screenshots of the chapter openings of And God Said What? (revised edition). Summaries are in our own words. Where a new group was needed, a second published reading is set beside hers so the group is not one-sided. Owner review pending.",
+ "note": "Curated, sourced readings (not AI). Options are equal and unranked. Spans: end 0 = last verse of the chapter. Groups with the same id as an earlier batch add a reading to that group.",
+ "groups": [
+  {
+   "layer": "genre", "group": "gen-creation", "join": true, "passages": [["GEN", 1, 1, 2, 3]],
+   "options": [
+    {"category": "mythic", "label": "Myth: a true story told in symbols", "source": "ralph-2003", "detail": "Margaret Nutting Ralph (And God Said What?, chapter 2) uses myth to name a form, not to call the story untrue: an imaginative story that uses symbols to speak of a reality beyond human grasp. No one saw creation, so the six days are a symbolic way of saying that God made all that exists and that it is good, not a historical or scientific report."}
+   ]
+  },
+  {
+   "layer": "genre", "group": "gen-adam-eve", "passages": [["GEN", 2, 4, 3, 0]],
+   "options": [
+    {"category": "mythic", "label": "Myth: the human condition told in symbols", "source": "ralph-2003", "detail": "Margaret Nutting Ralph (And God Said What?, chapters 2 and 4) reads the man and woman in the garden as myth in the literary sense: a symbolic story about a reality, not a report of a recorded event. It grows out of the experience of sin and suffering and asks why they exist, the same question the Book of Job takes up in a different form."}
+   ]
+  },
+  {
+   "layer": "genre", "group": "gen-patriarchs", "passages": [["GEN", 12, 1, 50, 0]], "title": "Abraham to Joseph: what kind of story?",
+   "options": [
+    {"category": "heroic", "label": "Legend: folk history and religious history", "source": "ralph-2003", "detail": "Margaret Nutting Ralph (And God Said What?, chapter 3) calls the patriarch stories legends: more rooted in history than myth, about a real people whose world fits the second millennium BC. They were passed on orally and are a faith interpretation of events, so they do not give exact quotations, chronology or settings. She points to the same treaty-and-well story told of Abraham (Genesis 21) and of Isaac (Genesis 26), and to the great ages, which were not meant as counts of years."},
+    {"category": "historiographic", "label": "History of real people in a real setting", "source": "kitchen-2003", "detail": "Kenneth A. Kitchen (On the Reliability of the Old Testament) argues that the patriarch narratives fit the customs, treaty forms, prices and names of the early second millennium BC, and should be read as reliable accounts of real ancestors rather than later legend."}
+   ]
+  },
+  {
+   "layer": "genre", "group": "job-form", "passages": [["JOB", 1, 1, 42, 0]], "title": "Job: what kind of book is it?",
+   "options": [
+    {"category": "liturgical", "label": "Debate on why the innocent suffer", "source": "ralph-2003", "detail": "Margaret Nutting Ralph (And God Said What?, chapter 4) treats Job as a debate, a form unlike myth or legend. It argues out the problem of innocent suffering, which Israel had to rethink after the Babylonian exile, though the question is old: Abraham already pleads that the just should not die with the wicked (Genesis 18)."},
+    {"category": "historiographic", "label": "A real man's trial, read for instruction", "source": "gregory-moralia", "detail": "Gregory the Great (Moralia in Job) takes Job as a real, holy man whose trial happened, and then reads the book at further levels: as a figure of Christ and the Church, and as moral teaching on patience."}
+   ]
+  },
+  {
+   "layer": "genre", "group": "psa-form", "passages": [["PSA", 1, 1, 150, 0]], "title": "Psalms: how was the book meant to be used?",
+   "options": [
+    {"category": "liturgical", "label": "Songs for second-temple worship", "source": "ralph-2003", "detail": "Margaret Nutting Ralph (And God Said What?, chapter 6) calls the psalms songs, gathered into a songbook for worship in the rebuilt temple. Some go back to David, but the collection grew until about the fourth to second century BC. It has five books (1–41, 42–72, 73–89, 90–106, 107–150), each ending in praise, thought to echo the five books of the Law. She asks two questions of each psalm: what is its form, and how was it used in worship?"},
+    {"category": "liturgical", "label": "A shaped book to be read and pondered", "source": "wilson-1985", "detail": "Gerald H. Wilson (The Editing of the Hebrew Psalter) argues that the Psalter was deliberately arranged as a book: psalms at the seams of the five books carry a storyline, from the promise to David to its apparent failure and the answer that the LORD is king. Read in order, it became a book for meditation and instruction, opening with Psalm 1 on delighting in God's teaching."}
+   ]
+  },
+  {
+   "layer": "genre", "group": "jon-story", "join": true, "passages": [["JON", 1, 1, 4, 0]], "title": "Jonah: what kind of story is it?",
+   "options": [
+    {"category": "comic", "label": "Didactic fiction: God loves other nations too", "source": "ralph-2003", "detail": "Margaret Nutting Ralph (And God Said What?, chapter 5) calls Jonah didactic fiction: a story drawn from the author's imagination to teach. Its lesson, hard for an audience of around 400–200 BC, is Jesus' own: God loves other nations, even enemies, and so must we. The author chose humour, parody and irony rather than the heavier debate form of Job."}
+   ]
+  },
+  {
+   "layer": "genre", "group": "dan-form", "passages": [["DAN", 1, 1, 12, 0]], "title": "Daniel: what kind of book is it?",
+   "options": [
+    {"category": "visionary", "label": "Apocalyptic: hope for a persecuted people", "source": "ralph-2003", "detail": "Margaret Nutting Ralph (And God Said What?, chapter 13) reads Daniel, with Revelation, as apocalyptic writing for people under persecution. Its message is that the God of history is in control, the persecution will end and good will win. Visions explained by an angel, such as Gabriel in Daniel 8, are a convention of the form, not a timetable of the far future."},
+    {"category": "visionary", "label": "Prophecy reaching to the end times", "source": "walvoord-daniel-1971", "detail": "John F. Walvoord (Daniel: The Key to Prophetic Revelation) reads Daniel as genuine prediction by the sixth-century prophet: the four kingdoms and the seventy weeks run through history to events still future, which Revelation completes."}
+   ]
+  },
+  {
+   "layer": "genre", "group": "rev-form", "passages": [["REV", 1, 1, 22, 0]], "title": "Revelation: what kind of book is it?",
+   "options": [
+    {"category": "visionary", "label": "Apocalyptic: hope for the persecuted, not a timetable of the end", "source": "ralph-2003", "detail": "Margaret Nutting Ralph (And God Said What?, chapter 13) says Revelation, like Daniel, was written to suffering Christians to assure them that God is in control and their persecution will soon end. It speaks about their present and near future, not the end of the world as we use the phrase; reading its numbers, such as the 144,000, as literal counts mistakes the conventions of the form."},
+    {"category": "visionary", "label": "Prophecy of events still to come", "source": "walvoord-rev-1966", "detail": "John F. Walvoord (The Revelation of Jesus Christ) reads most of the book, from chapter 4 on, as prophecy of future events: a coming time of tribulation, the return of Christ, a thousand-year reign and the new creation."}
+   ]
+  },
+  {
+   "layer": "genre", "group": "jhn-form", "passages": [["JHN", 1, 1, 21, 0]], "title": "John: what kind of Gospel is it?",
+   "options": [
+    {"category": "symbolic", "label": "A Gospel with an allegorical level", "source": "ralph-2003", "detail": "Margaret Nutting Ralph (And God Said What?, chapter 11) reads John on two levels. On the surface it tells of the historical Jesus; on the allegorical level it is about the risen Christ, present and active in the church. The seven signs trace the believer's journey from baptism to resurrection."},
+    {"category": "testimony", "label": "Historically reliable testimony", "source": "blomberg-john-2001", "detail": "Craig L. Blomberg (The Historical Reliability of John's Gospel) works through John passage by passage and argues that, though written with its own theology and style, it is a historically trustworthy account resting on eyewitness tradition."}
+   ]
+  }
+ ]
+}
