@@ -1,6 +1,6 @@
 {
- "version": 8,
- "about": "The first-visit tour (owner request 2026-11-30, spec v0.46): a short dive into Jonah that shows Bible Zoom's key ideas through one story everyone half-knows: the ? card, ways of reading, places and nature layers, and that every reading, including the literal one, is an interpretation. Each feature still has its own first-use guide; the full walkthrough is tour/full.json. Steps with \"click\" or a known \"action\" wait for the reader to click the control themselves (owner 2026-11-30); \"prompt\" is shown until they do. \"place\" (right-middle, bottom-right, top-right) fixes where the guide card sits, \"arrow\" points it at its target and \"note\" names the control being clicked. Steps target data-tour attributes; edit wording here, no code change needed. Owner 2026-12-01: the guide first points out the three feature cards, and ends by showing where to create a free account.",
+ "version": 9,
+ "about": "The first-visit tour (owner request 2026-11-30, spec v0.46): a short dive into Jonah that shows Bible Zoom's key ideas through one story everyone half-knows: the ? card, ways of reading, places and nature layers, and that every reading, including the literal one, is an interpretation. Each feature still has its own first-use guide; the full walkthrough is tour/full.json. Steps with \"click\" or a known \"action\" wait for the reader to click the control themselves (owner 2026-11-30); \"prompt\" is shown until they do. \"place\" (right-middle, bottom-right, top-right) fixes where the guide card sits, \"arrow\" points it at its target and \"note\" names the control being clicked. Steps target data-tour attributes; edit wording here, no code change needed. Owner 2026-12-01: the guide first points out the three feature cards, and ends by showing where to create a free account. Owner 2026-12-02: the Layers tile is gone (its step is dropped); the guide introduces the Guides button first, then the reading profile and ? Cards; Instant Bible Study is shown on the ? Card.",
  "steps": [
   {
    "id": "welcome",
@@ -17,8 +17,8 @@
    "text": "A prophet runs from God, is swallowed by a great fish, and preaches to the enemy city, who all repent. Then he sulks. Most people know the fish. But how many know what the story is really doing? Let's look closer."
   },
   {
-   "id": "tile-layers",
-   "target": "tile-layers",
+   "id": "guides",
+   "target": "help",
    "view": {
     "book": "JON",
     "ch": 1,
@@ -27,10 +27,9 @@
     "fold": "-",
     "zoom": 2
    },
-   "place": "bottom-right",
    "arrow": true,
-   "title": "Three ways in: Layers",
-   "text": "These three cards above the text are Bible Zoom's main ways in. Layers adds coloured bands under the text: ways of reading, the outline, places, people, nature and the original words. Turn on as many or as few as you like."
+   "title": "Your tour guides",
+   "text": "Guides live here: replay this tour any time, or take the full tour of Bible Zoom. Small Quick guides also appear the first time you open a feature."
   },
   {
    "id": "tile-profile",
@@ -100,7 +99,16 @@
    "prompt": "Here is the verse everyone remembers: “Jonah was in the belly of the fish three days and three nights.” The highlighted ? above it is the question button. Your turn: click it to open the ? Card for this verse.",
    "text": "The card sets out the main answers with who holds them: a real event that Jesus took as a sign of his resurrection; a comic, fictional parable; a story about repentance and mercy; a story told with irony. They are listed, not ranked. Scroll to see each one and the works it comes from.",
    "place": "bottom-right",
-   "note": "Question button"
+   "note": "Question button",
+   "keep": true
+  },
+  {
+   "id": "instant-study",
+   "target": "instant-study",
+   "arrow": true,
+   "close": true,
+   "title": "Instant Bible Study",
+   "text": "This button turns the ? Card into a printable study: the texts, every reading, open questions, a prayer and space to write. Ideal for a home group, or on your own. You will find it on layer cards, journeys and any words you select too. Close the card to go on."
   },
   {
    "id": "reception",

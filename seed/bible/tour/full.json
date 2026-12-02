@@ -1,6 +1,6 @@
 {
- "version": 2,
- "about": "The full walkthrough (spec v0.31; kept in v0.45 as the full tour, offered in the account menu). Steps target data-tour attributes; a missing or hidden target shows a centred caption. Edit wording here; no code change needed.",
+ "version": 3,
+ "about": "The full walkthrough (spec v0.31; kept in v0.45 as the full tour). Owner 2026-12-02: introduces the Guides button first, then the reading profile and ? Cards tiles, then the rest; the reader ticks layers themselves and opens one on the reading page; Instant Bible Study is shown on a layer card and on selected words. Steps target data-tour attributes; \"click\" waits for the reader, \"keep\" leaves what the step opened, \"close\" moves on when the card is closed, \"closeLayers\" closes the layer drawer. Edit wording here; no code change needed.",
  "steps": [
   {
    "id": "welcome",
@@ -11,10 +11,55 @@
     "verse": 1,
     "layers": "genre,structure",
     "fold": "-",
-    "zoom": 3
+    "zoom": 2
    },
    "title": "Welcome to Bible Zoom",
-   "text": "See the layers around the text: how it is written, the world it comes from, and how people read it. Let’s explore Genesis 1."
+   "text": "See the layers around the text: how it is written, the world it comes from, and how people have read it. Let's explore Genesis 1 together. Some steps ask you to click: the guide waits for you."
+  },
+  {
+   "id": "guides",
+   "target": "help",
+   "view": {
+    "book": "GEN",
+    "ch": 1,
+    "verse": 1,
+    "layers": "genre,structure",
+    "fold": "-",
+    "zoom": 2
+   },
+   "arrow": true,
+   "title": "Your tour guides",
+   "text": "Guides live here. Replay this tour any time, or take a passage guide such as “Going deeper with Jonah”. Small Quick guides also appear the first time you open a feature."
+  },
+  {
+   "id": "tile-profile",
+   "target": "tile-profile",
+   "view": {
+    "book": "GEN",
+    "ch": 1,
+    "verse": 1,
+    "layers": "genre,structure",
+    "fold": "-",
+    "zoom": 2
+   },
+   "arrow": true,
+   "title": "Your reading profile",
+   "text": "Thirteen short questions about real passages show which of sixteen ways of reading the Bible are closest to yours. A mirror, not a verdict: no way of reading is ranked above another."
+  },
+  {
+   "id": "tile-sticky",
+   "target": "tile-sticky",
+   "view": {
+    "book": "GEN",
+    "ch": 1,
+    "verse": 1,
+    "layers": "genre,structure",
+    "fold": "-",
+    "zoom": 2
+   },
+   "arrow": true,
+   "title": "? Cards: the hard questions",
+   "text": "Each ? Card takes a question people really ask, such as “How long were the days of Genesis 1?”, and sets the main answers side by side, with who holds them and where to read more. Open the list here; cards for this chapter also show above the text."
   },
   {
    "id": "navigate",
@@ -28,7 +73,7 @@
     "zoom": 3
    },
    "title": "Move around the Bible",
-   "text": "Choose a book, chapter and verse, or type a reference like “John 3:16”."
+   "text": "Choose a book and chapter, or type a reference like “John 3:16”. The arrows step to the previous or next passage."
   },
   {
    "id": "zoom",
@@ -46,17 +91,32 @@
   },
   {
    "id": "size",
-   "target": "canvas-head",
+   "target": "version",
    "view": {
     "book": "GEN",
     "ch": 1,
     "verse": 1,
     "layers": "genre,structure",
     "fold": "-",
-    "zoom": 4
+    "zoom": 3
    },
+   "arrow": true,
    "title": "Text size and Bible version",
-   "text": "Make the text larger or smaller here. Click the version, such as KJV, to switch to another Bible."
+   "text": "Make the text larger or smaller with the A buttons, and choose a different Bible from the Version dropdown beside them."
+  },
+  {
+   "id": "reading-view",
+   "target": "reading-view",
+   "view": {
+    "book": "GEN",
+    "ch": 1,
+    "verse": 1,
+    "layers": "genre,structure",
+    "fold": "-",
+    "zoom": 3
+   },
+   "title": "Just read",
+   "text": "Reading view hides the bands and extra tools so the text runs like a page in a book. Click it again to bring the layers back."
   },
   {
    "id": "views",
@@ -67,14 +127,62 @@
     "verse": 1,
     "layers": "genre,structure",
     "fold": "-",
-    "zoom": 4
+    "zoom": 3
    },
-   "title": "Choose a view",
+   "title": "Ready-made views",
    "text": "One tap shows a ready-made set of layers. Tick your own and choose “Save as my view…” to keep them."
   },
   {
-   "id": "layers",
+   "id": "layers-open",
+   "target": "layers-button",
+   "view": {
+    "book": "GEN",
+    "ch": 1,
+    "verse": 1,
+    "layers": "genre,structure",
+    "fold": "-",
+    "zoom": 3
+   },
+   "click": ".bz-layers-btn",
+   "keep": true,
+   "advance": true,
+   "note": "Layers",
+   "title": "Choose your own layers",
+   "prompt": "Every layer is listed in the Layers panel. Your turn: click Layers to open it."
+  },
+  {
+   "id": "tick-nature",
    "target": "layers",
+   "click": ".bz-layer[data-layer=\"nature\"] label",
+   "keep": true,
+   "advance": true,
+   "note": "Nature",
+   "title": "Tick a layer",
+   "prompt": "Layers are grouped by question: how people read it, the world of the text, and how it's written. Your turn: under “The world of the text”, tick Nature."
+  },
+  {
+   "id": "tick-figures",
+   "target": "layers",
+   "click": ".bz-layer[data-layer=\"figures\"] label",
+   "advance": true,
+   "note": "Figures & images",
+   "title": "Tick another",
+   "prompt": "Nature is on. Now tick one more: under “How it's written”, tick Figures & images."
+  },
+  {
+   "id": "band",
+   "target": "layer-card",
+   "closeLayers": true,
+   "click": "[data-tour=\"stave-nature\"] .bz-stave-name",
+   "note": "Nature",
+   "close": true,
+   "title": "Look at your layer on the page",
+   "prompt": "Your layers are now coloured bands on the reading page, lined up with the words. Your turn: click Nature, at the start of its band.",
+   "text": "This card shows what the Nature layer found in these verses (light and darkness, waters, plants and animals) and what it means. Every band opens like this. Close the card when you are ready to go on."
+  },
+  {
+   "id": "readings",
+   "target": "genre-band",
    "view": {
     "book": "GEN",
     "ch": 1,
@@ -83,9 +191,34 @@
     "fold": "-",
     "zoom": 4
    },
-   "title": "Or choose each layer",
-   "text": "Layers are grouped by question: how people read it, the world of the text, and how it’s written. Below the text are the original words and grammar. Open this panel any time with the Layers button.",
-   "action": "open-layers"
+   "title": "Several readings, side by side",
+   "text": "Where readers disagree, each row names its question ({sets}) and shows every reading in its own colour, with who holds it. None is ranked."
+  },
+  {
+   "id": "open-readings",
+   "target": "layer-card",
+   "view": {
+    "book": "GEN",
+    "ch": 1,
+    "verse": 1,
+    "layers": "genre,structure",
+    "fold": "-",
+    "zoom": 4
+   },
+   "click": "[data-tour=\"stave-genre\"] .bz-stave-name",
+   "note": "Ways of reading",
+   "keep": true,
+   "title": "Open the readings",
+   "prompt": "Your turn: click Ways of reading, at the start of its band.",
+   "text": "Each reading of Genesis 1 is set out with its source: who holds it and why. AI suggestions are always labelled."
+  },
+  {
+   "id": "instant-study",
+   "target": "instant-study",
+   "arrow": true,
+   "close": true,
+   "title": "Instant Bible Study",
+   "text": "One click makes a printable PDF from what you are looking at: the text, the readings, open questions, a prayer and space to write. Use it for a home group or on your own. It is on ? Cards, layer cards, journeys and any words you select. Close the card to go on."
   },
   {
    "id": "glance",
@@ -102,35 +235,6 @@
    "text": "At Book and Chapter zoom, this card sums up the passage: its outline, people, places, themes, and where readers disagree."
   },
   {
-   "id": "readings",
-   "target": "genre-band",
-   "view": {
-    "book": "GEN",
-    "ch": 1,
-    "verse": 1,
-    "layers": "genre,structure",
-    "fold": "-",
-    "zoom": 4
-   },
-   "title": "Several readings, side by side",
-   "text": "Where readers disagree, each row names its question ({sets}) and shows every reading in its own colour. None is ranked."
-  },
-  {
-   "id": "card",
-   "target": "reading-guide",
-   "view": {
-    "book": "GEN",
-    "ch": 1,
-    "verse": 1,
-    "layers": "genre,structure",
-    "fold": "-",
-    "zoom": 4
-   },
-   "action": "open-genre",
-   "title": "Open any band",
-   "text": "A band opens with what was found here and what it means, then what commentators from different traditions say about these verses. Each reading shows who holds it, and AI suggestions are always labelled."
-  },
-  {
    "id": "sticky-bits",
    "target": "sticky-bits",
    "view": {
@@ -141,8 +245,8 @@
     "fold": "-",
     "zoom": 4
    },
-   "title": "? Cards: the ? Cards",
-   "text": "Some passages raise questions people struggle with, such as why God allows suffering. ? Cards gathers researched answers for the passage you are reading: what the texts say, why the question arises, and the main readings, each named with who holds it and never ranked."
+   "title": "? Cards for this passage",
+   "text": "The ? Cards about the passage you are reading show here. Each one gathers what the texts say, why the question arises, and the main answers, each named and sourced."
   },
   {
    "id": "highlight",
@@ -157,7 +261,23 @@
    },
    "action": "hl-select",
    "title": "Highlight and add a note",
-   "text": "Click a word, then another, or drag. Type a note if you like, then tap a colour: one tap saves both. You can rename the colours. Highlights need a free account. The tour saves nothing."
+   "text": "Click a word, then another, or drag. Type a note if you like, then tap a colour: one tap saves both. Highlights need a free account. The tour saves nothing."
+  },
+  {
+   "id": "study-words",
+   "target": "instant-study",
+   "arrow": true,
+   "title": "Study any words you choose",
+   "text": "The Study button makes an Instant Bible Study for just the words you selected: their verses, the layers on them, and questions to talk through.",
+   "view": {
+    "book": "GEN",
+    "ch": 1,
+    "verse": 1,
+    "layers": "genre,structure",
+    "fold": "-",
+    "zoom": 4
+   },
+   "action": "hl-select"
   },
   {
    "id": "ask",
@@ -200,7 +320,7 @@
     "zoom": 4
    },
    "title": "Share, and tell us what you think",
-   "text": "Share Bible Zoom or this passage from here. To report a problem or an idea, use Send feedback at the bottom of the page. Replay this tour any time from the ? button."
+   "text": "Share Bible Zoom or this passage from here. To report a problem or an idea, use Send feedback at the bottom of the page. Replay this tour any time from Guides."
   }
  ]
 }
