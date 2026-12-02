@@ -1,6 +1,6 @@
 {
  "schema": "bible-zoom-reading-profile/2",
- "about": "The reading-approach survey (spec v0.43-v0.45; SCOPE-hermeneutics.md parts 2-3). Approach profiles match the approach cards. Results are worked out on the reader's device; nothing is sent. v2 (owner review 2026-11-29, spec v0.46): three axes added (I Israel and the church, J law and gospel, K God speaking today), the tradition question rewritten in plain terms, an optional second answer per question, and for each approach what it means, what it sees and what it can miss.",
+ "about": "The reading-approach survey (spec v0.43-v0.45; SCOPE-hermeneutics.md parts 2-3). Approach profiles match the approach cards. Results are worked out on the reader's device; nothing is sent. v2 (owner review 2026-11-29, spec v0.46): three axes added (I Israel and the church, J law and gospel, K God speaking today), the tradition question rewritten in plain terms, an optional second answer per question, and for each approach what it means, what it sees and what it can miss. Owner 2026-12-02 (tested on 16 reader profiles): ten follow-up questions (\"extras\", one per axis) are asked, up to three, only when the closest approaches are near each other, choosing the axes where they differ most; seven more tie-breakers; Covenantal and Law and gospel moved to the middle of the tradition axis, matching the survey's own description of Reformed and Lutheran readers.",
  "axes": [
   {
    "id": "A",
@@ -258,7 +258,7 @@
    "label": "Law and gospel (Lutheran)",
    "profile": [
     1,
-    -1,
+    0,
     -1,
     2,
     -1,
@@ -279,7 +279,7 @@
    "label": "Covenantal",
    "profile": [
     1,
-    -1,
+    0,
     -1,
     2,
     -1,
@@ -912,6 +912,385 @@
      "text": "It was a step in a long movement that later Scripture carries beyond.",
      "approach": "trajectory",
      "more": "Read the direction Scripture moves in over time, and follow it."
+    }
+   ]
+  },
+  {
+   "pair": [
+    "orthodox",
+    "four-senses"
+   ],
+   "ref": null,
+   "question": "When you look for the deeper meaning of a passage, what guides you most?",
+   "answers": [
+    {
+     "text": "The Church: its worship, its icons and the shared mind of the Fathers.",
+     "approach": "orthodox"
+    },
+    {
+     "text": "A method: the literal sense first, then what it says of Christ, of how to live, and of the end.",
+     "approach": "four-senses"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "catholic",
+    "four-senses"
+   ],
+   "ref": null,
+   "question": "How do you find the deeper meaning of a passage?",
+   "answers": [
+    {
+     "text": "The Church's teaching, read alongside careful modern scholarship.",
+     "approach": "catholic"
+    },
+    {
+     "text": "The old fourfold method: literal, allegorical, moral and the end of all things.",
+     "approach": "four-senses"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "covenantal",
+    "christ-centred"
+   ],
+   "ref": null,
+   "question": "What ties the Bible together most for you?",
+   "answers": [
+    {
+     "text": "God's covenants: one covenant of grace, from Abraham to the new covenant.",
+     "approach": "covenantal"
+    },
+    {
+     "text": "The history of redemption, with every part pointing to Christ.",
+     "approach": "christ-centred"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "grammatical-historical",
+    "covenantal"
+   ],
+   "ref": null,
+   "question": "What matters most when you study a passage?",
+   "answers": [
+    {
+     "text": "Its words, grammar and historical setting: what the author meant.",
+     "approach": "grammatical-historical"
+    },
+    {
+     "text": "Where it stands in God's covenants with his people.",
+     "approach": "covenantal"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "narrative",
+    "trajectory"
+   ],
+   "ref": null,
+   "question": "What draws you most when you read the Bible?",
+   "answers": [
+    {
+     "text": "Its stories: plot, character and the art of how they are told.",
+     "approach": "narrative"
+    },
+    {
+     "text": "Where its teaching is heading, beyond its own time.",
+     "approach": "trajectory"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "christ-centred",
+    "trajectory"
+   ],
+   "ref": null,
+   "question": "What is the key to reading a hard passage?",
+   "answers": [
+    {
+     "text": "Seeing how it points to Christ.",
+     "approach": "christ-centred"
+    },
+    {
+     "text": "Seeing the direction it moves in, and following it further.",
+     "approach": "trajectory"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "narrative",
+    "canonical"
+   ],
+   "ref": null,
+   "question": "What do you notice first in a passage?",
+   "answers": [
+    {
+     "text": "How the story is told: its plot, characters and craft.",
+     "approach": "narrative"
+    },
+    {
+     "text": "How it fits the whole Bible in its final shape.",
+     "approach": "canonical"
+    }
+   ]
+  }
+ ],
+ "extras": [
+  {
+   "id": "x1",
+   "axis": "A",
+   "ref": "PHP 4:13",
+   "question": "“I can do all things through him who strengthens me.” How do you read it?",
+   "answers": [
+    {
+     "text": "Whatever I face, Christ will give me the strength to do it.",
+     "score": -2,
+     "more": "The verse as a direct promise to the reader today."
+    },
+    {
+     "text": "It is true for every believer, though Paul had something particular in mind.",
+     "score": 0
+    },
+    {
+     "text": "Paul is talking about being content in need and in plenty (4:11–12), so I start there.",
+     "score": 1
+    },
+    {
+     "text": "It is Paul's contentment in prison; it is not a promise of success.",
+     "score": 2,
+     "more": "Meaning is fixed by what the author meant in his setting."
+    }
+   ]
+  },
+  {
+   "id": "x2",
+   "axis": "B",
+   "ref": null,
+   "question": "Should the creeds and the Church's teaching shape how you read the Bible?",
+   "answers": [
+    {
+     "text": "Only where they repeat Scripture: I read the Bible itself.",
+     "score": -2,
+     "more": "Scripture alone is the authority; creeds are useful only as far as they agree with it."
+    },
+    {
+     "text": "They are a trusted summary I read with, but I test them by Scripture.",
+     "score": 0
+    },
+    {
+     "text": "Yes: they mark out the boundaries of a faithful reading.",
+     "score": 1
+    },
+    {
+     "text": "Yes: Scripture and the Church's living tradition interpret each other.",
+     "score": 2,
+     "more": "Typical of Catholic and Orthodox readers: Scripture is read within the Church that received it."
+    }
+   ]
+  },
+  {
+   "id": "x3",
+   "axis": "C",
+   "ref": "DEU 34:5",
+   "question": "“So Moses the servant of the LORD died there in Moab.” Who wrote the five books of Moses?",
+   "answers": [
+    {
+     "text": "Moses wrote them; someone such as Joshua added the account of his death.",
+     "score": -2
+    },
+    {
+     "text": "Mostly Moses, with some later updating and editing.",
+     "score": -1
+    },
+    {
+     "text": "I read the books as we have them; exactly who wrote them matters less.",
+     "score": 0,
+     "more": "Attention goes to the final form of the text rather than to how it was made."
+    },
+    {
+     "text": "They were put together over centuries from several earlier sources.",
+     "score": 2,
+     "more": "The view of most critical scholars since the 19th century."
+    }
+   ]
+  },
+  {
+   "id": "x4",
+   "axis": "D",
+   "ref": "ISA 53:5",
+   "question": "“He was wounded for our transgressions.” Who is Isaiah 53 about?",
+   "answers": [
+    {
+     "text": "The servant in Isaiah's own day: Israel, or a prophet.",
+     "score": -2,
+     "more": "Each book is read first, and finally, on its own terms."
+    },
+    {
+     "text": "First Isaiah's servant; Christians also rightly see Jesus in it.",
+     "score": 0
+    },
+    {
+     "text": "A prophecy fulfilled in Jesus, read alongside its first meaning.",
+     "score": 1
+    },
+    {
+     "text": "Jesus: the whole of Scripture is finally about Christ.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "x5",
+   "axis": "E",
+   "ref": "GAL 4:24",
+   "question": "Paul calls the story of Sarah and Hagar an allegory. Can a Bible story carry more than one meaning?",
+   "answers": [
+    {
+     "text": "No: each passage has one meaning, the one its author intended.",
+     "score": -2
+    },
+    {
+     "text": "One main meaning, with applications that follow from it.",
+     "score": 0
+    },
+    {
+     "text": "Sometimes, where Scripture itself reads a story as a figure.",
+     "score": 1
+    },
+    {
+     "text": "Yes: a passage can speak of history, of Christ, of how to live and of the end, all at once.",
+     "score": 2,
+     "more": "The four senses of Scripture: literal, allegorical, moral and anagogical."
+    }
+   ]
+  },
+  {
+   "id": "x6",
+   "axis": "F",
+   "ref": "1CO 14:34",
+   "question": "“Women should keep silent in the churches.” What do you do with it today?",
+   "answers": [
+    {
+     "text": "It still applies as written.",
+     "score": -2
+    },
+    {
+     "text": "The principle of order in worship stays; the details were for that church.",
+     "score": -1
+    },
+    {
+     "text": "It answered a local problem; elsewhere Paul expects women to pray and prophesy.",
+     "score": 1
+    },
+    {
+     "text": "The gospel's direction (Galatians 3:28) leads beyond it, and we follow that.",
+     "score": 2,
+     "more": "A trajectory or redemptive-movement reading."
+    }
+   ]
+  },
+  {
+   "id": "x7",
+   "axis": "H",
+   "ref": "2TI 3:16",
+   "question": "“All Scripture is breathed out by God.” What does that mean for a hard verse?",
+   "answers": [
+    {
+     "text": "Every word is God's word, so a hard verse is still right as written.",
+     "score": -2
+    },
+    {
+     "text": "It is God's word, written in human ways that need careful reading.",
+     "score": -1
+    },
+    {
+     "text": "God speaks through it all, but not every verse speaks with the same voice.",
+     "score": 0
+    },
+    {
+     "text": "It is human witness to God; some of it reflects its writers' limits.",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "id": "x8",
+   "axis": "I",
+   "ref": "ROM 11:26",
+   "question": "“And so all Israel will be saved.” Who is Paul talking about?",
+   "answers": [
+    {
+     "text": "The whole people of God, Jew and Gentile, in Christ.",
+     "score": -2
+    },
+    {
+     "text": "Many Jewish people will come to Christ, joining one people of God.",
+     "score": -1
+    },
+    {
+     "text": "Paul's hope for his own people; I would not build a timetable on it.",
+     "score": 0
+    },
+    {
+     "text": "God still has a distinct future for the Jewish people as a nation.",
+     "score": 2,
+     "more": "Typical of dispensational readers, and of many Messianic Jewish readers."
+    }
+   ]
+  },
+  {
+   "id": "x9",
+   "axis": "J",
+   "ref": "ROM 7:12",
+   "question": "“The law is holy, and the commandment is holy and righteous and good.” How do law and gospel relate?",
+   "answers": [
+    {
+     "text": "The law shows my sin; only the gospel saves. I keep the two clearly apart.",
+     "score": 2,
+     "more": "The Lutheran distinction between law and gospel."
+    },
+    {
+     "text": "The law shows sin, and also guides the forgiven life.",
+     "score": 0
+    },
+    {
+     "text": "God's commands are good gifts for living well.",
+     "score": -1
+    },
+    {
+     "text": "Law and grace are one covenant gift: God saves, then shows how to live.",
+     "score": -2
+    }
+   ]
+  },
+  {
+   "id": "x10",
+   "axis": "K",
+   "ref": "ISA 43:19",
+   "question": "In a hard week a friend sends you “Behold, I am doing a new thing.” How do you take it?",
+   "answers": [
+    {
+     "text": "It is God's word to me for this week.",
+     "score": 2
+    },
+    {
+     "text": "It may be God's encouragement, but I read what it meant for the exiles first.",
+     "score": 0
+    },
+    {
+     "text": "A kind thought; the verse is about Israel's return from exile.",
+     "score": -1
+    },
+    {
+     "text": "Using it this way takes it out of its context.",
+     "score": -2
     }
    ]
   }
