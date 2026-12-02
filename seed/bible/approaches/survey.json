@@ -1,6 +1,6 @@
 {
  "schema": "bible-zoom-reading-profile/2",
- "about": "The reading-approach survey (spec v0.43-v0.45; SCOPE-hermeneutics.md parts 2-3). Approach profiles match the approach cards. Results are worked out on the reader's device; nothing is sent. v2 (owner review 2026-11-29, spec v0.46): three axes added (I Israel and the church, J law and gospel, K God speaking today), the tradition question rewritten in plain terms, an optional second answer per question, and for each approach what it means, what it sees and what it can miss. Owner 2026-12-02 (tested on 16 reader profiles): ten follow-up questions (\"extras\", one per axis) are asked, up to three, only when the closest approaches are near each other, choosing the axes where they differ most; seven more tie-breakers; Covenantal and Law and gospel moved to the middle of the tradition axis, matching the survey's own description of Reformed and Lutheran readers.",
+ "about": "The reading-approach survey (spec v0.43-v0.45; SCOPE-hermeneutics.md parts 2-3). Approach profiles match the approach cards. Results are worked out on the reader's device; nothing is sent. v2 (owner review 2026-11-29, spec v0.46): three axes added (I Israel and the church, J law and gospel, K God speaking today), the tradition question rewritten in plain terms, an optional second answer per question, and for each approach what it means, what it sees and what it can miss. Owner 2026-12-02 (tested on 16 reader profiles): ten follow-up questions (\"extras\", one per axis) are asked, up to three, only when the closest approaches are near each other, choosing the axes where they differ most; seven more tie-breakers; Covenantal and Law and gospel moved to the middle of the tradition axis, matching the survey's own description of Reformed and Lutheran readers. Owner 2026-12-02 (v3 scales, accepted from docs/READING-PROFILE-SCALES-PROPOSAL.md): K reframed as The Spirit and experience; new scales L (How it is told) and M (Did it happen as told), with core and follow-up questions; a 17th approach, Pentecostal and charismatic (proponents to verify before its card is written); two more tie-breakers.",
  "axes": [
   {
    "id": "A",
@@ -58,9 +58,21 @@
   },
   {
    "id": "K",
-   "label": "God speaking today",
-   "low": "through what the text meant",
-   "high": "through verses that speak to me now"
+   "label": "The Spirit and experience",
+   "low": "the text's meaning is enough",
+   "high": "the Spirit speaks now, through the text and experience"
+  },
+  {
+   "id": "L",
+   "label": "How it is told",
+   "low": "what it teaches matters most",
+   "high": "how it is told is part of the meaning"
+  },
+  {
+   "id": "M",
+   "label": "Did it happen as told",
+   "low": "events happened as told",
+   "high": "truth told through story and symbol"
   }
  ],
  "approaches": [
@@ -77,7 +89,9 @@
     -2,
     0,
     0,
-    2
+    2,
+    -1,
+    -2
    ],
    "summary": "Reading a verse for what it seems to say to me, today, without first asking about its setting.",
    "card_id": "approach-impression",
@@ -98,7 +112,9 @@
     -2,
     0,
     0,
-    -1
+    -1,
+    -1,
+    -2
    ],
    "summary": "A text means what its human author meant to its first readers, found through language, grammar and history.",
    "card_id": "approach-grammatical-historical",
@@ -119,7 +135,9 @@
     2,
     0,
     -1,
-    -2
+    -2,
+    0,
+    2
    ],
    "summary": "The Bible read as ancient documents: how each text came to be, and what it meant in its own time.",
    "card_id": "approach-historical-critical",
@@ -140,7 +158,9 @@
     -1,
     -1,
     0,
-    -1
+    -1,
+    1,
+    0
    ],
    "summary": "Each text read in its final form, within the whole collection of Scripture as the community received it.",
    "card_id": "approach-canonical",
@@ -159,6 +179,8 @@
     0,
     0,
     -2,
+    -1,
+    0,
     -1,
     0,
     -1
@@ -182,7 +204,9 @@
     -1,
     -1,
     -1,
-    0
+    0,
+    0,
+    -1
    ],
    "summary": "A literal sense and three spiritual senses: about Christ and the Church, how to live, and our final hope.",
    "card_id": "approach-four-senses",
@@ -203,7 +227,9 @@
     0,
     2,
     -2,
-    -1
+    -1,
+    1,
+    0
    ],
    "summary": "Scripture read with the Oral Torah and the rabbis, from the plain sense to deeper senses.",
    "card_id": "approach-jewish",
@@ -224,6 +250,8 @@
     -1,
     -1,
     -1,
+    0,
+    0,
     0
    ],
    "summary": "Scripture read with Tradition and the Church's teaching, attending to the writers' intent and the unity of Scripture.",
@@ -245,7 +273,9 @@
     -1,
     -1,
     -1,
-    0
+    0,
+    0,
+    -1
    ],
    "summary": "Scripture read within the Church's living tradition, with the Fathers and the liturgy, as a path to communion with God.",
    "card_id": "approach-orthodox",
@@ -266,7 +296,9 @@
     -2,
     -1,
     2,
-    -1
+    -1,
+    -1,
+    -2
    ],
    "summary": "Every passage heard as law (God's demand) or gospel (God's promise in Christ).",
    "card_id": "approach-law-and-gospel",
@@ -287,7 +319,9 @@
     -2,
     -2,
     0,
-    -1
+    -1,
+    -1,
+    -2
    ],
    "summary": "The Bible read through the covenants God makes, ending in the new covenant in Christ.",
    "card_id": "approach-covenantal",
@@ -308,7 +342,9 @@
     -2,
     2,
     1,
-    -1
+    -1,
+    -2,
+    -2
    ],
    "summary": "Scripture read consistently literally, keeping God's purposes for Israel and the Church distinct.",
    "card_id": "approach-dispensational",
@@ -329,7 +365,9 @@
     0,
     0,
     0,
-    0
+    0,
+    2,
+    1
    ],
    "summary": "The Bible read as literature: plot, character, dialogue and form carry its meaning.",
    "card_id": "approach-narrative",
@@ -350,7 +388,9 @@
     -1,
     0,
     0,
-    -1
+    -1,
+    0,
+    0
    ],
    "summary": "Some texts move beyond their culture, and readers follow that direction.",
    "card_id": "approach-trajectory",
@@ -371,6 +411,8 @@
     1,
     0,
     -1,
+    1,
+    0,
     1
    ],
    "summary": "The Bible read from the side of the poor, of women and of the oppressed.",
@@ -392,13 +434,38 @@
     2,
     -1,
     0,
-    -1
+    -1,
+    0,
+    1
    ],
    "summary": "Scripture as an inspired but human witness, with the God revealed in Jesus as the test for every portrait of God.",
    "card_id": "approach-christ-as-criterion",
    "means": "You test everything said about God by what God is like in Jesus, especially at the cross.",
    "sees": "It takes Jesus as the clearest picture of God and faces violent texts honestly.",
    "misses": "Others ask whether it sets parts of Scripture against others and how it decides what is 'Christlike'."
+  },
+  {
+   "id": "pentecostal",
+   "label": "Pentecostal and charismatic",
+   "profile": [
+    0,
+    -1,
+    -2,
+    1,
+    0,
+    0,
+    -2,
+    1,
+    -1,
+    2,
+    1,
+    -2
+   ],
+   "summary": "The Spirit who inspired Scripture speaks through it today, to a community that expects God to act; experience and testimony are weighed against the Word.",
+   "card_id": "approach-pentecostal",
+   "means": "You read expecting the Spirit to make the text live now, and you let your experience of God and the church's testimony shape and test your reading.",
+   "sees": "It takes seriously that Scripture is read with the same Spirit who inspired it, and keeps reading prayerful, communal and expectant.",
+   "misses": "Experience can be read into the text; Pentecostal scholars themselves stress testing every impression by the meaning of Scripture and the wider church."
   }
  ],
  "core": [
@@ -679,6 +746,58 @@
      "text": "God guides through what a passage means, not through verses that happen to fit.",
      "score": -2,
      "more": "God speaks through what Scripture actually teaches, read in context, not through verses picked for a situation. Typical of Reformed and scholarly readers."
+    }
+   ]
+  },
+  {
+   "id": "q11",
+   "axis": "L",
+   "ref": "GEN 22:1",
+   "question": "The story of Abraham and Isaac never says what Abraham felt. What do you make of that?",
+   "answers": [
+    {
+     "text": "It doesn't matter: what counts is what happened and what it teaches.",
+     "score": -2,
+     "more": "The message and the events matter most; the way the story is written is a vehicle for them."
+    },
+    {
+     "text": "The events and the lesson come first; the way it is written is secondary.",
+     "score": -1
+    },
+    {
+     "text": "The silence looks deliberate: it makes us feel the weight of it.",
+     "score": 1
+    },
+    {
+     "text": "How the story is told is part of what it means: its silences, repetitions and pace.",
+     "score": 2,
+     "more": "Narrative and literary readers attend to the craft of a passage (plot, character, gaps and repetition) as part of its meaning."
+    }
+   ]
+  },
+  {
+   "id": "q12",
+   "axis": "M",
+   "ref": "JON 1:17",
+   "question": "“The LORD provided a great fish to swallow Jonah.” Did it happen?",
+   "answers": [
+    {
+     "text": "Yes, just as it is told.",
+     "score": -2,
+     "more": "The event happened as the text describes it."
+    },
+    {
+     "text": "Yes, though it is told in a heightened way.",
+     "score": -1
+    },
+    {
+     "text": "It may or may not have; the message is the same either way.",
+     "score": 0
+    },
+    {
+     "text": "It is a story told to teach, not a report of events.",
+     "score": 2,
+     "more": "The truth of the passage is carried by the story, as in a parable, rather than by a historical claim."
     }
    ]
   }
@@ -1040,6 +1159,42 @@
      "approach": "canonical"
     }
    ]
+  },
+  {
+   "pair": [
+    "impression",
+    "pentecostal"
+   ],
+   "ref": null,
+   "question": "When a verse speaks to you powerfully, what do you do next?",
+   "answers": [
+    {
+     "text": "I take it to heart as God speaking to me.",
+     "approach": "impression"
+    },
+    {
+     "text": "I test it with Scripture as a whole and with my church, expecting the Spirit to confirm it.",
+     "approach": "pentecostal"
+    }
+   ]
+  },
+  {
+   "pair": [
+    "narrative",
+    "pentecostal"
+   ],
+   "ref": null,
+   "question": "What brings a Bible story alive for you?",
+   "answers": [
+    {
+     "text": "Its craft: how the story is told, its characters and turns.",
+     "approach": "narrative"
+    },
+    {
+     "text": "The Spirit making it real now, as the same God acts among us.",
+     "approach": "pentecostal"
+    }
+   ]
   }
  ],
  "extras": [
@@ -1291,6 +1446,47 @@
     {
      "text": "Using it this way takes it out of its context.",
      "score": -2
+    }
+   ]
+  },
+  {
+   "id": "x11",
+   "axis": "L",
+   "ref": "MRK 11:12",
+   "question": "Mark tells of the fig tree, then Jesus in the temple, then the withered fig tree. Why tell it this way?",
+   "answers": [
+    {
+     "text": "That is the order in which it happened.",
+     "score": -2
+    },
+    {
+     "text": "Probably to link the two events.",
+     "score": 0
+    },
+    {
+     "text": "The framing is the message: the fig tree explains what happens in the temple.",
+     "score": 2,
+     "more": "Mark often 'sandwiches' one story inside another so that each explains the other."
+    }
+   ]
+  },
+  {
+   "id": "x12",
+   "axis": "M",
+   "ref": "GEN 5:27",
+   "question": "“Methuselah lived 969 years.” How do you take the ages in Genesis?",
+   "answers": [
+    {
+     "text": "He lived that long.",
+     "score": -2
+    },
+    {
+     "text": "Real people, but the ages may be counted differently from ours.",
+     "score": -1
+    },
+    {
+     "text": "The numbers carry meaning; they are not meant as ages.",
+     "score": 2
     }
    ]
   }
