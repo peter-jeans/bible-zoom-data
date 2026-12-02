@@ -3,6 +3,1012 @@
  "source": "Bible Zoom app (Base44), approved study cards",
  "cards": [
   {
+   "card_id": "alternatives-to-violence",
+   "kind": "question",
+   "title": "Alternatives to violence",
+   "passages": [
+    "ISA 2:4",
+    "MAT 5:9",
+    "MAT 5:38-42",
+    "ROM 12:18-21"
+   ],
+   "traditions": [
+    "baptist",
+    "protestant",
+    "catholic"
+   ],
+   "content": {
+    "topic": "violence-and-war",
+    "support": false,
+    "question": "Isaiah sees swords beaten into plowshares, and Jesus blesses the peacemakers. What alternatives to violence does the Bible encourage, and are they always enough when innocent people are under attack?",
+    "phrasings": [
+     "christian nonviolence",
+     "alternatives to war bible",
+     "blessed are the peacemakers meaning",
+     "is nonviolence always right",
+     "duty to protect the innocent",
+     "turn the other cheek nonviolent resistance"
+    ],
+    "texts": "“Blessed are the peacemakers, for they shall be called children of God” (Matthew 5:9). “They shall beat their swords into plowshares, and their spears into pruning hooks” (Isaiah 2:4). “If it is possible, as much as it is up to you, be at peace with all men” (Romans 12:18).",
+    "arises": "Nonviolent movements have changed societies, yet some atrocities have been stopped only by force. Christians differ on whether peacemaking is always enough, and what is owed to those under attack.",
+    "prompts": [
+     "Is nonviolence always morally preferable?",
+     "What responsibilities do Christians have when innocent people are being attacked?",
+     "Can refusing to intervene sometimes cause greater harm?"
+    ],
+    "readings": [
+     {
+      "title": "Nonviolent resistance is love in action",
+      "traditions": [
+       "Baptist",
+       "Protestant"
+      ],
+      "summary": "Love for enemies is not weakness but power: nonviolent resistance confronts injustice openly, refuses to hate, and seeks to win the opponent over rather than defeat them.",
+      "key_texts": [
+       "MAT 5:44",
+       "ROM 12:21"
+      ],
+      "strengths": "Proved in the civil rights movement, where it changed laws and hearts.",
+      "questions": "Others ask whether it can work against regimes that do not care about public conscience.",
+      "proponents": [
+       {
+        "name": "Martin Luther King Jr.",
+        "work": "Strength to Love (the sermon “Loving Your Enemies”)",
+        "year": "1963"
+       }
+      ]
+     },
+     {
+      "title": "Jesus' third way: neither fight nor flee",
+      "traditions": [
+       "Protestant"
+      ],
+      "summary": "Turning the other cheek, giving the cloak and going the second mile were creative acts that took back dignity from an oppressor without violence. Jesus offers a third way between passivity and violence.",
+      "key_texts": [
+       "MAT 5:38-42"
+      ],
+      "strengths": "Shows how the sayings could work as active resistance in their first setting.",
+      "questions": "Some scholars question parts of the historical reconstruction behind it.",
+      "proponents": [
+       {
+        "name": "Walter Wink",
+        "work": "Engaging the Powers",
+        "year": "1992"
+       }
+      ]
+     },
+     {
+      "title": "Practices that make peace before war comes",
+      "traditions": [
+       "Baptist",
+       "Ecumenical"
+      ],
+      "summary": "Christians from both just-war and pacifist traditions can join in practices that prevent war: supporting nonviolent direct action, taking independent initiatives to reduce threat, cooperative conflict resolution, acknowledging responsibility and seeking repentance and forgiveness, advancing human rights and justice, and strengthening international cooperation.",
+      "key_texts": [
+       "MAT 5:9",
+       "ISA 2:4"
+      ],
+      "strengths": "Moves the question from when to fight to how to prevent fighting.",
+      "questions": "Others ask what should be done when prevention has failed.",
+      "proponents": [
+       {
+        "name": "Glen Stassen",
+        "work": "Just Peacemaking: Ten Practices for Abolishing War (editor)",
+        "year": "1998"
+       }
+      ]
+     },
+     {
+      "title": "Defending others can be a grave duty",
+      "traditions": [
+       "Catholic"
+      ],
+      "summary": "Peacemaking comes first, and those who renounce violence bear witness to love. But defending the lives of others can be not only a right but a grave duty for those responsible for them, so refusing to protect can itself be a failure of love.",
+      "key_texts": [
+       "LUK 10:30-37",
+       "JAS 4:17"
+      ],
+      "strengths": "Holds the witness of nonviolence and the duty to protect together.",
+      "questions": "Pacifists ask whether this duty is too quickly invoked by those in power.",
+      "proponents": [
+       {
+        "name": "Catholic Catechism",
+        "work": "Catechism of the Catholic Church, paragraphs 2265 and 2306",
+        "year": "1992"
+       }
+      ]
+     }
+    ],
+    "further": [
+     {
+      "label": "Catechism 2263-2265, Legitimate defense (Vatican)",
+      "url": "https://www.vatican.va/archive/ENG0015/__P7Z.HTM"
+     }
+    ]
+   },
+   "version": 1,
+   "approved": "2026-12-01T22:20:00.000Z",
+   "hash": "df582cfd49e3d2461803ae14dc9323a543017a67c02abdc350b9f9f6ce3534d9"
+  },
+  {
+   "card_id": "faithfulness-when-a-life-is-at-stake",
+   "kind": "question",
+   "title": "What would faithfulness look like?",
+   "passages": [
+    "MIC 6:8",
+    "MAT 5:44",
+    "LUK 10:25-37",
+    "JHN 13:34-35"
+   ],
+   "traditions": [
+    "orthodox",
+    "protestant",
+    "anabaptist"
+   ],
+   "content": {
+    "topic": "violence-and-war",
+    "support": true,
+    "question": "Micah asks us to act justly, love mercy and walk humbly with God, and the Samaritan stops to help a man left half dead. What would faithfulness to Jesus look like for a Christian facing a real decision about taking human life?",
+    "phrasings": [
+     "christian facing decision to kill",
+     "principles intentions or consequences",
+     "what would jesus do war",
+     "christian ethics moral frameworks",
+     "faithfulness and violence",
+     "every option morally compromised"
+    ],
+    "texts": "“What does Yahweh require of you, but to act justly, to love mercy, and to walk humbly with your God?” (Micah 6:8). “By this everyone will know that you are my disciples, if you have love for one another” (John 13:35).",
+    "arises": "Soldiers, police, doctors and ordinary people sometimes face choices where lives are at stake. Christians weigh such choices differently: by fixed principles, by intentions, by consequences, or by the kind of people they are becoming.",
+    "prompts": [
+     "What if protecting one person requires harming another?",
+     "Should moral decisions be based primarily on principles, intentions or consequences?",
+     "How should Christians respond when every available option appears morally compromised?"
+    ],
+    "readings": [
+     {
+      "title": "Keep the command whatever the cost",
+      "traditions": [
+       "Christian pacifism"
+      ],
+      "summary": "Faithfulness means obeying Jesus' command not to resist evil with violence, without calculating outcomes. The consequences belong to God; the disciple's part is to refuse to kill.",
+      "key_texts": [
+       "MAT 5:39",
+       "MAT 5:44"
+      ],
+      "strengths": "Takes Jesus' words as plain commands, not ideals to be weighed.",
+      "questions": "Others ask whether ignoring consequences can itself be a failure of love.",
+      "proponents": [
+       {
+        "name": "Leo Tolstoy",
+        "work": "The Kingdom of God Is Within You",
+        "year": "1894"
+       }
+      ]
+     },
+     {
+      "title": "Love weighs the consequences",
+      "traditions": [
+       "Protestant"
+      ],
+      "summary": "Love is the only absolute; rules are guides. In each situation the loving act is the one that does the most good for the people affected, which may in rare cases include using force.",
+      "key_texts": [
+       "LUK 10:25-37",
+       "ROM 13:10"
+      ],
+      "strengths": "Puts the actual good of people at the centre of decisions.",
+      "questions": "Others ask whether this leaves too much to the judgement of the moment.",
+      "proponents": [
+       {
+        "name": "Joseph Fletcher",
+        "work": "Situation Ethics: The New Morality",
+        "year": "1966"
+       }
+      ]
+     },
+     {
+      "title": "Become people who can act faithfully",
+      "traditions": [
+       "Methodist",
+       "Anabaptist"
+      ],
+      "summary": "Hard decisions are shaped long before they come, by the habits and community that form us. The church forms people of patience and peace, whose character shows in how they act when lives are at stake.",
+      "key_texts": [
+       "JHN 13:34-35",
+       "MIC 6:8"
+      ],
+      "strengths": "Looks beyond the moment of decision to the formation of character.",
+      "questions": "Others ask what such a person should actually do when the moment comes.",
+      "proponents": [
+       {
+        "name": "Stanley Hauerwas",
+        "work": "The Peaceable Kingdom: A Primer in Christian Ethics",
+        "year": "1983"
+       }
+      ]
+     },
+     {
+      "title": "Repentance even for necessary acts",
+      "traditions": [
+       "Eastern Orthodox"
+      ],
+      "summary": "Even when taking life seems unavoidable, it remains a wound that calls for repentance and healing. Faithfulness includes confessing what was done and seeking restoration, not only deciding well.",
+      "key_texts": [
+       "MIC 6:8",
+       "MAT 5:22"
+      ],
+      "strengths": "Gives a pastoral path for those who have had to make such decisions.",
+      "questions": "Others ask why a right choice should call for repentance.",
+      "proponents": [
+       {
+        "name": "Basil of Caesarea",
+        "work": "Letter 188 (First Canonical Letter), canon 13",
+        "year": "374"
+       }
+      ]
+     }
+    ],
+    "further": []
+   },
+   "version": 1,
+   "approved": "2026-12-01T22:20:00.000Z",
+   "hash": "d0d3c5b09257558d4846328fa5c28a6064b3cadc516463c03b52173a7a41e88b"
+  },
+  {
+   "card_id": "is-killing-in-war-murder",
+   "kind": "question",
+   "title": "Is war ever justified?",
+   "passages": [
+    "EXO 20:13",
+    "ECC 3:8",
+    "MAT 5:21-22",
+    "ROM 13:1-4"
+   ],
+   "traditions": [
+    "early-church",
+    "orthodox",
+    "catholic"
+   ],
+   "content": {
+    "topic": "violence-and-war",
+    "support": false,
+    "question": "The commandment says “You shall not murder”, and Jesus traces murder back to anger in the heart. Yet Ecclesiastes speaks of “a time for war”. Can killing in war ever be morally justified, and is it different from murder?",
+    "phrasings": [
+     "is killing in war murder",
+     "thou shalt not kill war",
+     "you shall not murder soldiers",
+     "is war ever justified christian",
+     "can killing be justified",
+     "killing versus murder bible"
+    ],
+    "texts": "“You shall not murder” (Exodus 20:13). “A time for war, and a time for peace” (Ecclesiastes 3:8). Jesus warns that “everyone who is angry with his brother without a cause will be in danger of the judgment” (Matthew 5:22).",
+    "arises": "The Hebrew word in the commandment usually means unlawful killing, but Jesus deepens the command to the heart. Christians differ over whether a soldier's killing is a different act from murder, or the same act in a hard situation.",
+    "prompts": [
+     "Is killing in warfare morally different from murder?",
+     "Does defending innocent people justify taking another life?",
+     "Can an action be necessary but still morally wrong?"
+    ],
+    "readings": [
+     {
+      "title": "Killing under lawful authority is not murder",
+      "traditions": [
+       "Early church",
+       "Catholic",
+       "Protestant"
+      ],
+      "summary": "God's command against killing has exceptions that God himself makes: those who wage war under public authority, or put criminals to death by just laws, act as the sword in the hand of another and do not break the commandment.",
+      "key_texts": [
+       "ROM 13:4",
+       "EXO 20:13"
+      ],
+      "strengths": "Reads the commandment alongside the many texts in which God authorises judgement and war.",
+      "questions": "Others ask whether this lets the state decide too easily what counts as murder.",
+      "proponents": [
+       {
+        "name": "Augustine of Hippo",
+        "work": "The City of God, Book I, chapter 21",
+        "year": "c. 413"
+       }
+      ]
+     },
+     {
+      "title": "Christians may not kill, even as soldiers",
+      "traditions": [
+       "Early church",
+       "Anabaptist"
+      ],
+      "summary": "When Jesus disarmed Peter he disarmed every soldier. A Christian cannot carry the sword that the Lord has taken away, whatever the state commands.",
+      "key_texts": [
+       "MAT 26:52",
+       "MAT 5:21-22"
+      ],
+      "strengths": "Takes Jesus' command and example as binding on every follower, as several early writers did.",
+      "questions": "Others point out that John the Baptist and Jesus met soldiers without telling them to leave the army.",
+      "proponents": [
+       {
+        "name": "Tertullian",
+        "work": "On Idolatry, chapter 19",
+        "year": "c. 200"
+       }
+      ]
+     },
+     {
+      "title": "Not murder, yet hands are not clean",
+      "traditions": [
+       "Eastern Orthodox"
+      ],
+      "summary": "Killing in war was not counted as murder by the early fathers, but it still wounds the soul. Basil advised that those who had killed in war keep away from communion for a time, as a sign that even necessary killing needs healing and repentance.",
+      "key_texts": [
+       "ECC 3:8",
+       "MAT 5:22"
+      ],
+      "strengths": "Holds together the need to defend others and the cost of taking life, and gives a path of healing.",
+      "questions": "Others ask why an act that is not a sin should need penance.",
+      "proponents": [
+       {
+        "name": "Basil of Caesarea",
+        "work": "Letter 188 (First Canonical Letter), canon 13",
+        "year": "374"
+       }
+      ]
+     }
+    ],
+    "further": [
+     {
+      "label": "Augustine, City of God I.21 (New Advent)",
+      "url": "https://www.newadvent.org/fathers/120101.htm"
+     },
+     {
+      "label": "Basil, Letter 188, canon 13 (New Advent)",
+      "url": "https://www.newadvent.org/fathers/3202188.htm"
+     },
+     {
+      "label": "Tertullian, On Idolatry 19 (New Advent)",
+      "url": "https://www.newadvent.org/fathers/0302.htm"
+     }
+    ]
+   },
+   "version": 1,
+   "approved": "2026-12-01T22:20:00.000Z",
+   "hash": "35c7a460ab55c7400e1beef7ca1b88b590851f46995f7cc1d59a26ffad468f91"
+  },
+  {
+   "card_id": "is-taking-a-life-ever-the-lesser-evil",
+   "kind": "question",
+   "title": "Is taking a life ever the lesser evil?",
+   "passages": [
+    "EXO 1:15-21",
+    "JHN 15:13",
+    "ROM 3:8",
+    "JAS 4:17"
+   ],
+   "traditions": [
+    "catholic",
+    "lutheran",
+    "evangelical"
+   ],
+   "content": {
+    "topic": "violence-and-war",
+    "support": false,
+    "question": "Paul rejects the saying “Let’s do evil, that good may come”, yet James says that knowing the good and not doing it is sin. Is it ever right to take a human life to prevent greater harm?",
+    "phrasings": [
+     "lesser of two evils christian",
+     "is it right to kill to save lives",
+     "do evil that good may come",
+     "moral dilemma bible",
+     "greater good killing",
+     "double effect self defence"
+    ],
+    "texts": "Paul rejects the saying “Let’s do evil, that good may come” (Romans 3:8). “To him therefore who knows to do good and doesn’t do it, to him it is sin” (James 4:17). The Hebrew midwives “feared God, and didn’t do what the king of Egypt commanded them” (Exodus 1:17).",
+    "arises": "Some situations seem to offer no clean choice. Christians differ on whether there are acts never permitted, whatever the outcome, or whether faithfulness sometimes means choosing the least harmful path.",
+    "prompts": [
+     "If every available choice causes harm, how should we decide?",
+     "Does preventing a greater evil justify committing a lesser evil?",
+     "Is there a difference between doing what is right and choosing the least harmful option?"
+    ],
+    "readings": [
+     {
+      "title": "Never intend evil; you may accept what you do not intend",
+      "traditions": [
+       "Catholic"
+      ],
+      "summary": "One act can have two effects, one intended and one not. Defending a life is lawful when the death of the attacker is not what one intends and the force used is in proportion. But the deliberate killing of the innocent is never allowed, whatever good might follow.",
+      "key_texts": [
+       "ROM 3:8",
+       "EXO 20:13"
+      ],
+      "strengths": "Keeps a firm line against using people as means, while allowing defence.",
+      "questions": "Others ask whether the line between intending and foreseeing is clear in practice.",
+      "proponents": [
+       {
+        "name": "Thomas Aquinas",
+        "work": "Summa Theologiae II-II, question 64, article 7",
+        "year": "c. 1270"
+       },
+       {
+        "name": "G. E. M. Anscombe",
+        "work": "Mr Truman's Degree",
+        "year": "1956"
+       }
+      ]
+     },
+     {
+      "title": "Obey the higher command when duties clash",
+      "traditions": [
+       "Evangelical"
+      ],
+      "summary": "God's commands are absolute, but when two truly conflict, the higher takes precedence and there is no guilt in failing the lower. The midwives rightly put saving life above obeying Pharaoh.",
+      "key_texts": [
+       "EXO 1:15-21",
+       "ACT 5:29"
+      ],
+      "strengths": "Takes real dilemmas seriously without calling the right choice sin.",
+      "questions": "Others ask who sets the ranking of duties, and whether killing could ever rank above life.",
+      "proponents": [
+       {
+        "name": "Norman Geisler",
+        "work": "Christian Ethics: Contemporary Issues and Options",
+        "year": "1989"
+       }
+      ]
+     },
+     {
+      "title": "Act responsibly and accept the guilt",
+      "traditions": [
+       "Lutheran"
+      ],
+      "summary": "Responsible action in a fallen world may mean doing what cannot be justified and bearing the guilt, rather than keeping one's hands clean while others suffer. Such action is done in dependence on God's forgiveness, not as a new rule.",
+      "key_texts": [
+       "JHN 15:13",
+       "JAS 4:17"
+      ],
+      "strengths": "Written by a pastor who joined resistance to a murderous regime, refusing easy innocence.",
+      "questions": "Others ask whether this blurs the line between tragic choices and wrongdoing.",
+      "proponents": [
+       {
+        "name": "Dietrich Bonhoeffer",
+        "work": "Ethics",
+        "year": "1949"
+       }
+      ]
+     },
+     {
+      "title": "Politics often means choosing the lesser evil",
+      "traditions": [
+       "Protestant",
+       "Christian realism"
+      ],
+      "summary": "Nations and groups cannot live by the ethic of individual love; to restrain worse injustice, force and compromise may be the lesser evil. The Christian must choose, without calling the evil good.",
+      "key_texts": [
+       "ROM 13:4",
+       "JAS 4:17"
+      ],
+      "strengths": "Faces the hard realities of power honestly.",
+      "questions": "Pacifists ask whether lesser-evil reasoning has ever had a stopping point.",
+      "proponents": [
+       {
+        "name": "Reinhold Niebuhr",
+        "work": "Moral Man and Immoral Society",
+        "year": "1932"
+       }
+      ]
+     }
+    ],
+    "further": [
+     {
+      "label": "Aquinas, Summa II-II q.64 a.7, killing in self-defence (New Advent)",
+      "url": "https://www.newadvent.org/summa/3064.htm"
+     }
+    ]
+   },
+   "version": 1,
+   "approved": "2026-12-01T22:20:00.000Z",
+   "hash": "9a55199055df11b6ab3f3356311d7061ddd235909df0864146aec218e76bcbb6"
+  },
+  {
+   "card_id": "just-unjust-or-holy-war",
+   "kind": "question",
+   "title": "Just war, unjust war or holy war?",
+   "passages": [
+    "DEU 20",
+    "JOS 6",
+    "MAT 26:52",
+    "JHN 18:36"
+   ],
+   "traditions": [
+    "catholic",
+    "evangelical",
+    "medieval"
+   ],
+   "content": {
+    "topic": "violence-and-war",
+    "support": false,
+    "question": "The Old Testament tells of wars commanded by God, yet Jesus told Peter to put away his sword and said his kingdom is not of this world. What makes a war just, unjust or holy, and who has the authority to decide?",
+    "phrasings": [
+     "just war vs holy war",
+     "what makes a war just",
+     "holy war today",
+     "can leaders claim god for war",
+     "old testament war commands today",
+     "just war theory criteria"
+    ],
+    "texts": "“Put your sword back into its place, for all those who take the sword will die by the sword” (Matthew 26:52). “My Kingdom is not of this world. If my Kingdom were of this world, then my servants would fight” (John 18:36).",
+    "arises": "Leaders have often claimed God for their side. Christians disagree about whether Israel's wars can be any guide today, and about who can judge whether a war is just.",
+    "prompts": [
+     "Are Old Testament commands about warfare applicable to Christians today?",
+     "What distinguishes a just war from a holy war?",
+     "Can political or religious leaders legitimately claim divine authority for warfare?"
+    ],
+    "readings": [
+     {
+      "title": "Just war: tests anyone can apply",
+      "traditions": [
+       "Catholic",
+       "Protestant"
+      ],
+      "summary": "A war may be just only if it is declared by lawful authority, for a just cause, with a right intention. Later teaching adds that it must be a last resort, with a serious prospect of success, and cause no evils worse than those it stops. Holy war is not part of it.",
+      "key_texts": [
+       "ROM 13:4",
+       "LUK 3:14"
+      ],
+      "strengths": "Gives public tests by which citizens and churches can judge their own leaders.",
+      "questions": "Others ask who judges the tests in practice, and whether nations ever judge them honestly.",
+      "proponents": [
+       {
+        "name": "Thomas Aquinas",
+        "work": "Summa Theologiae II-II, question 40, article 1",
+        "year": "c. 1270"
+       },
+       {
+        "name": "Catholic Catechism",
+        "work": "Catechism of the Catholic Church, paragraph 2309",
+        "year": "1992"
+       }
+      ]
+     },
+     {
+      "title": "Israel's wars pointed to Christ's victory",
+      "traditions": [
+       "Evangelical"
+      ],
+      "summary": "In the Old Testament God fought as a warrior for and against his people. In the New Testament the battle is turned against sin, death and the powers, won at the cross. No nation can now claim Israel's holy war.",
+      "key_texts": [
+       "DEU 20:1-4",
+       "EPH 6:12",
+       "COL 2:15"
+      ],
+      "strengths": "Reads the Old Testament wars as part of one story that ends in Christ.",
+      "questions": "Others ask whether this explains the commands to destroy whole peoples, or only moves past them.",
+      "proponents": [
+       {
+        "name": "Tremper Longman III",
+        "work": "God Is a Warrior (with Daniel G. Reid)",
+        "year": "1995"
+       }
+      ]
+     },
+     {
+      "title": "A holy war for Christ",
+      "traditions": [
+       "Medieval Catholic"
+      ],
+      "summary": "Knights who fought to defend the Holy Land fought for Christ; killing an evildoer in that cause was not murder but the destruction of evil. This view supported the crusades.",
+      "key_texts": [
+       "DEU 20:1-4"
+      ],
+      "strengths": "Takes seriously the defence of fellow Christians and the Old Testament precedent.",
+      "questions": "Most Christians now reject it, and the Catholic Church has asked forgiveness for violence used in the service of the truth.",
+      "proponents": [
+       {
+        "name": "Bernard of Clairvaux",
+        "work": "In Praise of the New Knighthood (De laude novae militiae)",
+        "year": "c. 1130"
+       }
+      ]
+     },
+     {
+      "title": "Christ's kingdom does not fight",
+      "traditions": [
+       "Anabaptist"
+      ],
+      "summary": "Jesus' words to Pilate show that his followers do not fight for his kingdom. No war, however just it is called, can be waged in Christ's name or by his disciples.",
+      "key_texts": [
+       "JHN 18:36",
+       "MAT 26:52"
+      ],
+      "strengths": "Refuses every claim that God blesses a nation's wars.",
+      "questions": "Others ask whether this leaves the work of justice to those who do not follow Christ.",
+      "proponents": [
+       {
+        "name": "John Howard Yoder",
+        "work": "The Politics of Jesus",
+        "year": "1972"
+       }
+      ]
+     }
+    ],
+    "further": [
+     {
+      "label": "Catechism 2307-2317, Avoiding war (Vatican)",
+      "url": "https://www.vatican.va/archive/ENG0015/__P81.HTM"
+     }
+    ]
+   },
+   "version": 1,
+   "approved": "2026-12-01T22:20:00.000Z",
+   "hash": "b398d205125df4fcc44e590098f0213be79303cdfebbe3d4c07eb7aa2e3f8d5e"
+  },
+  {
+   "card_id": "love-your-enemies-and-national-defence",
+   "kind": "question",
+   "title": "Love your enemies",
+   "passages": [
+    "MAT 5:43-48",
+    "LUK 6:27-36",
+    "ROM 12:17-21"
+   ],
+   "traditions": [
+    "lutheran",
+    "anabaptist",
+    "early-church"
+   ],
+   "content": {
+    "topic": "violence-and-war",
+    "support": false,
+    "question": "Jesus says “love your enemies”, and Paul says “Don’t be overcome by evil, but overcome evil with good.” How does this apply to national defence and military service? Does loving enemies rule out fighting them?",
+    "phrasings": [
+     "love your enemies and war",
+     "love your enemies military service",
+     "can you love an enemy and fight",
+     "national enemies and personal enemies",
+     "christian soldier love enemies",
+     "love your enemies national defence"
+    ],
+    "texts": "“Love your enemies, do good to those who hate you” (Luke 6:27). “Don’t be overcome by evil, but overcome evil with good” (Romans 12:21).",
+    "arises": "Jesus spoke to people living under foreign occupation, yet his words were addressed to persons. Christians differ on whether they govern only personal relationships or the actions of nations and soldiers too.",
+    "prompts": [
+     "Does loving enemies prohibit killing them?",
+     "Should national enemies be treated differently from personal enemies?",
+     "Can someone genuinely love an enemy while fighting against them?"
+    ],
+    "readings": [
+     {
+      "title": "Suffer wrong yourself, but protect your neighbour",
+      "traditions": [
+       "Lutheran"
+      ],
+      "summary": "For themselves, Christians should bear injustice and not take revenge. But the sword is God's gift to protect others, so a Christian may serve as ruler or soldier for the sake of the neighbour, while loving the enemy in heart.",
+      "key_texts": [
+       "MAT 5:39",
+       "ROM 13:4"
+      ],
+      "strengths": "Distinguishes self-defence from the duty to protect the vulnerable.",
+      "questions": "Others ask whether this splits a Christian's life into two moralities.",
+      "proponents": [
+       {
+        "name": "Martin Luther",
+        "work": "Temporal Authority: To What Extent It Should Be Obeyed",
+        "year": "1523"
+       }
+      ]
+     },
+     {
+      "title": "Restraining an enemy can be an act of love",
+      "traditions": [
+       "Early church",
+       "Catholic",
+       "Protestant"
+      ],
+      "summary": "Jesus' commands concern the disposition of the heart. Love may act with a kindly severity, restraining wrongdoers for their own good and the good of others; a war can be waged with benevolence and without hatred.",
+      "key_texts": [
+       "MAT 5:44",
+       "ROM 13:4"
+      ],
+      "strengths": "Holds that love seeks the real good of the enemy, which may mean stopping them.",
+      "questions": "Others ask whether killing someone can really be for their good.",
+      "proponents": [
+       {
+        "name": "Augustine of Hippo",
+        "work": "Letter 138, to Marcellinus",
+        "year": "412"
+       },
+       {
+        "name": "Paul Ramsey",
+        "work": "War and the Christian Conscience",
+        "year": "1961"
+       }
+      ]
+     },
+     {
+      "title": "Love of enemies rules out killing them",
+      "traditions": [
+       "Anabaptist",
+       "Mennonite"
+      ],
+      "summary": "Jesus gives no exception for national enemies. Loving them as God loves the just and the unjust means refusing to kill them, and trusting God with the outcome.",
+      "key_texts": [
+       "MAT 5:43-48",
+       "ROM 12:17-21"
+      ],
+      "strengths": "Reads the command plainly and in the setting of Roman occupation, where enemies were national.",
+      "questions": "Others ask what love requires toward the people an enemy is attacking.",
+      "proponents": [
+       {
+        "name": "John Howard Yoder",
+        "work": "The Politics of Jesus",
+        "year": "1972"
+       }
+      ]
+     }
+    ],
+    "further": [
+     {
+      "label": "Augustine, Letter 138 (New Advent)",
+      "url": "https://www.newadvent.org/fathers/1102138.htm"
+     }
+    ]
+   },
+   "version": 1,
+   "approved": "2026-12-01T22:20:00.000Z",
+   "hash": "e06da20c6d212d4f5041e7a0c9c2547d024e17013dbcab05f29c50b9f55fd4ef"
+  },
+  {
+   "card_id": "romans-13-and-governments",
+   "kind": "question",
+   "title": "Must Christians always obey the government?",
+   "passages": [
+    "ROM 13:1-7",
+    "ACT 5:27-32",
+    "1PE 2:13-17",
+    "REV 13",
+    "DAN 3:16-18"
+   ],
+   "traditions": [
+    "reformed",
+    "lutheran",
+    "anabaptist",
+    "catholic"
+   ],
+   "content": {
+    "topic": "violence-and-war",
+    "support": false,
+    "question": "Paul says every person should be subject to the governing authorities, which are appointed by God. Yet the apostles told the council that they must obey God rather than men. Must Christians obey unjust rulers?",
+    "phrasings": [
+     "romans 13 obey the government",
+     "must christians obey the law",
+     "civil disobedience bible",
+     "obey god rather than men",
+     "romans 13 and tyranny",
+     "christians and the state"
+    ],
+    "texts": "“Let every soul be in subjection to the higher authorities, for there is no authority except from God” (Romans 13:1). “We must obey God rather than men” (Acts 5:29).",
+    "arises": "Romans 13 has been quoted both to support rulers and to resist them, from the Reformation to Nazi Germany and beyond.",
+    "readings": [
+     {
+      "title": "Obey rulers, but never against God",
+      "traditions": [
+       "Reformed"
+      ],
+      "summary": "Rulers are God's servants and are to be obeyed, even when they are unworthy. But obedience to them must never lead away from obedience to God; when they command what God forbids, Christians must obey God and accept the cost.",
+      "key_texts": [
+       "ROM 13:1-4",
+       "ACT 5:29"
+      ],
+      "strengths": "Holds both texts together and gives a clear limit to the state's claim.",
+      "questions": "Others ask whether active resistance, not only refusal, is ever right.",
+      "proponents": [
+       {
+        "name": "John Calvin",
+        "work": "Institutes of the Christian Religion, Book IV, chapter 20",
+        "year": "1559"
+       }
+      ]
+     },
+     {
+      "title": "The state has limits the church must name",
+      "traditions": [
+       "Lutheran",
+       "Reformed",
+       "Confessing Church"
+      ],
+      "summary": "The state has its God-given task of keeping justice and peace, but it may not become the single, total order of human life or take over the church's task. The church must say so when the state oversteps.",
+      "key_texts": [
+       "ROM 13:3-4",
+       "1PE 2:17"
+      ],
+      "strengths": "Written by Christians resisting the Nazi state's claim on the church.",
+      "questions": "It sets limits more clearly than it says what to do when they are crossed.",
+      "proponents": [
+       {
+        "name": "Barmen Declaration",
+        "work": "Theological Declaration of Barmen (1934), thesis 5",
+        "year": "1934"
+       }
+      ]
+     },
+     {
+      "title": "Subordination, not obedience",
+      "traditions": [
+       "Anabaptist"
+      ],
+      "summary": "Paul calls Christians to be subordinate: to accept the order that exists and the penalties it imposes, without taking up the sword themselves. That is not the same as obeying whatever rulers command; Christians may refuse and suffer the consequences.",
+      "key_texts": [
+       "ROM 12:19-13:4"
+      ],
+      "strengths": "Reads Romans 13 straight after Romans 12's call not to repay evil.",
+      "questions": "Others ask whether it allows Christians any share in government.",
+      "proponents": [
+       {
+        "name": "John Howard Yoder",
+        "work": "The Politics of Jesus, ch. 10 (on Romans 13)",
+        "year": "1972"
+       }
+      ]
+     },
+     {
+      "title": "Conscience may refuse to bear arms",
+      "traditions": [
+       "Catholic"
+      ],
+      "summary": "Citizens owe their country service, but public authorities should make fair provision for those who for reasons of conscience refuse to bear arms, while they serve the community in another way. Like the three friends before Nebuchadnezzar, a Christian may refuse a command and accept the cost.",
+      "key_texts": [
+       "DAN 3:16-18",
+       "ACT 5:29"
+      ],
+      "strengths": "Gives conscience a recognised place without rejecting the state.",
+      "questions": "Others ask whether refusal should go further than a personal exemption when a war is unjust.",
+      "proponents": [
+       {
+        "name": "Catholic Catechism",
+        "work": "Catechism of the Catholic Church, paragraph 2311",
+        "year": "1992"
+       }
+      ]
+     }
+    ],
+    "further": [],
+    "prompts": [
+     "Where are the limits of Christian obedience to government?",
+     "Can refusing military service be an expression of faith?",
+     "Who bears moral responsibility when soldiers follow orders?"
+    ]
+   },
+   "version": 1,
+   "approved": "2026-12-01T22:20:00.000Z",
+   "hash": "4950e4a8b7b5bcad3b7dfe1de5e8611502b1a9f7c7654d7446756878dc92a38e"
+  },
+  {
+   "card_id": "turn-the-other-cheek-and-war",
+   "kind": "question",
+   "title": "Can a Christian go to war?",
+   "passages": [
+    "MAT 5:38-48",
+    "MAT 26:52",
+    "LUK 3:14",
+    "ROM 12:17-13:7",
+    "EPH 6:12"
+   ],
+   "traditions": [
+    "catholic",
+    "anabaptist",
+    "orthodox",
+    "medieval"
+   ],
+   "content": {
+    "topic": "violence-and-war",
+    "support": false,
+    "question": "Jesus taught his followers not to resist an evildoer and to love their enemies, and told Peter to put away his sword. Yet soldiers who came to John the Baptist were not told to leave the army. May Christians fight in war?",
+    "phrasings": [
+     "can a christian go to war",
+     "christian pacifism",
+     "just war theory",
+     "love your enemies war",
+     "should christians be soldiers",
+     "put away your sword"
+    ],
+    "texts": "“But I tell you, don’t resist him who is evil” (Matthew 5:39). “Put your sword back into its place, for all those who take the sword will die by the sword” (Matthew 26:52). To soldiers John said: “Extort from no one by violence, neither accuse anyone wrongfully. Be content with your wages” (Luke 3:14).",
+    "arises": "Christians have fought in wars and refused to fight on grounds of faith, and both appeal to the same Gospels.",
+    "readings": [
+     {
+      "title": "A war can be just",
+      "traditions": [
+       "Catholic",
+       "Protestant"
+      ],
+      "summary": "War is not always sinful. Three things are needed for a war to be just: lawful authority, a just cause, and a right intention, seeking peace and not cruelty or revenge. Jesus' warning against taking the sword means taking it without lawful authority, and his command not to resist evil is to be kept in readiness of mind, though the common good sometimes requires acting otherwise.",
+      "key_texts": [
+       "LUK 3:14",
+       "ROM 13:4"
+      ],
+      "strengths": "Gives a way to restrain and judge war, and to protect the innocent.",
+      "questions": "Pacifists ask whether any modern war has met the conditions, and whether the theory has restrained war at all.",
+      "proponents": [
+       {
+        "name": "Thomas Aquinas",
+        "work": "Summa Theologiae II-II, question 40, article 1, with replies to objections 1-2",
+        "year": "c. 1270"
+       }
+      ]
+     },
+     {
+      "title": "Following Jesus means renouncing violence",
+      "traditions": [
+       "Anabaptist",
+       "Mennonite"
+      ],
+      "summary": "Jesus is a model for how his followers act in society, not only for private life. His refusal of the sword and his way of the cross call the church to nonviolence, even at the cost of suffering.",
+      "key_texts": [
+       "MAT 5:39-44",
+       "MAT 26:52",
+       "1PE 2:21-23"
+      ],
+      "strengths": "Takes Jesus' teaching and example as directly binding on his followers.",
+      "questions": "Others ask how pacifists would protect the innocent from violent attack.",
+      "proponents": [
+       {
+        "name": "John Howard Yoder",
+        "work": "The Politics of Jesus",
+        "year": "1972"
+       }
+      ]
+     },
+     {
+      "title": "Not murder, yet a wound that needs healing",
+      "traditions": [
+       "Eastern Orthodox"
+      ],
+      "summary": "The Eastern Orthodox churches have generally not adopted a formal theory of just war. Killing in defence of others was not counted as murder by the early fathers, yet Basil advised that those who had killed in war keep away from communion for a time: war may be necessary, but it is never good.",
+      "key_texts": [
+       "LUK 3:14",
+       "MAT 5:9"
+      ],
+      "strengths": "Refuses both to forbid all defence and to call war righteous.",
+      "questions": "Others ask why an act that is not a sin should need penance.",
+      "proponents": [
+       {
+        "name": "Basil of Caesarea",
+        "work": "Letter 188 (First Canonical Letter), canon 13",
+        "year": "374"
+       }
+      ]
+     },
+     {
+      "title": "A war for Christ",
+      "traditions": [
+       "Medieval Catholic"
+      ],
+      "summary": "In the crusades, some taught that knights fighting to defend the Holy Land fought for Christ himself, and that killing an evildoer in that cause was not murder. The holy-war tradition read Israel's wars as a pattern for Christian ones.",
+      "key_texts": [
+       "DEU 20:1-4"
+      ],
+      "strengths": "Takes seriously the defence of fellow Christians and the Old Testament wars.",
+      "questions": "Most Christians now reject it, reading Ephesians 6:12 to say the Christian's fight is not against flesh and blood.",
+      "proponents": [
+       {
+        "name": "Bernard of Clairvaux",
+        "work": "In Praise of the New Knighthood (De laude novae militiae)",
+        "year": "c. 1130"
+       }
+      ]
+     }
+    ],
+    "further": [
+     {
+      "label": "Aquinas, Summa II-II q.40 (New Advent)",
+      "url": "https://www.newadvent.org/summa/3040.htm"
+     }
+    ],
+    "prompts": [
+     "How does Christian pacifism interpret Jesus' teachings?",
+     "How does just war theology justify defensive violence?",
+     "How have holy war traditions interpreted divine commands?",
+     "Can sincere Christians reach different conclusions from the same scriptures?"
+    ]
+   },
+   "version": 1,
+   "approved": "2026-12-01T22:20:00.000Z",
+   "hash": "c9fc1fdf378d44bdd3f5861df05be69fb3130304919c3377e428a193010d911a"
+  },
+  {
    "card_id": "two-creation-accounts",
    "kind": "question",
    "title": "Why are there two creation accounts in Genesis?",
@@ -133,6 +1139,183 @@
    "version": 1,
    "approved": "2026-11-30T00:17:11.906Z",
    "hash": "89b770d8b541d55b85c8fb8cc2bc12d28bb8da1e04de781a771a40e779c665bb"
+  },
+  {
+   "card_id": "war-peace-and-the-sanctity-of-life",
+   "kind": "question",
+   "title": "War, peace and the sanctity of life",
+   "passages": [
+    "EXO 20:13",
+    "MAT 5:43-48",
+    "ROM 13:1-4",
+    "ISA 2:4"
+   ],
+   "traditions": [
+    "early-church",
+    "catholic",
+    "protestant",
+    "anabaptist",
+    "orthodox"
+   ],
+   "content": {
+    "topic": "violence-and-war",
+    "support": true,
+    "question": "The Bible forbids murder and Jesus tells his followers to love their enemies, yet it also tells of wars, and Paul says the ruler does not bear the sword in vain. Can a follower of Jesus ever take part in killing, and if so, when?",
+    "phrasings": [
+     "christianity and war",
+     "can christians kill in war",
+     "is war ever justified",
+     "sanctity of life and war",
+     "christian pacifism or just war",
+     "war peace and the bible"
+    ],
+    "texts": "“You shall not murder” (Exodus 20:13). “Love your enemies, bless those who curse you, do good to those who hate you” (Matthew 5:44). “He will judge between the nations … They shall beat their swords into plowshares” (Isaiah 2:4).",
+    "arises": "Christians have served as soldiers, refused to fight, and blessed wars as holy, all appealing to the same Bible. The question touches real lives: soldiers, victims, refugees and those who must decide.",
+    "prompts": [
+     "Is killing in war morally different from murder?",
+     "Can an action be necessary but still wrong?",
+     "Can sincere Christians reach different conclusions from the same scriptures?"
+    ],
+    "readings": [
+     {
+      "title": "A war can be just, under strict limits",
+      "traditions": [
+       "Early church",
+       "Catholic",
+       "Protestant"
+      ],
+      "summary": "Killing in a war waged by lawful authority, for a just cause and with a right intention, is not murder. The tradition sets conditions for going to war and for how it is fought, to restrain war rather than to bless it.",
+      "key_texts": [
+       "ROM 13:4",
+       "LUK 3:14"
+      ],
+      "strengths": "Takes seriously the duty to protect the innocent and gives tests by which any war can be judged.",
+      "questions": "Pacifists ask whether the conditions have ever truly restrained a nation at war.",
+      "proponents": [
+       {
+        "name": "Thomas Aquinas",
+        "work": "Summa Theologiae II-II, question 40, article 1",
+        "year": "c. 1270"
+       }
+      ]
+     },
+     {
+      "title": "Following Jesus means refusing to kill",
+      "traditions": [
+       "Anabaptist",
+       "Mennonite",
+       "Early church"
+      ],
+      "summary": "Jesus' teaching and his way to the cross are meant to shape how his followers act in public life too. The church witnesses to another kingdom by refusing violence, even when it costs.",
+      "key_texts": [
+       "MAT 5:38-44",
+       "MAT 26:52",
+       "JHN 18:36"
+      ],
+      "strengths": "Takes Jesus' words and example as directly binding, as many early Christians did.",
+      "questions": "Others ask how a pacifist church would protect the innocent from attack.",
+      "proponents": [
+       {
+        "name": "John Howard Yoder",
+        "work": "The Politics of Jesus",
+        "year": "1972"
+       }
+      ]
+     },
+     {
+      "title": "Force may be needed, but it is never innocent",
+      "traditions": [
+       "Protestant",
+       "Christian realism"
+      ],
+      "summary": "In a sinful world, groups and nations are restrained only by power, so love may have to accept force as the lesser evil. Christians should act with a clear conscience about the cost and with humility about their own side.",
+      "key_texts": [
+       "ROM 13:1-4",
+       "ECC 3:8"
+      ],
+      "strengths": "Faces the realities of power and refuses to pretend that any war is clean.",
+      "questions": "Others ask whether calling something the lesser evil makes it too easy to choose.",
+      "proponents": [
+       {
+        "name": "Reinhold Niebuhr",
+        "work": "Moral Man and Immoral Society",
+        "year": "1932"
+       }
+      ]
+     },
+     {
+      "title": "War waged in God's name",
+      "traditions": [
+       "Medieval Catholic"
+      ],
+      "summary": "Some medieval writers praised knights who fought for Christ in the Holy Land, holding that a soldier who killed an evildoer in that cause did not commit murder. This holy-war tradition shaped the crusades.",
+      "key_texts": [
+       "DEU 20:1-4"
+      ],
+      "strengths": "Takes the Old Testament wars and the defence of Christians seriously.",
+      "questions": "Most Christians today reject it, and many church leaders have asked forgiveness for violence done in Christ's name.",
+      "proponents": [
+       {
+        "name": "Bernard of Clairvaux",
+        "work": "In Praise of the New Knighthood (De laude novae militiae)",
+        "year": "c. 1130"
+       }
+      ]
+     }
+    ],
+    "family": [
+     {
+      "id": "is-killing-in-war-murder",
+      "question": "Is war ever justified? Is killing in war different from murder?"
+     },
+     {
+      "id": "love-your-enemies-and-national-defence",
+      "question": "How does loving our enemies apply to national defence?"
+     },
+     {
+      "id": "just-unjust-or-holy-war",
+      "question": "Just war, unjust war or holy war: who decides?"
+     },
+     {
+      "id": "is-taking-a-life-ever-the-lesser-evil",
+      "question": "Is taking a life ever the lesser evil?"
+     },
+     {
+      "id": "romans-13-and-governments",
+      "question": "When governments command violence, should Christians obey or refuse?"
+     },
+     {
+      "id": "alternatives-to-violence",
+      "question": "What alternatives to violence does the Bible encourage?"
+     },
+     {
+      "id": "turn-the-other-cheek-and-war",
+      "question": "Why do Christians disagree about war?"
+     },
+     {
+      "id": "faithfulness-when-a-life-is-at-stake",
+      "question": "What would faithfulness to Jesus look like in a real decision about taking life?"
+     },
+     {
+      "id": "holy-war",
+      "question": "Did God command Israel to kill everyone, even children?",
+      "note": "the Old Testament wars"
+     }
+    ],
+    "further": [
+     {
+      "label": "Aquinas, Summa II-II q.40, On war (New Advent)",
+      "url": "https://www.newadvent.org/summa/3040.htm"
+     },
+     {
+      "label": "Catechism of the Catholic Church 2302-2317, Safeguarding peace (Vatican)",
+      "url": "https://www.vatican.va/archive/ENG0015/__P81.HTM"
+     }
+    ]
+   },
+   "version": 1,
+   "approved": "2026-12-01T22:20:00.000Z",
+   "hash": "955de3963f721c9d6d20461626f5159ede18cd38955e61d193448b5bb9a9b4c3"
   }
  ]
 }
