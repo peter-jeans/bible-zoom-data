@@ -585,6 +585,7 @@ console.log(`World word notes: ${worldWords.seen.size} words.`);
   console.log(`Dictionaries: ${lib.dicts.map(d => `${d.module} ${d.articles.size}`).join(', ')}; word articles for ${covered} of ${worldWords.seen.size} words; encyclopedia ${encVerses} verses in ${encFiles} chapters.`);
 }
 await save(`${out}/geo/basemap.json`, await json(`${SEED}/geo/basemap.json`));
+await save(`${out}/geo/world.json`, await json(`${SEED}/geo/world.json`));
 // Relief shading for every map (scripts/build-relief.mjs; owner 2026-12-03): copied as built, PNG plus its bounds.
 { const relief = await json(`${SEED}/geo/relief.json`); await save(`${out}/geo/relief.json`, relief);
   await mkdir(`${out}/geo/relief`, { recursive: true }); for (const r of relief.regions) await cp(`${SEED}/${r.file}`, `${out}/${r.file}`); }

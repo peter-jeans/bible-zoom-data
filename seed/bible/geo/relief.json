@@ -4,6 +4,26 @@
   "credit_url": "https://registry.opendata.aws/terrain-tiles/",
   "regions": [
     {
+      "id": "world",
+      "about": "The whole earth (coarse)",
+      "file": "geo/relief/world.png",
+      "bounds": [
+        -180,
+        -60,
+        180,
+        80
+      ],
+      "hole": [
+        -10,
+        12,
+        62,
+        48
+      ],
+      "width": 900,
+      "height": 350,
+      "source_zoom": 3
+    },
+    {
       "id": "wide",
       "about": "Bible world: Mediterranean to Persia",
       "file": "geo/relief/wide.png",

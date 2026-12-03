@@ -102,14 +102,16 @@ for (const R of REGIONS) {
     const row = rows[p.index], biome = +row.BIOME_NUM; if (!BIOMES[biome]) continue;
     fill(grid, biome, p.rings, bounds, W, H);
   }
-  const rgba = Buffer.alloc(W * H * 4), counts = {};
+  const rgba = Buffer.alloc(W * H * 4), counts = {}, hole = relief.regions.find(r => r.id === 'wide')?.bounds;
   for (let k = 0; k < grid.length; k++) {
-    const b = grid[k]; if (!b) continue; counts[b] = (counts[b] || 0) + 1; used.add(b);
+    const b = grid[k]; if (!b) continue;
+    // The world image leaves the wide region's rectangle to the finer wide image.
+    if (R.id === 'world' && hole) { const lon = bounds[0] + ((k % W) + 0.5) * (bounds[2] - bounds[0]) / W, lat = bounds[3] - (Math.floor(k / W) + 0.5) * (bounds[3] - bounds[1]) / H; if (lon > hole[0] && lon < hole[2] && lat > hole[1] && lat < hole[3]) continue; } counts[b] = (counts[b] || 0) + 1; used.add(b);
     const c = BIOMES[b].color; rgba[k * 4] = parseInt(c.slice(1, 3), 16); rgba[k * 4 + 1] = parseInt(c.slice(3, 5), 16); rgba[k * 4 + 2] = parseInt(c.slice(5, 7), 16); rgba[k * 4 + 3] = 255;
   }
   const png = encodePngRGBA(W, H, rgba);
   fs.writeFileSync(`${OUT}/${R.id}.png`, png);
-  meta.regions.push({ id: R.id, file: `geo/vegetation/${R.id}.png`, bounds, width: W, height: H, biomes: Object.keys(counts).map(Number).sort((a, b) => counts[b] - counts[a]) });
+  meta.regions.push({ id: R.id, file: `geo/vegetation/${R.id}.png`, bounds, ...(R.id === 'world' && hole ? { hole } : {}), width: W, height: H, biomes: Object.keys(counts).map(Number).sort((a, b) => counts[b] - counts[a]) });
   console.log(R.id, `${W}x${H}`, `${Math.round(png.length / 1024)} KB`, counts);
 }
 meta.biomes = [...used].sort((a, b) => a - b).map(n => ({ id: n, ...BIOMES[n] }));

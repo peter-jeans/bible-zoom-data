@@ -6,6 +6,18 @@
   "license": "CC BY 4.0",
   "biomes": [
     {
+      "id": 1,
+      "name": "Tropical moist forest",
+      "plain": "Tropical forest",
+      "color": "#6f9a5a"
+    },
+    {
+      "id": 2,
+      "name": "Tropical dry forest",
+      "plain": "Dry tropical forest",
+      "color": "#9aa85f"
+    },
+    {
       "id": 4,
       "name": "Temperate broadleaf and mixed forest",
       "plain": "Broadleaf forest (oak, beech)",
@@ -16,6 +28,12 @@
       "name": "Temperate conifer forest",
       "plain": "Conifer forest (cedar, pine, fir)",
       "color": "#4f7f5c"
+    },
+    {
+      "id": 6,
+      "name": "Boreal forest",
+      "plain": "Northern conifer forest",
+      "color": "#5b7f6a"
     },
     {
       "id": 7,
@@ -42,6 +60,12 @@
       "color": "#a9b48a"
     },
     {
+      "id": 11,
+      "name": "Tundra",
+      "plain": "Tundra",
+      "color": "#b8c2b0"
+    },
+    {
       "id": 12,
       "name": "Mediterranean forest, woodland and scrub",
       "plain": "Mediterranean woodland and scrub (oak, terebinth, olive)",
@@ -61,6 +85,39 @@
     }
   ],
   "regions": [
+    {
+      "id": "world",
+      "file": "geo/vegetation/world.png",
+      "bounds": [
+        -180,
+        -60,
+        180,
+        80
+      ],
+      "hole": [
+        -10,
+        12,
+        62,
+        48
+      ],
+      "width": 900,
+      "height": 350,
+      "biomes": [
+        6,
+        11,
+        1,
+        7,
+        13,
+        4,
+        8,
+        10,
+        5,
+        2,
+        12,
+        9,
+        14
+      ]
+    },
     {
       "id": "wide",
       "file": "geo/vegetation/wide.png",
