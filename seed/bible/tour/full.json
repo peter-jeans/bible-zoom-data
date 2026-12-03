@@ -1,5 +1,5 @@
 {
- "version": 6,
+ "version": 7,
  "about": "The full walkthrough (spec v0.31; kept in v0.45 as the full tour). Owner 2026-12-02: introduces the Guides button first, then the reading profile and ? Cards tiles, then the rest; the reader ticks layers themselves and opens one on the reading page; Instant Bible Study is shown on a layer card and on selected words. Steps target data-tour attributes; \"click\" waits for the reader, \"keep\" leaves what the step opened, \"close\" moves on when the card is closed, \"closeLayers\" closes the layer drawer. Edit wording here; no code change needed. Owner 2026-12-03: Instant Bible Study steps name Save to Bible Study; a step shows Bible Study and groups (under Features).",
  "steps": [
   {
@@ -278,7 +278,7 @@
    },
    "action": "hl-select",
    "title": "Highlight and add a note",
-   "text": "Click a word, then another, or drag. Tap a colour to highlight. To keep a note, type it and press Save note: it appears under My notes on your Bible Study page. Instant Bible Study turns the words into a study to save or download. Highlights need a free account. The tour saves nothing."
+   "text": "Click a word, then another, or drag. One bar opens beside them. Tap a colour to highlight. Note lets you write a note and Save it: it appears under My notes on your Bible Study page. Instant Bible Study turns the words into a study to save or download, and Ask AI asks about just those words. On a computer, right-click the words for the same bar. Highlights need a free account. The tour saves nothing."
   },
   {
    "id": "study-words",
