@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="An altar of uncut field stones with wood laid on top">
+<rect width="320" height="200" fill="#f6efe2"/>
+<path d="M0 170 Q80 160 160 168 T320 164 V200 H0Z" fill="#d9c7a3"/>
+<g stroke="#5b4630" stroke-width="2" stroke-linejoin="round">
+<path d="M92 168 L96 140 L128 136 L132 168Z" fill="#b9a687"/><path d="M132 168 L134 132 L172 130 L176 168Z" fill="#a8977a"/>
+<path d="M176 168 L178 136 L214 134 L226 168Z" fill="#bcab8c"/><path d="M104 136 L108 110 L146 106 L150 132Z" fill="#c3b394"/>
+<path d="M150 132 L152 104 L190 102 L196 134Z" fill="#ad9c7f"/><path d="M196 134 L194 108 L212 110 L214 134Z" fill="#b5a486"/>
+</g>
+<g stroke="#4a3220" stroke-width="2" fill="#8a5a33">
+<rect x="104" y="92" width="112" height="9" rx="4" transform="rotate(-3 160 96)"/><rect x="108" y="82" width="104" height="9" rx="4" transform="rotate(4 160 86)"/>
+<rect x="114" y="73" width="92" height="8" rx="4" transform="rotate(-2 160 77)"/>
+</g>
+<text x="160" y="192" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#5b4630">Uncut stones, “not metal or wrought stone” (ISBE, 1915)</text>
+</svg>

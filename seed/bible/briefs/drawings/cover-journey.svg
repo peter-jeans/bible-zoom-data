@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 260" role="img" aria-label="Hills at dawn with a path leading to a far mountain">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f3e57"/><stop offset=".65" stop-color="#9a5b3a"/><stop offset="1" stop-color="#e2a35c"/></linearGradient></defs>
+<rect width="860" height="260" fill="url(#sky)"/>
+<circle cx="640" cy="150" r="34" fill="#f6d28b" opacity=".9"/>
+<path d="M0 200 L120 150 L230 182 L380 118 L470 160 L560 96 L640 150 L760 120 L860 168 V260 H0Z" fill="#6b4a3a" opacity=".75"/>
+<path d="M0 230 Q160 190 300 214 T600 200 T860 210 V260 H0Z" fill="#4a3426"/>
+<path d="M40 258 Q240 236 380 222 T560 104" fill="none" stroke="#f3d9a6" stroke-width="3" stroke-dasharray="7 8" opacity=".8"/>
+<g fill="#1f1610"><circle cx="232" cy="222" r="4"/><path d="M228 226 h8 l2 16 h-12Z"/><circle cx="246" cy="225" r="3.2"/><path d="M243 228 h6 l1.5 12 h-9Z"/></g>
+</svg>

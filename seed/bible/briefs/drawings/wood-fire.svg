@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="A bundle of split wood tied with cord, and a clay pot carrying glowing coals">
+<rect width="320" height="200" fill="#f6efe2"/>
+<g stroke="#4a3220" stroke-width="2">
+<rect x="30" y="96" width="150" height="12" rx="5" fill="#9a6a3e"/><rect x="34" y="84" width="146" height="12" rx="5" fill="#8a5a33"/>
+<rect x="28" y="108" width="152" height="12" rx="5" fill="#a87545"/><rect x="40" y="72" width="132" height="12" rx="5" fill="#956236"/>
+<path d="M70 66 V126 M140 66 V126" stroke="#c9b48a" stroke-width="4"/>
+</g>
+<path d="M222 150 Q214 112 232 100 H272 Q290 112 282 150Z" fill="#b5653b" stroke="#4a2a18" stroke-width="2.5"/>
+<path d="M228 104 H276" stroke="#4a2a18" stroke-width="2.5"/>
+<path d="M240 102 Q244 84 252 96 Q256 78 262 98" fill="#f0a23a" stroke="#c2621d" stroke-width="2"/>
+<circle cx="246" cy="101" r="3" fill="#e2552b"/><circle cx="258" cy="101" r="3" fill="#e2552b"/>
+<text x="105" y="150" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="#5b4630">Split wood (v3, v6)</text>
+<text x="252" y="170" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="#5b4630">“the fire” (v6)</text>
+<text x="160" y="192" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10.5" fill="#7a6a55">One way fire could be carried: the text does not say how</text>
+</svg>

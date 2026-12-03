@@ -1,0 +1,1089 @@
+{
+ "passage": "GEN 22:1-19",
+ "built": "2026-12-03",
+ "method": "rule (scripts/lib/brief-evidence.mjs), no AI",
+ "ready": {
+  "story": true,
+  "places": true,
+  "people": true,
+  "world": true,
+  "life": true,
+  "built": true,
+  "readings": true
+ },
+ "sources": {
+  "uw-tn": "Translation Notes (figures of speech, metaphors and parallelism, selected and summarised), unfoldingWord and contributors (2026)",
+  "openbible-geo": "Bible geocoding data (ancient places and identifications), OpenBible.info (2026)",
+  "isbe": "International Standard Bible Encyclopedia, James Orr (general editor) (1915)",
+  "easton-sword": "Easton's Bible Dictionary, Matthew George Easton (1897)",
+  "theographic": "Theographic Bible Metadata (people, events, verses), Robert Rouse (viz.bible) (2026)",
+  "bz-world": "Bible Zoom nature and daily-life word lists, Bible Zoom (2026)",
+  "bz-genre": "Bible Zoom genre table (book and section level), Bible Zoom (2026)",
+  "ai-suggested": "ai-suggested",
+  "bz-forms": "Bible Zoom form table and rules, Bible Zoom (2026)",
+  "kjv-strongs": "King James Version with Strong’s numbers (eng-kjv2006), King James translation committees; Strong’s tagging via eBible.org (1611 / 2006)",
+  "web-text": "World English Bible (eng-web), Michael Paul Johnson and contributors (2020)",
+  "openbible-xref": "Bible cross-references (reader-voted), OpenBible.info (2026)",
+  "ralph-2003": "And God Said What? An Introduction to Biblical Literary Forms (revised edition), Margaret Nutting Ralph (2003)",
+  "kitchen-2003": "On the Reliability of the Old Testament, Kenneth A. Kitchen (2003)",
+  "henry-mhcc": "Concise Commentary on the Whole Bible, Matthew Henry (1706–1721)",
+  "naves": "Nave’s Topical Bible (structured edition), Orville J. Nave; data by Brady Stephenson (bible-data) (1896; data 2025)",
+  "wikimedia": "Wikimedia Commons (credit on each image)",
+  "bz-drawings": "Bible Zoom drawings (illustrative)",
+  "rashi": "Commentary on the Hebrew Bible, Rashi (1090)",
+  "ramban": "Commentary on the Torah, Ramban (Nachmanides) (1270)"
+ },
+ "items": [
+  {
+   "id": "e1",
+   "section": "story",
+   "kind": "unit",
+   "text": "Lot’s grandsons: the ancestors of the Moabites and Ammonites",
+   "verses": "Gen 19:30–38",
+   "layer": "structure",
+   "source": "uw-tn",
+   "status": "SETTLED",
+   "method": "source"
+  },
+  {
+   "id": "e2",
+   "section": "story",
+   "kind": "unit",
+   "text": "Abraham lies about Sarah to Abimelech, king of the Philistines",
+   "verses": "Gen 20:1–18",
+   "layer": "structure",
+   "source": "uw-tn",
+   "status": "SETTLED",
+   "method": "source"
+  },
+  {
+   "id": "e3",
+   "section": "story",
+   "kind": "unit",
+   "text": "Isaac is born to Sarah; Ishmael grows up in the desert",
+   "verses": "Gen 21:1–21",
+   "layer": "structure",
+   "source": "uw-tn",
+   "status": "SETTLED",
+   "method": "source"
+  },
+  {
+   "id": "e4",
+   "section": "story",
+   "kind": "unit",
+   "text": "Abraham makes a treaty with King Abimelech at Beersheba",
+   "verses": "Gen 21:22–34",
+   "layer": "structure",
+   "source": "uw-tn",
+   "status": "SETTLED",
+   "method": "source"
+  },
+  {
+   "id": "e5",
+   "section": "places",
+   "kind": "place",
+   "text": "Moriah (about 2 km around Mount Moriah)",
+   "place": "adaf385",
+   "layer": "places",
+   "verses": "Gen 22:2",
+   "source": "openbible-geo",
+   "status": "SETTLED",
+   "method": "source"
+  },
+  {
+   "id": "e6",
+   "section": "places",
+   "kind": "place",
+   "text": "The Lord Will Provide (another name for Mount Moriah)",
+   "place": "a559399",
+   "layer": "places",
+   "verses": "Gen 22:14",
+   "source": "openbible-geo",
+   "status": "SETTLED",
+   "method": "source"
+  },
+  {
+   "id": "e7",
+   "section": "places",
+   "kind": "place",
+   "text": "Beersheba 2: another name for Beersheba 1?",
+   "place": "a075d61",
+   "layer": "places",
+   "verses": "Gen 22:19",
+   "source": "openbible-geo",
+   "status": "CONTESTED",
+   "method": "source",
+   "detail": "Candidate locations for Beersheba 2: another name for Beersheba 1, Bir es Seba."
+  },
+  {
+   "id": "e8",
+   "section": "places",
+   "kind": "place",
+   "text": "Beersheba 2: Bir es Seba?",
+   "place": "a075d61",
+   "layer": "places",
+   "verses": "Gen 22:19",
+   "source": "openbible-geo",
+   "status": "CONTESTED",
+   "method": "source",
+   "detail": "Candidate locations for Beersheba 2: another name for Beersheba 1, Bir es Seba."
+  },
+  {
+   "id": "e9",
+   "section": "places",
+   "kind": "quote",
+   "text": "A similar association with this mountain may have been in the mind of the writer of Gen 22:1 (see 22:14), who, of course, wrote long after the events described (Driver).",
+   "head": "Moriah, Land Of",
+   "verses": "Gen 22:1",
+   "layer": "encyclopedia",
+   "source": "isbe",
+   "status": "quote",
+   "method": "rule"
+  },
+  {
+   "id": "e10",
+   "section": "places",
+   "kind": "quote",
+   "text": "mo-ri'-a ('erec ha-moriyah; eis ten genitive ten hupselen): Abraham was directed by God to take his son Isaac, to go into the land of Moriah, and there to offer him for a burnt offering (Gen 22:2) upon a mountain which God would show him.",
+   "head": "Moriah, Land Of",
+   "verses": "Gen 22:2",
+   "layer": "encyclopedia",
+   "source": "isbe",
+   "status": "quote",
+   "method": "rule"
+  },
+  {
+   "id": "e11",
+   "section": "places",
+   "kind": "quote",
+   "text": "It is usually included in Zion, to the north-east of which it lay, and from which it was separated by the Tyropoean valley. This was “the land of Moriah” to which Abraham went to offer up his son Isaac (Gen 22:2).",
+   "head": "Moriah",
+   "verses": "Gen 22:2",
+   "layer": "encyclopedia",
+   "source": "easton-sword",
+   "status": "quote",
+   "method": "rule"
+  },
+  {
+   "id": "e12",
+   "section": "places",
+   "kind": "quote",
+   "text": "Abraham journeyed from the land of the Philistines, and on the 3rd day he saw the place afar off (Gen 22:4). This naturally suggests some prominent mountain farther North than Jerusalem.",
+   "head": "Moriah, Land Of",
+   "verses": "Gen 22:4",
+   "layer": "encyclopedia",
+   "source": "isbe",
+   "status": "quote",
+   "method": "rule"
+  },
+  {
+   "id": "e13",
+   "section": "people",
+   "kind": "person",
+   "text": "Abraham",
+   "layer": "names",
+   "verses": "Gen 22:1",
+   "source": "theographic",
+   "status": "SETTLED",
+   "method": "source",
+   "detail": "Abraham — Father of a multitude, son of Terah, named (Gen. God — (A.S."
+  },
+  {
+   "id": "e14",
+   "section": "people",
+   "kind": "person",
+   "text": "God",
+   "layer": "names",
+   "verses": "Gen 22:1",
+   "source": "theographic",
+   "status": "SETTLED",
+   "method": "source",
+   "detail": "Abraham — Father of a multitude, son of Terah, named (Gen. God — (A.S."
+  },
+  {
+   "id": "e15",
+   "section": "people",
+   "kind": "person",
+   "text": "Isaac",
+   "layer": "names",
+   "verses": "Gen 22:2",
+   "source": "theographic",
+   "status": "SETTLED",
+   "method": "source",
+   "detail": "Isaac — The only son of Abraham by Sarah."
+  },
+  {
+   "id": "e16",
+   "section": "world",
+   "kind": "custom",
+   "text": "Altar",
+   "category": "worship",
+   "layer": "customs",
+   "verses": "Gen 22:1",
+   "source": "isbe",
+   "status": "SINGLE_PROPOSAL",
+   "method": "rule",
+   "detail": "“For example, when Abraham builds the altar for the sacrifice of Isaac in Gen 22:1 it cannot be supposed that he used metal or wrought stone.” (International Standard Bible Encyclopedia, 1915, article “Altar”.)"
+  },
+  {
+   "id": "e17",
+   "section": "world",
+   "kind": "custom",
+   "text": "Ass",
+   "category": "travel",
+   "layer": "customs",
+   "verses": "Gen 22:3",
+   "source": "isbe",
+   "status": "SINGLE_PROPOSAL",
+   "method": "rule",
+   "detail": "“It is associated throughout the Bible with peaceful pursuits (Gen 42:26 Gen 22:3; 1Sa 16:20; 2Sa 19:26; Neh 13:15), whereas the horse is referred to in connection with war and armies.” (International Standard Bible Encyclopedia, 1915, article “Ass”.)"
+  },
+  {
+   "id": "e18",
+   "section": "world",
+   "kind": "custom",
+   "text": "Saddle",
+   "category": "travel",
+   "layer": "customs",
+   "verses": "Gen 22:3",
+   "source": "isbe",
+   "status": "SINGLE_PROPOSAL",
+   "method": "rule",
+   "detail": "“sad'-'-l: As noun (merkabh, \"a riding seat\") the word occurs in Lev 15:9 (margin \"carriage\"); ordinarily it is used as a verb (chabhash, literally, to \"bind up\" or \"gird about\"), to saddle an ass (Gen 22:3; Num 22:21; Jdg 19:10, etc.).” (International Standard Bible Encyclopedia, 1915, article “Saddle”.)"
+  },
+  {
+   "id": "e19",
+   "section": "world",
+   "kind": "custom",
+   "text": "Priesthood",
+   "category": "worship",
+   "layer": "customs",
+   "verses": "Gen 22:13",
+   "source": "isbe",
+   "status": "SINGLE_PROPOSAL",
+   "method": "rule",
+   "detail": "“Abraham offered the ram \"for a burnt-offering in the stead of his son\" (Gen 22:13). In like manner Job offered burnt offerings for his children, and likewise by divine direction for the three \"comforters\" when the great trial had passed (Job 1:5; Job 42:8).” (International Standard Bible Encyclopedia, 1915, article “Priesthood”.)"
+  },
+  {
+   "id": "e20",
+   "section": "world",
+   "kind": "custom",
+   "text": "Gate",
+   "category": "travel",
+   "layer": "customs",
+   "verses": "Gen 22:17",
+   "source": "isbe",
+   "status": "SINGLE_PROPOSAL",
+   "method": "rule",
+   "detail": "“As the gate was especially subject to attack (Ezk 21:15,22), and as to \"possess the gate\" was to possess the city (Gen 22:17; Gen 24:60), it was protected by a tower (2Sa 18:24,33; 2Ch 14:7; 2Ch 26:9), often, doubtless, overhanging and with flanking projections.” (International Standard Bible Encyclopedia, 1915, article “Gate”.)"
+  },
+  {
+   "id": "e21",
+   "section": "world",
+   "kind": "history",
+   "text": "Authorship, according to unfoldingWord: Moses was the human author of the first five books of the Bible, including the book of Genesis.",
+   "layer": "history",
+   "verses": "Gen 22:1–24",
+   "source": "uw-tn",
+   "status": "SINGLE_PROPOSAL",
+   "method": "source",
+   "detail": "Moses was the human author of the first five books of the Bible, including the book of Genesis (Exodus 24:3–4; Deuteronomy 31:9, 24; John 1:45). The Holy Spirit is the one who inspired what Moses wrote in those books (2 Peter 1:21), so ultimately God is the author, and these books are part of his Message to mankind. Those five books are sometimes referred to as the Torah (a Hebrew word that means “teaching,” “instruction,” or “law”) or the Pentateuch (a Greek word that means “five books”). In the New Testament this set of books is also referred to as “the Law” (John 1:45) or “the Law of…"
+  },
+  {
+   "id": "e22",
+   "section": "world",
+   "kind": "quote",
+   "text": "The narrative of the Moabite war records the sacrifice of the heir to the throne by Mesha, to Chemosh, the national god (2Ki 3:27). The barbarous custom must have become extinct at an early period in the religion of Israel (Gen 22:12).",
+   "head": "Firstborn; Firstling",
+   "verses": "Gen 22:12",
+   "layer": "encyclopedia",
+   "source": "isbe",
+   "status": "quote",
+   "method": "rule"
+  },
+  {
+   "id": "e23",
+   "section": "world",
+   "kind": "quote",
+   "text": "Such were the sacrifices offered by Abel (Gen 4:3, 4, here called minhah; i.e., “a gift”), Noah (Gen 8:20), Abraham (Gen 22:2, 7, 8, 13), and by the Hebrews in Egypt (Exo 10:25).",
+   "head": "Burnt Offering",
+   "verses": "Gen 22:2",
+   "layer": "encyclopedia",
+   "source": "easton-sword",
+   "status": "quote",
+   "method": "rule"
+  },
+  {
+   "id": "e24",
+   "section": "life",
+   "kind": "thing",
+   "text": "ass",
+   "layer": "nature",
+   "verses": "Gen 22:3",
+   "source": "bz-world",
+   "status": "SINGLE_PROPOSAL",
+   "method": "rule",
+   "notes": [
+    {
+     "src": "isbe",
+     "head": "Saddle",
+     "text": "sad'-'-l: As noun (merkabh, \"a riding seat\") the word occurs in Lev 15:9 (margin \"carriage\"); ordinarily it is used as a verb (chabhash, literally, to \"bind up\" or \"gird about\"), to saddle an ass (Gen 22:3; Num 22:21; Jdg 19:10, etc.).",
+     "kind": "quote"
+    },
+    {
+     "src": "isbe",
+     "head": "Ass",
+     "text": "It is associated throughout the Bible with peaceful pursuits (Gen 42:26 Gen 22:3; 1Sa 16:20; 2Sa 19:26; Neh 13:15), whereas the horse is referred to in connection with war and armies.",
+     "kind": "quote"
+    },
+    {
+     "src": "isbe",
+     "head": "ass",
+     "text": "(1) chamor was used for riding purposes:",
+     "kind": "used"
+    }
+   ]
+  },
+  {
+   "id": "e25",
+   "section": "life",
+   "kind": "thing",
+   "text": "wood",
+   "layer": "nature",
+   "verses": "Gen 22:3",
+   "source": "bz-world",
+   "status": "SINGLE_PROPOSAL",
+   "method": "rule",
+   "notes": [
+    {
+     "src": "isbe",
+     "head": "Cleave",
+     "text": "We are told that Abraham \"clave the wood for the burnt-offering\" (Gen 22:3), and that \"they clave the wood of the cart\" (1Sa 6:14).",
+     "kind": "quote"
+    },
+    {
+     "src": "isbe",
+     "head": "Fire",
+     "text": "For the sacrificial fire wood was used as fuel (Gen 22:3,1; Lev 6:12); for ordinary purposes, also charcoal (Pro 25:22; Isa 6:6, the Revised Version, margin \"or hot stone\"; Hab 3:5, the Revised Version (British and American) \"fiery bolts,\" margin \"or burning coals\"; Jhn 21:9, \"a fire of coals\" the Revised Version, margin \"Gr, a fire of charcoal\"; Rom 12:20); branches (Num 15:32; 1Ki 17:12); thorns (Psa 58:9; Psa 118:12; Ecc 7:6; Isa 33:12); grass and other herbage (Mat 6:30; Luk 12:28).",
+     "kind": "quote"
+    },
+    {
+     "src": "isbe",
+     "head": "wood",
+     "text": "At a greater distance, as for example in the once extensive forests East of the Jordan, a terrible destruction is being wrought by the charcoal burners.",
+     "kind": "made"
+    }
+   ]
+  },
+  {
+   "id": "e26",
+   "section": "life",
+   "kind": "thing",
+   "text": "knife",
+   "layer": "objects",
+   "verses": "Gen 22:6",
+   "source": "bz-world",
+   "status": "SINGLE_PROPOSAL",
+   "method": "rule",
+   "notes": [
+    {
+     "src": "easton-sword",
+     "head": "Knife",
+     "text": "(2.) Heb. maakeleth, a large knife for slaughtering and cutting up food (Gen 22:6, 10; Pro 30:14).",
+     "kind": "quote"
+    },
+    {
+     "src": "isbe",
+     "head": "Knife",
+     "text": "(1) ma'akheleth, literally, an instrument for eating; but used of large knives for slaying animals, cutting up a carcass or a sacrificial victim (Gen 22:6,10; Jdg 19:29; Pro 30:14).",
+     "kind": "quote"
+    }
+   ]
+  },
+  {
+   "id": "e27",
+   "section": "life",
+   "kind": "thing",
+   "text": "lamb",
+   "layer": "nature",
+   "verses": "Gen 22:7",
+   "source": "bz-world",
+   "status": "SINGLE_PROPOSAL",
+   "method": "rule",
+   "notes": [
+    {
+     "src": "isbe",
+     "head": "Lamb",
+     "text": "(3) seh, \"one\" of the flock (Gen 22:7; Lev 5:7).",
+     "kind": "quote"
+    },
+    {
+     "src": "isbe",
+     "head": "Jehovah-Jireh",
+     "text": "There is an allusion to Gen 22:8 where Abraham says, \"God will provide himself (the Revised Version, margin \"will see for himself\") the lamb for a burnt offering.\"",
+     "kind": "quote"
+    }
+   ]
+  },
+  {
+   "id": "e28",
+   "section": "life",
+   "kind": "thing",
+   "text": "altar",
+   "layer": "objects",
+   "verses": "Gen 22:9",
+   "source": "bz-world",
+   "status": "SINGLE_PROPOSAL",
+   "method": "rule",
+   "notes": [
+    {
+     "src": "isbe",
+     "head": "Altar",
+     "text": "For example, when Abraham builds the altar for the sacrifice of Isaac in Gen 22:1 it cannot be supposed that he used metal or wrought stone.",
+     "kind": "quote"
+    },
+    {
+     "src": "isbe",
+     "head": "Altar",
+     "text": "His next place of sacrifice was Hebron (Gen 13:18); and tradition still professes to show the place where his altar stood. A subsequent altar was built on the top of a mountain in the land of Moriah for the sacrifice of Isaac (Gen 22:9).",
+     "kind": "quote"
+    },
+    {
+     "src": "easton-sword",
+     "head": "altar",
+     "text": "Altar (Heb. mizbe’ah, from a word meaning “to slay”), any structure of earth (Exo 20:24) or unwrought stone (20:25) on which sacrifices were offered.",
+     "kind": "made"
+    }
+   ]
+  },
+  {
+   "id": "e29",
+   "section": "life",
+   "kind": "thing",
+   "text": "ram",
+   "layer": "nature",
+   "verses": "Gen 22:13",
+   "source": "bz-world",
+   "status": "SINGLE_PROPOSAL",
+   "method": "rule",
+   "notes": [
+    {
+     "src": "isbe",
+     "head": "Thicket",
+     "text": "thik'-et (cebhakh (Gen 22:13; Isa 9:18; Isa 10:34), or cobhekh (Jer 4:7); in 1Sa 13:6, choach): A thick or dense growth of trees or shrubs (thorns, brambles), in which wild beasts may lurk (Jer 4:7), or animals be caught by their horns (Gen 22:13; Abraham's ram).",
+     "kind": "quote"
+    },
+    {
+     "src": "isbe",
+     "head": "Priesthood",
+     "text": "Abraham offered the ram \"for a burnt-offering in the stead of his son\" (Gen 22:13). In like manner Job offered burnt offerings for his children, and likewise by divine direction for the three \"comforters\" when the great trial had passed (Job 1:5; Job 42:8).",
+     "kind": "quote"
+    }
+   ]
+  },
+  {
+   "id": "e30",
+   "section": "built",
+   "kind": "form",
+   "text": "Narrative",
+   "layer": "form",
+   "verses": "Gen 22:1–13",
+   "source": "bz-genre",
+   "status": "SETTLED",
+   "method": "source"
+  },
+  {
+   "id": "e31",
+   "section": "built",
+   "kind": "form",
+   "text": "theophany",
+   "reasoning": "The text describes direct divine communication and manifestation to Abraham regarding the test of Isaac, which constitutes a theophanic event.",
+   "layer": "form",
+   "verses": "Gen 22:1–18",
+   "source": "ai-suggested",
+   "status": "SINGLE_PROPOSAL",
+   "method": "ai-suggested"
+  },
+  {
+   "id": "e32",
+   "section": "built",
+   "kind": "form",
+   "text": "Narrative › etiological note",
+   "layer": "form",
+   "verses": "Gen 22:14",
+   "source": "bz-forms",
+   "status": "SINGLE_PROPOSAL",
+   "method": "rule",
+   "detail": "Found by a rule: \"unto this day\" or \"therefore it was called…\" explains a name, custom or landmark (cf. Brevard Childs on the \"until this day\" formula)."
+  },
+  {
+   "id": "e33",
+   "section": "built",
+   "kind": "form",
+   "text": "Narrative",
+   "layer": "form",
+   "verses": "Gen 22:15–24",
+   "source": "bz-genre",
+   "status": "SETTLED",
+   "method": "source"
+  },
+  {
+   "id": "e34",
+   "section": "built",
+   "kind": "structure",
+   "text": "Chiasm of the Akedah",
+   "reasoning": "The narrative is structured as a chiastic arrangement where the beginning (command to sacrifice) and end (divine blessing) frame the central action of the journey and the provision of the ram. Proposed by: Gary A. Rendsburg, The Redaction of Genesis, 1986.",
+   "layer": "structure",
+   "verses": "Gen 22:1–19",
+   "source": "ai-suggested",
+   "status": "CONTESTED",
+   "method": "ai-suggested"
+  },
+  {
+   "id": "e35",
+   "section": "built",
+   "kind": "structure",
+   "text": "Parallel panel arrangement",
+   "reasoning": "The narrative functions in two balanced panels: the descent/preparation (1-10) and the intervention/ascent (11-19). Proposed by: Jan P. Fokkelman, Narrative Art in Genesis, 1975.",
+   "layer": "structure",
+   "verses": "Gen 22:1–19",
+   "source": "ai-suggested",
+   "status": "CONTESTED",
+   "method": "ai-suggested"
+  },
+  {
+   "id": "e36",
+   "section": "built",
+   "kind": "poetry",
+   "text": "Parallelism: These two phrases mean basically the same thing.",
+   "layer": "poetry",
+   "verses": "Gen 22:2",
+   "source": "uw-tn",
+   "status": "SETTLED",
+   "method": "source",
+   "detail": "These two phrases mean basically the same thing. The second emphasizes the meaning of the first by repeating the same idea with different words."
+  },
+  {
+   "id": "e37",
+   "section": "built",
+   "kind": "poetry",
+   "text": "Parallelism: The angel repeats the previous command (using different words) in order to emphasize that Abraham should not…",
+   "layer": "poetry",
+   "verses": "Gen 22:12",
+   "source": "uw-tn",
+   "status": "SETTLED",
+   "method": "source",
+   "detail": "The angel repeats the previous command (using different words) in order to emphasize that Abraham should not hurt Isaac. Most languages can do something similar."
+  },
+  {
+   "id": "e38",
+   "section": "built",
+   "kind": "concordance",
+   "text": "Rare word: Moriah (H4179, twice in the Bible)",
+   "layer": "concordance",
+   "verses": "Gen 22:2",
+   "source": "kjv-strongs",
+   "status": "SETTLED",
+   "method": "source"
+  },
+  {
+   "id": "e39",
+   "section": "built",
+   "kind": "concordance",
+   "text": "Rare word: bound (H6123, only here)",
+   "layer": "concordance",
+   "verses": "Gen 22:9",
+   "source": "kjv-strongs",
+   "status": "SETTLED",
+   "method": "source"
+  },
+  {
+   "id": "e40",
+   "section": "built",
+   "kind": "concordance",
+   "text": "Rare word: Jehovah-jireh (H3070, only here)",
+   "layer": "concordance",
+   "verses": "Gen 22:14",
+   "source": "kjv-strongs",
+   "status": "SETTLED",
+   "method": "source"
+  },
+  {
+   "id": "e41",
+   "section": "built",
+   "kind": "voice",
+   "text": "Speakers, verse by verse: Abraham (v1), Abraham (v5), Abraham (v7), Abraham (v8), Yahweh (v11), Abraham (v14)",
+   "layer": "voice",
+   "verses": "Gen 22:1–19",
+   "source": "web-text",
+   "status": "SINGLE_PROPOSAL",
+   "method": "rule"
+  },
+  {
+   "id": "e42",
+   "section": "built",
+   "kind": "repeated",
+   "text": "“here i am” 3 times (v1, v7, v11)",
+   "layer": "text",
+   "verses": "Gen 22:1–19",
+   "source": "web-text",
+   "status": "rule",
+   "method": "rule"
+  },
+  {
+   "id": "e43",
+   "section": "built",
+   "kind": "repeated",
+   "text": "“son your only” 3 times (v2, v12, v16)",
+   "layer": "text",
+   "verses": "Gen 22:1–19",
+   "source": "web-text",
+   "status": "rule",
+   "method": "rule"
+  },
+  {
+   "id": "e44",
+   "section": "built",
+   "kind": "repeated",
+   "text": "“isaac his son” 3 times (v3, v6, v9)",
+   "layer": "text",
+   "verses": "Gen 22:1–19",
+   "source": "web-text",
+   "status": "rule",
+   "method": "rule"
+  },
+  {
+   "id": "e45",
+   "section": "readings",
+   "kind": "intertext",
+   "text": "John 3:16 (45 votes)",
+   "ref": "JHN.3.16",
+   "from": 2,
+   "verses": "Gen 22:2",
+   "layer": "intertext",
+   "source": "openbible-xref",
+   "status": "SETTLED",
+   "method": "source"
+  },
+  {
+   "id": "e46",
+   "section": "readings",
+   "kind": "intertext",
+   "text": "Romans 8:32 (36 votes)",
+   "ref": "ROM.8.32",
+   "from": 2,
+   "verses": "Gen 22:2",
+   "layer": "intertext",
+   "source": "openbible-xref",
+   "status": "SETTLED",
+   "method": "source"
+  },
+  {
+   "id": "e47",
+   "section": "readings",
+   "kind": "intertext",
+   "text": "Hebrews 11:17 (33 votes; both name Abraham)",
+   "ref": "HEB.11.17",
+   "from": 1,
+   "verses": "Gen 22:1",
+   "layer": "intertext",
+   "source": "openbible-xref",
+   "status": "SETTLED",
+   "method": "rule"
+  },
+  {
+   "id": "e48",
+   "section": "readings",
+   "kind": "intertext",
+   "text": "James 2:21 (27 votes)",
+   "ref": "JAS.2.21",
+   "from": 12,
+   "verses": "Gen 22:12",
+   "layer": "intertext",
+   "source": "openbible-xref",
+   "status": "SETTLED",
+   "method": "source"
+  },
+  {
+   "id": "e49",
+   "section": "readings",
+   "kind": "typology",
+   "text": "Isaac as a type of Christ's resurrection",
+   "reasoning": "The 'three days' journey of Abraham and Isaac is frequently identified as a type of Christ's death and resurrection on the third day, with Isaac being received back by Abraham figuratively from the dead. Proposed by: Hebrews 11:19.",
+   "layer": "typology",
+   "verses": "Gen 22:4–12",
+   "source": "ai-suggested",
+   "status": "SINGLE_PROPOSAL",
+   "method": "ai-suggested"
+  },
+  {
+   "id": "e50",
+   "section": "readings",
+   "kind": "typology",
+   "text": "Isaac as a type of Christ bearing the cross",
+   "reasoning": "The act of Isaac carrying the wood for his own sacrifice is widely interpreted by patristic and modern scholars as a foreshadowing of Jesus Christ carrying his own cross to Golgotha. Proposed by: Augustine, City of God, 1426.",
+   "layer": "typology",
+   "verses": "Gen 22:6",
+   "source": "ai-suggested",
+   "status": "SINGLE_PROPOSAL",
+   "method": "ai-suggested"
+  },
+  {
+   "id": "e51",
+   "section": "readings",
+   "kind": "genre",
+   "text": "Legend: folk history and religious history",
+   "layer": "genre",
+   "verses": "Gen 22:1–24",
+   "source": "ralph-2003",
+   "status": "CONTESTED",
+   "method": "source",
+   "detail": "Margaret Nutting Ralph (And God Said What?, chapter 3) calls the patriarch stories legends: more rooted in history than myth, about a real people whose world fits the second millennium BC. They were passed on orally and are a faith interpretation of events, so they do not give exact quotations, chronology or settings. She points to the same treaty-and-well story told of Abraham (Genesis 21) and of Isaac (Genesis 26), and to the great ages, which were not meant as counts of years. The binding of Isaac (Genesis 22) is her example of a legend that carries revelation: Abraham comes to see that his God does not want child sacrifice, and every reader sees faith tested to its roots."
+  },
+  {
+   "id": "e52",
+   "section": "readings",
+   "kind": "genre",
+   "text": "History of real people in a real setting",
+   "layer": "genre",
+   "verses": "Gen 22:1–24",
+   "source": "kitchen-2003",
+   "status": "CONTESTED",
+   "method": "source",
+   "detail": "Kenneth A. Kitchen (On the Reliability of the Old Testament) argues that the patriarch narratives fit the customs, treaty forms, prices and names of the early second millennium BC, and should be read as reliable accounts of real ancestors rather than later legend."
+  },
+  {
+   "id": "e53",
+   "section": "readings",
+   "kind": "genre",
+   "text": "ancestral saga",
+   "reasoning": "The narrative focuses on the patriarch Abraham and his family, functioning as a defining episode in the patriarchal cycle of Genesis. Proposed by: Hermann Gunkel, Genesis, 1901.",
+   "layer": "genre",
+   "verses": "Gen 22:1–19",
+   "source": "ai-suggested",
+   "status": "CONTESTED",
+   "method": "ai-suggested"
+  },
+  {
+   "id": "e54",
+   "section": "readings",
+   "kind": "genre",
+   "text": "exemplary tale",
+   "reasoning": "The narrative is structured to highlight Abraham's obedience as a model for the reader's faith and devotion to God. Proposed by: Terence Fretheim, Genesis, 1994.",
+   "layer": "genre",
+   "verses": "Gen 22:1–19",
+   "source": "ai-suggested",
+   "status": "CONTESTED",
+   "method": "ai-suggested"
+  },
+  {
+   "id": "e55",
+   "section": "readings",
+   "kind": "genre",
+   "text": "etiology",
+   "reasoning": "The verse provides an origin story for the naming of the site and a local tradition concerning the mount of the LORD.",
+   "layer": "genre",
+   "verses": "Gen 22:14",
+   "source": "ai-suggested",
+   "status": "SINGLE_PROPOSAL",
+   "method": "ai-suggested"
+  },
+  {
+   "id": "e56",
+   "section": "readings",
+   "kind": "reception",
+   "text": "Matthew Henry: outline of Genesis 22",
+   "layer": "reception",
+   "verses": "Gen 22:1–24",
+   "source": "henry-mhcc",
+   "status": "SINGLE_PROPOSAL",
+   "method": "source",
+   "detail": "God commands Abraham to offer up Isaac.(1-2)\n\nAbraham's faith and obedience to the Divine command.(3-10)\n\nAnother sacrifice is provided instead of Isaac.(11-14)\n\nThe covenant with Abraham renewed.(15-19)\n\nThe family of Nahor.(20-24)"
+  },
+  {
+   "id": "e57",
+   "section": "readings",
+   "kind": "reception",
+   "text": "Commentary from 34 writers: Clement of Rome, Clement of Alexandria, Tertullian, Origen of Alexandria…",
+   "layer": "reception",
+   "verses": "Gen 22:1–24",
+   "source": "henry-mhcc",
+   "status": "SINGLE_PROPOSAL",
+   "method": "source"
+  },
+  {
+   "id": "e58",
+   "section": "readings",
+   "kind": "theme",
+   "text": "Faith: -In the offering up of Isaac",
+   "layer": "themes",
+   "verses": "Gen 22:1–19",
+   "source": "naves",
+   "status": "SETTLED",
+   "method": "source"
+  },
+  {
+   "id": "e59",
+   "section": "places",
+   "kind": "map",
+   "text": "Map of Moriah and The Lord Will Provide and Beersheba, with candidate sites",
+   "places": [
+    {
+     "id": "adaf385",
+     "name": "Moriah",
+     "status": "uncertain",
+     "sites": [
+      {
+       "name": "about 2 km around Mount Moriah",
+       "x": 35.236,
+       "y": 31.778,
+       "score": 325
+      },
+      {
+       "name": "about 2 km around Al Eizariya",
+       "x": 35.256,
+       "y": 31.772,
+       "score": 48
+      },
+      {
+       "name": "about 2 km around Mount Gerizim",
+       "x": 35.273,
+       "y": 32.199,
+       "score": 29
+      }
+     ]
+    },
+    {
+     "id": "a559399",
+     "name": "The Lord Will Provide",
+     "status": "uncertain",
+     "sites": [
+      {
+       "name": "another name for Mount Moriah",
+       "x": 35.236,
+       "y": 31.778,
+       "score": 444
+      },
+      {
+       "name": "another name for Moreh 1",
+       "x": 35.282,
+       "y": 32.214,
+       "score": 25
+      }
+     ]
+    },
+    {
+     "id": "a075d61",
+     "name": "Beersheba",
+     "status": "uncertain",
+     "sites": [
+      {
+       "name": "another name for Beersheba 1",
+       "x": 34.841,
+       "y": 31.245,
+       "score": 406
+      },
+      {
+       "name": "Bir es Seba",
+       "x": 34.793,
+       "y": 31.237,
+       "score": 286
+      }
+     ]
+    }
+   ],
+   "verses": "Gen 22:1–19",
+   "layer": "places",
+   "source": "openbible-geo",
+   "status": "CONTESTED",
+   "method": "source"
+  },
+  {
+   "id": "e60",
+   "section": "images",
+   "kind": "photo",
+   "for": "e24",
+   "text": "Donkey (photo)",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Donkey_in_Clovelly%2C_North_Devon%2C_England.jpg/330px-Donkey_in_Clovelly%2C_North_Devon%2C_England.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://commons.wikimedia.org/wiki/File:Donkey_in_Clovelly,_North_Devon,_England.jpg",
+   "author": "Adrian Pingstone",
+   "licence": "Public domain",
+   "verses": "Gen 22:3",
+   "layer": "images",
+   "source": "wikimedia",
+   "status": "rule",
+   "method": "rule"
+  },
+  {
+   "id": "e61",
+   "section": "images",
+   "kind": "drawing",
+   "for": "e25",
+   "text": "A bundle of split wood, and a clay pot carrying coals",
+   "file": "wood-fire.svg",
+   "credit": "Drawing: Bible Zoom (illustrative)",
+   "verses": "Gen 22:3",
+   "layer": "images",
+   "source": "bz-drawings",
+   "status": "rule",
+   "method": "rule"
+  },
+  {
+   "id": "e62",
+   "section": "images",
+   "kind": "drawing",
+   "for": "e26",
+   "text": "A large knife with a wide blade and a wooden handle",
+   "file": "knife.svg",
+   "credit": "Drawing: Bible Zoom (illustrative)",
+   "verses": "Gen 22:6",
+   "layer": "images",
+   "source": "bz-drawings",
+   "status": "rule",
+   "method": "rule"
+  },
+  {
+   "id": "e63",
+   "section": "images",
+   "kind": "photo",
+   "for": "e27",
+   "text": "Sheep (photo)",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Flock_of_sheep.jpg/330px-Flock_of_sheep.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://commons.wikimedia.org/wiki/File:Flock_of_sheep.jpg",
+   "author": "Keith Weller",
+   "licence": "Public domain",
+   "verses": "Gen 22:7",
+   "layer": "images",
+   "source": "wikimedia",
+   "status": "rule",
+   "method": "rule"
+  },
+  {
+   "id": "e64",
+   "section": "images",
+   "kind": "drawing",
+   "for": "e28",
+   "text": "An altar of uncut field stones with wood laid on top",
+   "file": "altar.svg",
+   "credit": "Drawing: Bible Zoom (illustrative)",
+   "verses": "Gen 22:9",
+   "layer": "images",
+   "source": "bz-drawings",
+   "status": "rule",
+   "method": "rule"
+  },
+  {
+   "id": "e65",
+   "section": "images",
+   "kind": "drawing",
+   "for": "e29",
+   "text": "A ram with curled horns caught in a thorny thicket",
+   "file": "ram-thicket.svg",
+   "credit": "Drawing: Bible Zoom (illustrative)",
+   "verses": "Gen 22:13",
+   "layer": "images",
+   "source": "bz-drawings",
+   "status": "rule",
+   "method": "rule"
+  },
+  {
+   "id": "e66",
+   "section": "images",
+   "kind": "photo",
+   "for": "a075d61",
+   "text": "Beersheba (photo)",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Tel_Be%27er_Sheva_Overview_2007041.JPG/330px-Tel_Be%27er_Sheva_Overview_2007041.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://commons.wikimedia.org/wiki/File:Tel_Be%27er_Sheva_Overview_2007041.JPG",
+   "author": "gugganij",
+   "licence": "CC BY-SA 3.0",
+   "verses": "Gen 22:1–19",
+   "layer": "images",
+   "source": "wikimedia",
+   "status": "rule",
+   "method": "rule"
+  },
+  {
+   "id": "e67",
+   "section": "images",
+   "kind": "drawing",
+   "for": "cover",
+   "text": "Hills at dawn with a path leading to a far mountain",
+   "file": "cover-journey.svg",
+   "credit": "Drawing: Bible Zoom (illustrative)",
+   "verses": "Gen 22:1–19",
+   "layer": "images",
+   "source": "bz-drawings",
+   "status": "rule",
+   "method": "rule"
+  },
+  {
+   "id": "e68",
+   "section": "moral",
+   "kind": "commentary",
+   "text": "והעלהו AND OFFER HIM (literally, bring him up) — He did not say, “Slay him”, because the Holy One, blessed be He, did not desire that he should slay him, but he told him to bring him up to the mountain to prepare him as a burnt offering. So when he had taken him up, God said to him, “Bring him down” (Genesis Rabbah 56:8).",
+   "writer": "Rashi",
+   "work": "Commentary on the Hebrew Bible",
+   "year": 1090,
+   "tradition": "Jewish",
+   "verses": "Gen 22:2",
+   "layer": "reception",
+   "source": "rashi",
+   "status": "SINGLE_PROPOSAL",
+   "method": "source"
+  },
+  {
+   "id": "e69",
+   "section": "moral",
+   "kind": "commentary",
+   "text": "כי עתה ידעתי FOR NOW I KNOW—R. Aba said: Abraham said to God, “I will lay my complaint before you. Yesterday (on an earlier occasion) you told me, (Genesis 21:12) “In Isaac shall seed be called to thee”, and then again you said, (Genesis 21:2) “Take now thy son”. Now you tell me, “Lay not thy hand upon the lad”! The Holy One, blessed be He, said to him, in the words of Psalms 89:35, “My covenant will I not profane, nor alter that which is gone out of My lips”. When I told you, “Take thy son”, I was not altering that which went out from My lips, namely, My promise that you would have descendants through Isaac. I did not tell you “Slay him” but bring him up to the mountain. You have brought …",
+   "writer": "Rashi",
+   "work": "Commentary on the Hebrew Bible",
+   "year": 1090,
+   "tradition": "Jewish",
+   "verses": "Gen 22:12",
+   "layer": "reception",
+   "source": "rashi",
+   "status": "SINGLE_PROPOSAL",
+   "method": "source"
+  },
+  {
+   "id": "e70",
+   "section": "moral",
+   "kind": "commentary",
+   "text": "AND G-D TRIED ABRAHAM. The matter of “trial,”, III, 24. in my opinion, is as follows: Since a man’s deeds are at his absolute free command, to perform them or not to perform them at his will, on the part of one who is tried it is called “a trial.” But on the part of the One, blessed be He, who tries the person, it is a command that the one being tested should bring forth the matter from the potential into actuality so that he may be rewarded for a good deed, not for a good thought alone.\nKnow further that G-d trieth the righteous, for knowing that the righteous will do His will, He desires to make him even more upright, and so He commands him to undertake a test, but He does not try the …",
+   "writer": "Ramban (Nachmanides)",
+   "work": "Commentary on the Torah",
+   "year": 1270,
+   "tradition": "Jewish",
+   "verses": "Gen 22:1",
+   "layer": "reception",
+   "source": "ramban",
+   "status": "SINGLE_PROPOSAL",
+   "method": "source"
+  },
+  {
+   "id": "e71",
+   "section": "moral",
+   "kind": "see",
+   "text": "See e22: Firstborn; Firstling",
+   "see": "e22",
+   "verses": "Gen 22:12",
+   "layer": "encyclopedia",
+   "source": "isbe",
+   "status": "quote",
+   "method": "rule"
+  },
+  {
+   "id": "e72",
+   "section": "moral",
+   "kind": "see",
+   "text": "See e51: Legend: folk history and religious history",
+   "see": "e51",
+   "verses": "Gen 22:1–24",
+   "layer": "genre",
+   "source": "ralph-2003",
+   "status": "CONTESTED",
+   "method": "source"
+  }
+ ]
+}

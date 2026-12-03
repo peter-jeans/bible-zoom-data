@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="A large knife with a wide blade and a wooden handle">
+<rect width="320" height="200" fill="#f6efe2"/>
+<g transform="rotate(-12 160 100)">
+<path d="M40 100 Q150 70 250 92 L262 100 L250 108 Q150 118 40 104Z" fill="#c9a86a" stroke="#5b4630" stroke-width="2.5"/>
+<path d="M60 99 Q150 82 240 96" fill="none" stroke="#e9d6a9" stroke-width="3" stroke-linecap="round"/>
+<rect x="262" y="93" width="10" height="14" rx="2" fill="#6b4b2e" stroke="#3d2a19" stroke-width="2"/>
+<rect x="272" y="95" width="40" height="10" rx="5" fill="#8a5a33" stroke="#3d2a19" stroke-width="2"/>
+</g>
+<text x="160" y="176" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="#5b4630">ma’akheleth: a large knife for slaughter and cutting up</text>
+<text x="160" y="192" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10.5" fill="#7a6a55">Drawing for illustration; the text does not describe the blade</text>
+</svg>

@@ -1,0 +1,652 @@
+{
+  "template_version": "0.3.0",
+  "status": "DRAFT",
+  "status_note": "Worked example 1 for template v0.2.0, drafted in the owner's session on 2026-12-03 for review. It cites only the evidence pack GEN.22.1-19.evidence.json. Not approved.",
+  "passage": "GEN 22:1-19",
+  "kind": "narrative",
+  "sections": {
+    "cover": {
+      "title": "God tests Abraham",
+      "subtitle": "The binding of Isaac",
+      "chips": {
+        "where": {
+          "text": "The land of Moriah, then home to Beersheba",
+          "cites": [
+            "e5",
+            "e7"
+          ]
+        },
+        "who": {
+          "text": "Abraham, Isaac, Yahweh's angel",
+          "cites": [
+            "e13",
+            "e15"
+          ]
+        },
+        "when": {
+          "text": "After Isaac's birth and the treaty at Beersheba",
+          "cites": [
+            "e3",
+            "e4"
+          ]
+        }
+      },
+      "timeline": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    "story": {
+      "paragraphs": [
+        [
+          {
+            "text": "Genesis 22 opens “after these things”, at the end of a run of stories about Abraham's family.",
+            "cites": []
+          },
+          {
+            "text": "Lot's grandsons become the ancestors of the Moabites and Ammonites.",
+            "cites": [
+              "e1"
+            ]
+          },
+          {
+            "text": "Abraham lies about Sarah to Abimelech, king of the Philistines.",
+            "cites": [
+              "e2"
+            ]
+          },
+          {
+            "text": "Then Isaac is born to Sarah, while Ishmael, Abraham's other son, grows up in the desert.",
+            "cites": [
+              "e3"
+            ]
+          },
+          {
+            "text": "Last, Abraham makes a treaty with King Abimelech at Beersheba.",
+            "cites": [
+              "e4"
+            ]
+          },
+          {
+            "text": "So when this scene begins, Isaac is the son at home, Ishmael lives far away, and Abraham has settled near Beersheba.",
+            "cites": [
+              "e3",
+              "e4"
+            ]
+          },
+          {
+            "text": "The text does not say how old Isaac is or how long after these events the test comes.",
+            "cites": []
+          }
+        ]
+      ]
+    },
+    "places": {
+      "paragraphs": [
+        [
+          {
+            "text": "God sends Abraham into “the land of Moriah”, to a mountain he will show him.",
+            "cites": [
+              "e10"
+            ]
+          },
+          {
+            "text": "Moriah is a rare name, used only twice in the Bible.",
+            "cites": [
+              "e38"
+            ]
+          },
+          {
+            "text": "Where it was is debated.",
+            "cites": []
+          },
+          {
+            "text": "Easton's Bible Dictionary (1897) places Moriah just north-east of Zion, across the Tyropoean valley.",
+            "cites": [
+              "e11"
+            ]
+          },
+          {
+            "text": "The International Standard Bible Encyclopedia (1915) notes that a journey from the land of the Philistines, seeing the place on the third day, suggests a prominent mountain farther north than Jerusalem.",
+            "cites": [
+              "e12"
+            ]
+          },
+          {
+            "text": "Abraham names the place “Yahweh Will Provide” and goes home to Beersheba, whose exact site is uncertain.",
+            "cites": [
+              "e6",
+              "e7",
+              "e8"
+            ]
+          }
+        ]
+      ],
+      "map": {
+        "cites": [
+          "e59"
+        ],
+        "journey": "Beersheba to the land of Moriah, three days (v4), and home to Beersheba (v19)"
+      }
+    },
+    "world": {
+      "items": [
+        {
+          "heading": "Child sacrifice",
+          "sentences": [
+            {
+              "text": "The International Standard Bible Encyclopedia (1915) recalls that Mesha, king of Moab, sacrificed his heir to the god Chemosh (2 Kings 3:27).",
+              "cites": [
+                "e22"
+              ]
+            },
+            {
+              "text": "It says the “barbarous custom” must have died out early in Israel's religion, and points to this passage.",
+              "cites": [
+                "e22"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "The burnt offering",
+          "sentences": [
+            {
+              "text": "Easton (1897) lists Abraham's offering here with those of Abel, Noah and the Hebrews in Egypt.",
+              "cites": [
+                "e23"
+              ]
+            },
+            {
+              "text": "The encyclopedia notes that Abraham offered the ram “in the stead of his son”, as Job later offered burnt offerings for his children.",
+              "cites": [
+                "e19"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "An altar of field stones",
+          "sentences": [
+            {
+              "text": "Of this altar the encyclopedia says “it cannot be supposed that he used metal or wrought stone.”",
+              "cites": [
+                "e16"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Possessing the gate",
+          "sentences": [
+            {
+              "text": "In the promise, the offspring will “possess the gate” of their enemies.",
+              "cites": []
+            },
+            {
+              "text": "The encyclopedia explains that to possess the gate was to possess the city, since the gate was the place most open to attack.",
+              "cites": [
+                "e20"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "life": {
+      "items": [
+        {
+          "heading": "The donkey",
+          "verses": "v3, v5",
+          "sentences": [
+            {
+              "text": "Abraham rises early in the morning and saddles his donkey.",
+              "cites": []
+            },
+            {
+              "text": "The International Standard Bible Encyclopedia (1915) says to saddle an ass is literally to “bind up” or “gird about”, and that the ass belongs to peaceful work and travel, while the horse belongs to war.",
+              "cites": [
+                "e24"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Wood and fire",
+          "verses": "v3, v6",
+          "sentences": [
+            {
+              "text": "Abraham splits the wood before setting out; Isaac carries it, and Abraham carries the fire.",
+              "cites": []
+            },
+            {
+              "text": "The encyclopedia (1915) notes that wood was the fuel for sacrificial fire, while charcoal, branches, thorns and grass were burned for other purposes.",
+              "cites": [
+                "e25"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "The knife",
+          "verses": "v6, v10",
+          "sentences": [
+            {
+              "text": "The Hebrew word, ma'akheleth, is literally “an instrument for eating”.",
+              "cites": [
+                "e26"
+              ]
+            },
+            {
+              "text": "The encyclopedia (1915) says it was used of large knives for slaying animals and cutting up a carcass or a sacrificial victim; Easton (1897) agrees.",
+              "cites": [
+                "e26"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "The lamb",
+          "verses": "v7, v8",
+          "sentences": [
+            {
+              "text": "Isaac asks where the lamb is.",
+              "cites": []
+            },
+            {
+              "text": "The word here is seh, “one” of the flock (encyclopedia, 1915).",
+              "cites": [
+                "e27"
+              ]
+            },
+            {
+              "text": "Abraham's answer, “God will provide himself the lamb”, is echoed in the place name Jehovah-Jireh.",
+              "cites": [
+                "e27"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "The altar",
+          "verses": "v9",
+          "sentences": [
+            {
+              "text": "Abraham builds the altar and lays the wood in order.",
+              "cites": []
+            },
+            {
+              "text": "Easton (1897) derives the Hebrew word mizbe’ah from a word meaning “to slay”, and describes altars as structures of earth or unwrought stone.",
+              "cites": [
+                "e28"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "The ram in the thicket",
+          "verses": "v13",
+          "sentences": [
+            {
+              "text": "The ram is caught in a thicket by its horns.",
+              "cites": []
+            },
+            {
+              "text": "The encyclopedia (1915) describes a thicket as a dense growth of trees or shrubs, thorns and brambles, where animals could be caught by their horns.",
+              "cites": [
+                "e29"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "built": {
+      "paragraphs": [
+        [
+          {
+            "text": "The passage is a narrative.",
+            "cites": [
+              "e30"
+            ]
+          },
+          {
+            "text": "Two outlines have been proposed (both AI-suggested from the scholars named, unreviewed): Rendsburg (1986) sees a chiasm, the command and the blessing framing the journey and the ram; Fokkelman (1975) sees two balanced panels, the preparation (verses 1–10) and the rescue and return (verses 11–19).",
+            "cites": [
+              "e34",
+              "e35"
+            ]
+          },
+          {
+            "text": "Three phrases come back three times each: “Here I am” (verses 1, 7, 11), “your son, your only son” (verses 2, 12, 16) and “Isaac his son” (verses 3, 6, 9).",
+            "cites": [
+              "e42",
+              "e43",
+              "e44"
+            ]
+          },
+          {
+            "text": "Two words are used only here in the Bible: the word for binding Isaac, and the place name Jehovah-jireh.",
+            "cites": [
+              "e39",
+              "e40"
+            ]
+          }
+        ]
+      ],
+      "margin": [
+        {
+          "verse": 1,
+          "note": "“Here I am” (1 of 3)",
+          "cites": [
+            "e42"
+          ]
+        },
+        {
+          "verse": 9,
+          "note": "“bound”: this Hebrew word is used only here",
+          "cites": [
+            "e39"
+          ]
+        },
+        {
+          "verse": 14,
+          "note": "A place name explained “to this day”",
+          "cites": [
+            "e32"
+          ]
+        }
+      ]
+    },
+    "readings": {
+      "items": [
+        {
+          "heading": "In the rest of the Bible",
+          "sentences": [
+            {
+              "text": "Readers on OpenBible.info most often link this chapter to John 3:16 (45 votes), Romans 8:32 (36), Hebrews 11:17 (33), which names Abraham, and James 2:21 (27).",
+              "cites": [
+                "e45",
+                "e46",
+                "e47",
+                "e48"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Isaac as a picture of Christ",
+          "sentences": [
+            {
+              "text": "Some readers see Isaac carrying the wood as a picture of Jesus carrying his cross, a reading proposed from Augustine's City of God.",
+              "cites": [
+                "e50"
+              ]
+            },
+            {
+              "text": "Others, following Hebrews 11:19, read the three days and Isaac's return as a picture of death and resurrection.",
+              "cites": [
+                "e49"
+              ]
+            },
+            {
+              "text": "Both are AI-suggested proposals, not yet reviewed.",
+              "cites": [
+                "e49",
+                "e50"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What kind of story is it?",
+          "sentences": [
+            {
+              "text": "Margaret Nutting Ralph reads the patriarch stories as legend, rooted in history and passed on orally; in her reading Abraham comes to see that his God does not want child sacrifice.",
+              "cites": [
+                "e51"
+              ]
+            },
+            {
+              "text": "Kenneth Kitchen argues they fit the customs, treaty forms, prices and names of the early second millennium BC, and should be read as reliable accounts of real ancestors.",
+              "cites": [
+                "e52"
+              ]
+            },
+            {
+              "text": "Two more readings are AI-suggested: an ancestral saga (Gunkel, 1901) and an exemplary tale of obedience (Fretheim, 1994).",
+              "cites": [
+                "e53",
+                "e54"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Matthew Henry",
+          "sentences": [
+            {
+              "text": "Matthew Henry's commentary reads it in four steps: the command (verses 1–2), Abraham's faith and obedience (3–10), another sacrifice provided instead of Isaac (11–14), and the covenant renewed (15–19).",
+              "cites": [
+                "e56"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "cards": {
+      "items": []
+    },
+    "moral": {
+      "items": [
+        {
+          "heading": "The question",
+          "sentences": [
+            {
+              "text": "God tells a father to offer his son as a burnt offering, and the father sets out to do it. How could that be right?",
+              "cites": []
+            }
+          ]
+        },
+        {
+          "heading": "Rashi (Jewish, about 1090): God never meant Isaac to die",
+          "sentences": [
+            {
+              "text": "Rashi notes that God said “bring him up”, not “Slay him”, because God “did not desire that he should slay him”; when Abraham had brought him up, God said “Bring him down”.",
+              "cites": [
+                "e68"
+              ]
+            },
+            {
+              "text": "On verse 12 Rashi gives Abraham a complaint: God had promised descendants through Isaac, then said “Take now thy son”. God answers that he never said “Slay him”.",
+              "cites": [
+                "e69"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Ramban (Jewish, about 1270): what a test is",
+          "sentences": [
+            {
+              "text": "Ramban says a trial is a command that brings what is in a person “from the potential into actuality”, so the good deed is done, not only thought; and that God tries the righteous, not the wicked.",
+              "cites": [
+                "e70"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Against the background of child sacrifice",
+          "sentences": [
+            {
+              "text": "The International Standard Bible Encyclopedia (1915) reads verse 12 as a sign that this “barbarous custom” died out early in Israel's religion.",
+              "cites": [
+                "e22"
+              ]
+            },
+            {
+              "text": "Margaret Nutting Ralph reads the story as a legend in which Abraham comes to see that his God does not want child sacrifice.",
+              "cites": [
+                "e51"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Side by side",
+          "sentences": [
+            {
+              "text": "These readings come from different traditions and centuries. Bible Zoom shows them together and does not choose between them.",
+              "cites": []
+            }
+          ]
+        }
+      ],
+      "question": {
+        "template": "q-moral",
+        "text": "The story can be read as God never meaning Isaac to die (Rashi), as a test that turns faith into action (Ramban), or as Abraham learning that God does not want child sacrifice (Ralph). Which helps you most, and how would you talk about this story with someone who finds it troubling?",
+        "cites": [
+          "e68",
+          "e70",
+          "e51"
+        ]
+      }
+    }
+  },
+  "left_out": [
+    {
+      "section": "cards",
+      "reason": "No ? Card in the published data overlaps Genesis 22:1–19."
+    },
+    {
+      "section": "world",
+      "reason": "The authorship note (e21, unfoldingWord) is about the whole book, not this passage."
+    }
+  ],
+  "questions": [
+    {
+      "template": "q-repeated",
+      "text": "Count the times someone says “Here I am” (verses 1, 7 and 11). Who is speaking to Abraham each time, and what does his answer show?",
+      "cites": [
+        "e42"
+      ]
+    },
+    {
+      "template": "q-journey",
+      "text": "The place comes into sight only on the third day. What might Abraham have thought on the way, and what might Isaac have noticed?",
+      "cites": [
+        "e12"
+      ]
+    },
+    {
+      "template": "q-custom",
+      "text": "Child sacrifice was known among Israel's neighbours. What does this story say against that background?",
+      "cites": [
+        "e22"
+      ]
+    },
+    {
+      "template": "q-later-reading",
+      "text": "Read Hebrews 11:17–19, one of the passages readers link most often to this story. Does it change how you read Abraham's words in verse 5, “We will worship, and come back to you”?",
+      "cites": [
+        "e47",
+        "e49"
+      ]
+    },
+    {
+      "template": "q-contested-genre",
+      "text": "Ralph reads this as legend, Kitchen as history. What changes for you if it is one or the other?",
+      "cites": [
+        "e51",
+        "e52"
+      ]
+    }
+  ],
+  "options": {
+    "sources_page": false,
+    "extra_questions": false,
+    "apply": true,
+    "answer_space": true,
+    "moral": true
+  },
+  "extra_questions": [
+    {
+      "template": "q-rare-word",
+      "text": "The Hebrew word for “bound” in verse 9 is used only here in the Bible. Why might the writer choose a word found nowhere else for this moment?",
+      "cites": [
+        "e39"
+      ]
+    },
+    {
+      "template": "q-typology",
+      "text": "Some readers see Isaac carrying the wood as a picture of Jesus carrying his cross. What do you make of that reading, and what might it leave out?",
+      "cites": [
+        "e50"
+      ]
+    },
+    {
+      "template": "q-other-reading",
+      "text": "Read James 2:21. How does it use this story, and how is that different from Hebrews 11:17?",
+      "cites": [
+        "e48",
+        "e47"
+      ]
+    },
+    {
+      "template": "q-place-name",
+      "text": "Abraham names the place “Yahweh Will Provide”. Why do you think the main scene ends with a name, and how does it echo what Abraham told Isaac in verse 8?",
+      "cites": [
+        "e6"
+      ]
+    },
+    {
+      "template": "q-silence",
+      "text": "The text does not say what Isaac thought or said when he was bound on the altar. What do you imagine, and why might the writer leave it out?",
+      "cites": []
+    }
+  ],
+  "apply": {
+    "personal": [
+      {
+        "text": "Abraham answers “Here I am” each time he is called, even when the call is hard. What would it look like for you to answer that way this week?",
+        "cites": [
+          "e42"
+        ]
+      },
+      {
+        "text": "Abraham tells Isaac that God will provide before he can see how. Where are you waiting to see how something will be provided?",
+        "cites": []
+      }
+    ],
+    "church": [
+      {
+        "text": "This story is read as legend and as history, and as a picture of Christ. How can our group hold different readings with respect while studying the same text?",
+        "cites": [
+          "e51",
+          "e52",
+          "e50"
+        ]
+      },
+      {
+        "text": "The promise ends with all the nations of the earth being blessed. How does our church share what it has received with people outside it?",
+        "cites": []
+      }
+    ],
+    "community": [
+      {
+        "text": "The encyclopedia recalls a king who sacrificed his heir, and reads this story against that “barbarous custom”. Which children and young people in our community are most at risk, and what could we do with them?",
+        "cites": [
+          "e22"
+        ]
+      },
+      {
+        "text": "The promise speaks of blessing for all the nations. Where in our neighbourhood could we be a blessing to people unlike us?",
+        "cites": []
+      }
+    ]
+  }
+}

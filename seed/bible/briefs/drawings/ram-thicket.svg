@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="A ram with curled horns caught in a thorny thicket">
+<rect width="320" height="200" fill="#f6efe2"/>
+<path d="M0 168 Q100 158 200 166 T320 162 V200 H0Z" fill="#cdbb92"/>
+<g stroke="#4f5a2e" stroke-width="2.5" fill="none" stroke-linecap="round">
+<path d="M150 170 Q140 120 110 90"/><path d="M160 170 Q170 110 150 70"/><path d="M175 170 Q200 120 230 96"/><path d="M168 170 Q190 100 212 70"/>
+<path d="M120 102 l-8 -4 M132 120 l-9 2 M156 92 l-8 -6 M206 112 l9 -3 M196 92 l8 -7 M222 100 l6 -8"/>
+</g>
+<ellipse cx="160" cy="138" rx="46" ry="24" fill="#efe6d2" stroke="#5b4630" stroke-width="2.5"/>
+<g fill="#efe6d2" stroke="#5b4630" stroke-width="2"><circle cx="134" cy="132" r="9"/><circle cx="150" cy="124" r="9"/><circle cx="170" cy="124" r="9"/><circle cx="188" cy="132" r="9"/></g>
+<path d="M126 148 v20 M142 154 v16 M176 154 v16 M192 148 v20" stroke="#5b4630" stroke-width="4" stroke-linecap="round"/>
+<path d="M206 118 q14 -6 22 4 q6 10 -4 16 q-10 4 -18 -4Z" fill="#e7dcc4" stroke="#5b4630" stroke-width="2.5"/>
+<path d="M212 116 q-4 -18 12 -20 q16 0 14 14 q-2 10 -12 8" fill="none" stroke="#7a5a3a" stroke-width="5" stroke-linecap="round"/>
+<circle cx="220" cy="124" r="1.8" fill="#3d2a19"/>
+<path d="M224 104 Q232 92 214 84" stroke="#4f5a2e" stroke-width="2.5" fill="none"/>
+<text x="160" y="192" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#5b4630">“caught in the thicket by his horns” (v13)</text>
+</svg>

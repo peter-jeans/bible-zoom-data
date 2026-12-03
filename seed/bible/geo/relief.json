@@ -1,0 +1,35 @@
+{
+  "about": "Hillshade (light from the north-west, 45°) for Bible Zoom maps, as transparent PNGs on a plain longitude/latitude grid. Lay each image over [west, south, east, north] under coastlines and labels.",
+  "credit": "Relief: Bible Zoom hillshade from Mapzen Terrain Tiles (AWS Open Data; data from NASA SRTM, ETOPO1 and others)",
+  "credit_url": "https://registry.opendata.aws/terrain-tiles/",
+  "regions": [
+    {
+      "id": "wide",
+      "about": "Bible world: Mediterranean to Persia",
+      "file": "geo/relief/wide.png",
+      "bounds": [
+        -10,
+        12,
+        62,
+        48
+      ],
+      "width": 900,
+      "height": 450,
+      "source_zoom": 5
+    },
+    {
+      "id": "levant",
+      "about": "Israel, Jordan, Sinai and Lebanon in detail",
+      "file": "geo/relief/levant.png",
+      "bounds": [
+        31.5,
+        28.5,
+        38.5,
+        35
+      ],
+      "width": 1167,
+      "height": 1083,
+      "source_zoom": 8
+    }
+  ]
+}

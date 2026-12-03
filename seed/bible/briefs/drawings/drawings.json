@@ -1,0 +1,15 @@
+{
+  "about": "Original Bible Zoom drawings for passage briefs (2026-12-03). Illustrative, not to scale; captions say what the text does not describe. Free to use with the app.",
+  "credit": "Drawing: Bible Zoom (illustrative)",
+  "photo_subjects_ok": ["Donkey", "Sheep", "Goat", "Camel", "Ox", "Cattle", "Olive", "Fig", "Grape", "Wheat", "Barley", "Date palm", "Cedar"],
+  "photo_rule": "A photo from the image index is used only when its subject is a living thing that looks today as it did then (the list above). Made things (altars, knives, gates, buildings) use a drawing, because the index's photos show modern or foreign versions.",
+  "words": {
+    "altar": { "file": "altar.svg", "alt": "An altar of uncut field stones with wood laid on top" },
+    "knife": { "file": "knife.svg", "alt": "A large knife with a wide blade and a wooden handle" },
+    "wood": { "file": "wood-fire.svg", "alt": "A bundle of split wood, and a clay pot carrying coals" },
+    "ram": { "file": "ram-thicket.svg", "alt": "A ram with curled horns caught in a thorny thicket" }
+  },
+  "covers": {
+    "GEN.22.1-19": { "file": "cover-journey.svg", "alt": "Hills at dawn with a path leading to a far mountain" }
+  }
+}

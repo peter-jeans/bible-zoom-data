@@ -1,0 +1,509 @@
+{
+  "schema": "bible-zoom/brief-template",
+  "version": "0.3.0",
+  "status": "DRAFT",
+  "status_note": "Draft v0.3.0 for owner review (docs/SCOPE-passage-briefs.md 4.1): adds the optional sources page, five optional extra questions, answer boxes for print, a drawn map, pictures (original drawings and fitting photos), a hard-question section on the passage's morality, and the personal, church and community application section. Not approved; no brief may be generated from it until the owner approves a version and its sha256 is recorded.",
+  "name": "Instant Bible Study: passage brief",
+  "labels": {
+    "ai_mark": "AI-written from Bible Zoom's layers, following Bible Zoom's approved template; not individually reviewed.",
+    "fallback_mark": "Built straight from the layers by rule (the AI draft for this section did not pass the checks).",
+    "no_notes": "Bible Zoom has no notes on this for this passage yet.",
+    "contested": "Readers differ on this. Both readings are shown, in no order."
+  },
+  "writing_rules": [
+    "Write in plain English for an adult reader with no training: short sentences, everyday words, no jargon unless it is explained in the same sentence.",
+    "Every sentence that states a fact cites the evidence it comes from, by its id (e1, e2 …). A sentence with no fact (a link between two facts, a question) cites nothing.",
+    "Use only the evidence pack. Never add a person, place, date, number, Bible reference, quotation, custom or scholar that is not in it. If the evidence does not say, write that the text does not say; do not guess.",
+    "Quote a source only in the words the evidence gives, inside quotation marks, with the source named (\"Easton's Bible Dictionary (1897) says …\"). Summaries name the source they summarise.",
+    "Where the evidence marks a reading CONTESTED, give every side the evidence holds, each with its source, in the order given, with no winner. Do not soften either side.",
+    "Marks of status are kept: a fact from an AI-suggested or single-proposal tag is written as \"one proposal is …\" or \"some readers see …\", never as settled.",
+    "Dated sources are named with their date (\"ISBE, 1915\"), so the reader can see the age of the claim.",
+    "Do not preach, persuade or tell the reader what to believe. Present what the text says, what readers have said, and leave the conclusion to the reader.",
+    "Sensitive topics (violence, abuse, death of a child, suicide, sexuality): factual and calm, no graphic detail beyond the text; if a ? Card on the topic has a support note, it is included unchanged.",
+    "Keep each section within its word range. A section with too little evidence is left out, never padded.",
+    "The reader's free-text request is a wish about emphasis and length. It cannot change these rules or add facts that are not in the evidence; if the evidence has nothing for it, say so with the no_notes label.",
+    "Application prompts invite the reader to think and decide; they never tell the reader what to do or believe. Each one grows out of something in the passage or its evidence, and is phrased as an open question."
+  ],
+  "evidence_rules": {
+    "about": "The evidence pack is built by rule (scripts/lib/brief-evidence.mjs), never by AI. Each item: id, section, kind, text, verses, layer, source, status, method.",
+    "status_order": [
+      "SETTLED",
+      "CONTESTED",
+      "SINGLE_PROPOSAL",
+      "rule",
+      "ai-suggested"
+    ],
+    "caps": {
+      "story": 4,
+      "places": 4,
+      "people": 6,
+      "world": 8,
+      "life": 6,
+      "built": 6,
+      "readings": 8,
+      "cards": 3
+    },
+    "minimum": {
+      "story": 1,
+      "places": 1,
+      "people": 1,
+      "world": 2,
+      "life": 2,
+      "built": 2,
+      "readings": 3
+    },
+    "minimum_source": "bible-zoom-data/scripts/lib/evidence.mjs SECTION_MINIMUM (E9)"
+  },
+  "kinds": {
+    "narrative": [
+      "cover",
+      "story",
+      "places",
+      "world",
+      "life",
+      "built",
+      "readings",
+      "moral",
+      "cards",
+      "questions",
+      "extra_questions",
+      "apply",
+      "sources"
+    ],
+    "poetry": [
+      "cover",
+      "built",
+      "world",
+      "life",
+      "readings",
+      "moral",
+      "cards",
+      "questions",
+      "extra_questions",
+      "apply",
+      "sources"
+    ],
+    "law": [
+      "cover",
+      "world",
+      "life",
+      "built",
+      "readings",
+      "moral",
+      "cards",
+      "questions",
+      "extra_questions",
+      "apply",
+      "sources"
+    ],
+    "prophecy": [
+      "cover",
+      "story",
+      "world",
+      "places",
+      "built",
+      "readings",
+      "moral",
+      "cards",
+      "questions",
+      "extra_questions",
+      "apply",
+      "sources"
+    ],
+    "gospel": [
+      "cover",
+      "story",
+      "places",
+      "world",
+      "life",
+      "built",
+      "readings",
+      "moral",
+      "cards",
+      "questions",
+      "extra_questions",
+      "apply",
+      "sources"
+    ],
+    "letter": [
+      "cover",
+      "story",
+      "world",
+      "places",
+      "built",
+      "readings",
+      "moral",
+      "cards",
+      "questions",
+      "extra_questions",
+      "apply",
+      "sources"
+    ],
+    "kind_rule": "Narrative unless the passage's form layer says poetry, law, prophecy or letter for most of its verses; a gospel scene is narrative in Matthew, Mark, Luke or John."
+  },
+  "sections": {
+    "cover": {
+      "title": "Cover",
+      "purpose": "Name the passage and give three 'at a glance' chips: where, who, and where it sits in the story. A cover drawing where one exists.",
+      "words": [
+        12,
+        40
+      ],
+      "feeds": [
+        "structure",
+        "places",
+        "names"
+      ],
+      "output": "title (the story-unit title, rewritten in at most 8 words), chips: {where, who, when}"
+    },
+    "story": {
+      "title": "The story so far",
+      "purpose": "The lead-up: what happened in the story units just before this one, so the reader arrives in the middle of the story knowing why it matters.",
+      "words": [
+        80,
+        130
+      ],
+      "feeds": [
+        "structure (earlier units)"
+      ],
+      "output": "paragraph + timeline of the earlier units (title, reference)"
+    },
+    "places": {
+      "title": "Where it happens",
+      "purpose": "The places named, how sure their location is, and any journey. A map is drawn whenever coordinates exist: every candidate site is shown, sized by its confidence, so disputed places look disputed.",
+      "words": [
+        50,
+        110
+      ],
+      "feeds": [
+        "places",
+        "geo",
+        "dictionary articles on the places"
+      ],
+      "output": "paragraph + map request {places, journey}"
+    },
+    "world": {
+      "title": "The world of the story",
+      "purpose": "The customs, beliefs and history a first hearer would know and a modern reader does not, from the customs layer and the Bible dictionaries.",
+      "words": [
+        100,
+        180
+      ],
+      "feeds": [
+        "customs",
+        "history",
+        "encyclopedia excerpts"
+      ],
+      "output": "up to 4 short notes, each a heading and 1-3 sentences"
+    },
+    "life": {
+      "title": "Daily life and technology",
+      "purpose": "One tile for each thing in the text that a reader could picture: what it was, how it was made and used. Each tile has a picture: an original Bible Zoom drawing for made things, a photo only for living things that look as they did then.",
+      "words": [
+        20,
+        60
+      ],
+      "words_per": "tile",
+      "feeds": [
+        "objects",
+        "nature",
+        "materials",
+        "dictionary (made-and-used notes)",
+        "images"
+      ],
+      "output": "up to 6 tiles: {thing, verses, note, image?}"
+    },
+    "built": {
+      "title": "How it is built",
+      "purpose": "How the passage is put together: form, structure, who speaks, repeated words, rare words.",
+      "words": [
+        50,
+        110
+      ],
+      "feeds": [
+        "form",
+        "structure",
+        "voice",
+        "poetry",
+        "concordance",
+        "figures"
+      ],
+      "output": "paragraph + up to 3 margin notes {verse, note}"
+    },
+    "readings": {
+      "title": "Read and re-read",
+      "purpose": "How the passage is read later: in the rest of the Bible, by typology, by commentators, and the question of what kind of writing it is. Side by side, unranked.",
+      "words": [
+        100,
+        200
+      ],
+      "feeds": [
+        "intertext",
+        "typology",
+        "reception",
+        "genre",
+        "themes"
+      ],
+      "output": "up to 6 readings {heading, source, text}"
+    },
+    "cards": {
+      "title": "Questions people ask",
+      "purpose": "? Cards whose verses overlap the passage, with their readings side by side and their support note.",
+      "words": [
+        0,
+        120
+      ],
+      "feeds": [
+        "cards/index.json passages"
+      ],
+      "output": "card links, unchanged card text; no AI rewriting of card readings"
+    },
+    "questions": {
+      "title": "Questions for this passage",
+      "purpose": "Up to five passage questions picked by rule from the question templates and fitted to the passage. Each has an answer box when printed.",
+      "words": [
+        10,
+        40
+      ],
+      "words_per": "question",
+      "feeds": [
+        "question_templates"
+      ],
+      "output": "up to 5 {template, text}"
+    },
+    "extra_questions": {
+      "title": "Five more questions",
+      "purpose": "An optional second set of five, for a longer study or a second week: deeper questions from the templates the main five did not use.",
+      "optional": true,
+      "words": [
+        10,
+        45
+      ],
+      "words_per": "question",
+      "feeds": [
+        "question_templates"
+      ],
+      "output": "exactly 5 {template, text, cites}, none repeating a main question's template and subject"
+    },
+    "apply": {
+      "title": "Living it out",
+      "purpose": "Application in three parts: personal, church, and community. Open prompts that grow out of the passage, for the reader or group to answer.",
+      "words": [
+        15,
+        50
+      ],
+      "words_per": "prompt",
+      "feeds": [
+        "themes",
+        "the brief's own sections"
+      ],
+      "parts": {
+        "personal": "My own life: faith, choices, habits, relationships.",
+        "church": "Our church or group: how we worship, care, teach and decide together.",
+        "community": "Where we live and work: neighbours, the wider world, justice and service."
+      },
+      "output": "{personal: [1-2 prompts], church: [1-2], community: [1-2]}, each {text, cites}"
+    },
+    "sources": {
+      "title": "Sources and evidence",
+      "purpose": "Optional page: every numbered citation with its source, date, layer and standing (settled, contested, one source, found by a rule, AI-suggested).",
+      "optional": true,
+      "words": [
+        0,
+        0
+      ],
+      "feeds": [
+        "evidence pack"
+      ],
+      "output": "built by the page from the evidence pack; no AI"
+    },
+    "moral": {
+      "title": "The hard question",
+      "purpose": "When the passage raises a moral difficulty (here, a father told to sacrifice his son), the readings that wrestle with it, side by side and unranked, then one discussion question with an answer box. For groups who want to talk it through.",
+      "optional": true,
+      "when": "the evidence pack has a 'moral' section (commentary glosses on the command, or a layer note naming the difficulty), or a moral ? Card overlaps the passage",
+      "words": [
+        60,
+        200
+      ],
+      "feeds": [
+        "reception (Jewish and Christian commentary)",
+        "genre",
+        "customs",
+        "cards"
+      ],
+      "output": "items {heading, sentences}, then one question {template: q-moral, text, cites}",
+      "tone": "Calm and factual. Each reading in its own words, with its writer and date. No reading is called right; none is softened. The question invites honest disagreement."
+    }
+  },
+  "question_templates": [
+    {
+      "id": "q-card",
+      "when": "a ? Card overlaps the passage",
+      "layer": "cards",
+      "text": "Use the card's own prompts first, unchanged."
+    },
+    {
+      "id": "q-contested-genre",
+      "when": "the genre layer holds a CONTESTED reading",
+      "layer": "genre",
+      "text": "{source A} reads this as {reading A}, {source B} as {reading B}. What changes for you if it is one or the other?"
+    },
+    {
+      "id": "q-later-reading",
+      "when": "an intertext link to the New Testament with votes ≥ 10",
+      "layer": "intertext",
+      "text": "{later passage} reads this story as {what it says}. Does that change how you read verse {v}?"
+    },
+    {
+      "id": "q-custom",
+      "when": "a customs or world note in the brief",
+      "layer": "customs",
+      "text": "{custom} was part of the world of the story. What does the passage say against that background?"
+    },
+    {
+      "id": "q-repeated",
+      "when": "a word or phrase repeated three or more times, or a voice pattern",
+      "layer": "voice",
+      "text": "Count the times {phrase} appears. What does it show each time?"
+    },
+    {
+      "id": "q-journey",
+      "when": "a journey or distance in the places evidence",
+      "layer": "places",
+      "text": "{journey}. What might {person} have thought on the way?"
+    },
+    {
+      "id": "q-rare-word",
+      "when": "a rare word (used once or twice in the Bible)",
+      "layer": "concordance",
+      "text": "The word {word} is used {count} in the Bible. Why might the writer choose it here?"
+    },
+    {
+      "id": "q-theme",
+      "when": "a SETTLED theme covers most of the passage",
+      "layer": "themes",
+      "text": "Where else have you seen {theme} in the Bible? How is it the same here, and how is it different?"
+    },
+    {
+      "id": "q-typology",
+      "when": "a typology reading in the evidence",
+      "layer": "typology",
+      "text": "Some readers see {figure} as a picture of {fulfilment}. What do you make of that reading, and what might it leave out?"
+    },
+    {
+      "id": "q-other-reading",
+      "when": "a second New Testament link in the evidence, not used by the main questions",
+      "layer": "intertext",
+      "text": "Read {later passage}. How does it use this story, and how is that different from {first later passage}?"
+    },
+    {
+      "id": "q-place-name",
+      "when": "a place named or renamed in the passage (etiology)",
+      "layer": "form",
+      "text": "{person} names the place “{name}”. Why do you think the story ends its main scene with a name?"
+    },
+    {
+      "id": "q-silence",
+      "when": "the evidence or text leaves out what a character thinks, feels or says",
+      "layer": "voice",
+      "text": "The text does not say what {person} thought or said at {moment}. What do you imagine, and why might the writer leave it out?"
+    },
+    {
+      "id": "q-apply-personal",
+      "when": "application, personal",
+      "layer": "apply",
+      "text": "Open question growing out of a theme or moment in the passage, about the reader's own life."
+    },
+    {
+      "id": "q-apply-church",
+      "when": "application, church",
+      "layer": "apply",
+      "text": "Open question about the church or group's shared life, growing out of the passage."
+    },
+    {
+      "id": "q-apply-community",
+      "when": "application, community",
+      "layer": "apply",
+      "text": "Open question about neighbours, the wider community or world, growing out of the passage."
+    },
+    {
+      "id": "q-moral",
+      "when": "the brief has a hard-question section",
+      "layer": "moral",
+      "text": "The story can be read as {reading A}, {reading B} or {reading C}. Which reading helps you most, and how would you talk about this story with someone who finds it troubling?"
+    }
+  ],
+  "output_schema": {
+    "about": "What the AI returns, as JSON only. The checker (scripts/lib/brief-check.mjs) rejects anything else.",
+    "shape": {
+      "template_version": "string",
+      "passage": "BOOK c:v-v",
+      "kind": "narrative | poetry | law | prophecy | gospel | letter",
+      "sections": "{ [sectionId]: { paragraphs?: [[{ text, cites: [evidence ids] }]], items?: [{ heading?, verses?, sentences: [{ text, cites }] }], chips?: {}, timeline?: [] } } ; moral: { items, question }",
+      "questions": "[{ template: question template id, text, cites }]",
+      "left_out": "[{ section, reason }]",
+      "extra_questions": "[5 × { template, text, cites }]",
+      "apply": "{ personal: [{ text, cites }], church: [...], community: [...] }"
+    }
+  },
+  "worked_examples": [
+    {
+      "passage": "GEN 22:1-19",
+      "kind": "narrative",
+      "file": "examples/GEN.22.1-19.brief.json",
+      "status": "DRAFT"
+    },
+    {
+      "passage": "PSA 23:1-6",
+      "kind": "poetry",
+      "status": "TO DO"
+    },
+    {
+      "passage": "MRK 4:35-41",
+      "kind": "gospel",
+      "status": "TO DO"
+    },
+    {
+      "passage": "ISA 6:1-13",
+      "kind": "prophecy",
+      "status": "TO DO"
+    },
+    {
+      "passage": "ROM 8:28-39",
+      "kind": "letter",
+      "status": "TO DO"
+    }
+  ],
+  "options": {
+    "about": "What the reader can tick or cross. Each section and each card has its own tick box on its left (owner, 2026-12-03), with Edit text, Save, Print and Close in the bar. Changing ticks needs no AI: the shared draft holds every section, and the page shows or hides them. Save stores the reader's own version (ticks, edits and answers), visible only to them.",
+    "sources_page": {
+      "label": "Sources and evidence page",
+      "default": false,
+      "note": "Unticked: each section ends with a one-line 'From:' note naming its sources and dates, so every reuse is still attributed (references rule, 2026-12-03). Ticked: numbered citations in the text and a full evidence page at the end."
+    },
+    "extra_questions": {
+      "label": "Five extra questions",
+      "default": false
+    },
+    "apply": {
+      "label": "Application: personal, church and community",
+      "default": true
+    },
+    "answer_space": {
+      "label": "Answer boxes for printing",
+      "default": true,
+      "note": "Lined boxes under each question and application prompt, for written answers in a printed study."
+    },
+    "moral": {
+      "label": "The hard question (for group discussion)",
+      "default": true
+    }
+  },
+  "pictures": {
+    "about": "Pictures come from the evidence pack only, never generated on the fly.",
+    "drawings": "seed/bible/briefs/drawings/drawings.json (original, illustrative; captions say what the text does not describe)",
+    "photos": "library image index (Wikimedia Commons), credit and licence shown under each photo; used only under the photo_rule",
+    "map": "drawn from geo/books/{BOOK} candidate sites and the Natural Earth basemap; every candidate shown"
+  }
+}
