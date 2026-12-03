@@ -620,5 +620,45 @@
   "tradition": "Local history and fishing methods",
   "license": "Link only",
   "url": "https://search.worldcat.org/search?q=Sea%20of%20Galilee%20and%20Its%20Fishermen%20in%20the%20New%20Testament%20Mendel%20Nun"
+ },
+ {
+  "id": "easton-sword",
+  "title": "Easton's Bible Dictionary",
+  "author": "Matthew George Easton",
+  "date": "1897",
+  "tradition": "Scottish Presbyterian (Free Church)",
+  "license": "Public domain (US, AU)",
+  "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=Easton",
+  "attribution": "Easton's Bible Dictionary (1897, public domain), full text from the CrossWire SWORD module Easton."
+ },
+ {
+  "id": "isbe",
+  "title": "International Standard Bible Encyclopedia",
+  "author": "James Orr (general editor)",
+  "date": "1915",
+  "tradition": "Evangelical Protestant scholarship, early 20th century",
+  "license": "Public domain (US, AU)",
+  "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=ISBE",
+  "attribution": "International Standard Bible Encyclopedia (1915 edition, public domain), from the CrossWire SWORD module ISBE."
+ },
+ {
+  "id": "smith",
+  "title": "Smith's Bible Dictionary",
+  "author": "William Smith",
+  "date": "1863",
+  "tradition": "Victorian Anglican scholarship",
+  "license": "Public domain (US, AU)",
+  "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=Smith",
+  "attribution": "Smith's Bible Dictionary (1863, public domain), from the CrossWire SWORD module Smith."
+ },
+ {
+  "id": "torrey",
+  "title": "Torrey's New Topical Textbook",
+  "author": "R. A. Torrey",
+  "date": "1897",
+  "tradition": "American Evangelical",
+  "license": "Public domain (US, AU)",
+  "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=Torrey",
+  "attribution": "Torrey's New Topical Textbook (1897, public domain), from the CrossWire SWORD module Torrey."
  }
 ]

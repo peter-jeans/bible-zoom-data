@@ -82,3 +82,55 @@ export async function readCommentaryRanges(dir, books, verseCounts, { driver = '
   }
   return out.filter(r => r.text && r.text.trim());
 }
+
+// SWORD zLD dictionaries (Easton's, ISBE, Smith's, Torrey's; public domain, CrossWire). <p>.idx holds one
+// 8-byte entry per key (offset, size into <p>.dat); each .dat record is the key, a newline, then the block
+// number and the entry number in that block. <p>.zdx gives each block's offset and size in <p>.zdt; a block
+// inflates to a count, then (offset, size) per entry, then the entry texts.
+// Returns Map(KEY in upper case -> raw entry markup).
+export async function readDictionary(prefix, driver = 'zLD') {
+  if (/^rawld/i.test(driver)) return readRawDictionary(prefix, /4$/.test(driver) ? 4 : 2);
+  const [idx, dat, zdx, zdt] = await Promise.all(['idx', 'dat', 'zdx', 'zdt'].map(x => readFile(`${prefix}.${x}`)));
+  const blocks = new Map(), out = new Map();
+  const block = n => {
+    if (!blocks.has(n)) { const off = zdx.readUInt32LE(n * 8), size = zdx.readUInt32LE(n * 8 + 4); blocks.set(n, inflateSync(zdt.subarray(off, off + size))); }
+    return blocks.get(n);
+  };
+  for (let i = 0; i + 8 <= idx.length; i += 8) {
+    const off = idx.readUInt32LE(i), size = idx.readUInt32LE(i + 4);
+    const rec = dat.subarray(off, off + size), nl = rec.indexOf(10);
+    if (nl < 0 || nl + 9 > rec.length) continue;
+    const key = rec.subarray(0, nl).toString('utf8').replace(/\r$/, '').trim();
+    const b = rec.readUInt32LE(nl + 1), e = rec.readUInt32LE(nl + 5), buf = block(b);
+    if (e >= buf.readUInt32LE(0)) continue;
+    const eo = buf.readUInt32LE(4 + e * 8), es = buf.readUInt32LE(8 + e * 8);
+    const text = buf.subarray(eo, eo + es).toString('utf8').replace(/\0+$/, '');
+    if (key && text.trim()) out.set(key.toUpperCase(), text);
+  }
+  return out;
+}
+
+// RawLD / RawLD4 (uncompressed): .idx holds (offset, size) per key into .dat; each record is the key, a
+// newline, then the entry text.
+async function readRawDictionary(prefix, sizeBytes) {
+  const [idx, dat] = await Promise.all(['idx', 'dat'].map(x => readFile(`${prefix}.${x}`)));
+  const out = new Map(), step = 4 + sizeBytes;
+  for (let i = 0; i + step <= idx.length; i += step) {
+    const off = idx.readUInt32LE(i), size = sizeBytes === 4 ? idx.readUInt32LE(i + 4) : idx.readUInt16LE(i + 4);
+    const rec = dat.subarray(off, off + size).toString('utf8'), nl = rec.indexOf('\n');
+    if (nl < 0) continue;
+    const key = rec.slice(0, nl).replace(/\r$/, '').trim(), text = rec.slice(nl + 1).replace(/\0+$/, '');
+    if (key && text.trim()) out.set(key.toUpperCase(), text);
+  }
+  return out;
+}
+
+// A dictionary module in the cache: { dir prefix, driver } from its .conf.
+export async function dictionaryOf(cache, module) {
+  const { readdir } = await import('node:fs/promises');
+  const base = join(cache, 'sword', module);
+  const conf = (await readdir(join(base, 'mods.d'))).find(f => f.endsWith('.conf'));
+  const text = await readFile(join(base, 'mods.d', conf), 'utf8');
+  const path = /^DataPath=\.?\/?(.+?)\/?\s*$/m.exec(text)[1], driver = /^ModDrv=(\S+)/m.exec(text)[1];
+  return readDictionary(join(base, path), driver);
+}

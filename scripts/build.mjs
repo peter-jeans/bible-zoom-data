@@ -35,6 +35,7 @@ import { natureTags, objectTags, materialTags, countMeaningWord, learnMeaningWor
 import { wordCollector, wordNotes } from './lib/words.mjs';
 import { placeMaps, background, loadEaston } from './lib/background.mjs';
 import { chapterOverview, bookOverview } from './lib/overview.mjs';
+import { loadDictionaries, articleFor, verseIndex, DICTIONARIES } from './lib/dictionaries.mjs';
 
 const out = argv.find((a, i) => i >= 2 && !a.startsWith('--')) || 'dist';
 const buildAll = argv.includes('--all');
@@ -517,6 +518,26 @@ const easton = await loadEaston(`${CACHE}/theographic/easton.json`);
 // Nature sweep step 2 (2026-12-03): one short note per tagged world word, unreviewed.
 await save(`${out}/library/words.json`, wordNotes(worldWords.seen, easton, s => hebrewLex.get(s) || greekLex.get(s), translitOf));
 console.log(`World word notes: ${worldWords.seen.size} words.`);
+// Content engines E1 + E2 (docs/SCOPE-content-engines.md, 2026-12-03): public-domain dictionaries joined by
+// exact keys, no AI. Every excerpt is a direct quotation with its source, work, year and headword.
+{
+  const lib = await loadDictionaries(CACHE, books);
+  const sourcesUsed = DICTIONARIES.filter(d => lib.dicts.some(x => x.id === d.id)).map(({ id, work, year }) => ({ id, work, year }));
+  const dictWords = {};
+  let covered = 0;
+  for (const w of [...worldWords.seen.keys()].sort()) { const a = articleFor(lib, w); if (a.length) { dictWords[w] = a.map(({ src, head, text }) => ({ src, head, text })); covered++; } }
+  await save(`${out}/library/dictionary.json`, { about: 'Dictionary articles for the words the world layers tag: the opening of each article, quoted directly.', status: 'UNREVIEWED', note: 'Direct quotations from public-domain reference works of 1863–1915; their scholarship is dated in places. Source, work and year are given with each.', sources: sourcesUsed, words: dictWords });
+  const enc = verseIndex(lib);
+  let encVerses = 0, encFiles = 0;
+  for (const [k, verses] of enc) {
+    const [b, c] = k.split('|'), last = (textByKey.get(`${b}/${c}`) || []).at(-1)?.number || 0;
+    const kept = Object.fromEntries(Object.entries(verses).filter(([v]) => +v >= 1 && +v <= last));
+    if (!Object.keys(kept).length) continue;
+    encVerses += Object.keys(kept).length; encFiles++;
+    await save(`${out}/encyclopedia/${b}/${c}.json`, { sources: sourcesUsed, verses: kept });
+  }
+  console.log(`Dictionaries: ${lib.dicts.map(d => `${d.module} ${d.articles.size}`).join(', ')}; word articles for ${covered} of ${worldWords.seen.size} words; encyclopedia ${encVerses} verses in ${encFiles} chapters.`);
+}
 await save(`${out}/geo/basemap.json`, await json(`${SEED}/geo/basemap.json`));
 const journeySeed = await json(`${SEED}/geo/journeys.json`);
 for (const [b, chs] of overviewByBook) {

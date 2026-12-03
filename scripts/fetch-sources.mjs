@@ -45,7 +45,8 @@ await mkdir(`${CACHE}/sword`, { recursive: true });
 if (await download('https://www.crosswire.org/ftpmirror/pub/sword/packages/rawzip/MHCC.zip', `${CACHE}/sword/MHCC.zip`) || !existsSync(`${CACHE}/sword/MHCC`)) execFileSync('unzip', ['-oq', `${CACHE}/sword/MHCC.zip`, '-d', `${CACHE}/sword/MHCC`]);
 // Reception writers (spec v0.37): public-domain CrossWire commentaries, and the Church Fathers collection
 // (public-domain dedication; only Catena Aurea entries are used). Sefaria is fetched during the build.
-for (const m of ['Wesley', 'Clarke', 'Barnes', 'JFB', 'KD', 'CalvinCommentaries']) {
+// Content engines E1/E2 (2026-12-03): public-domain Bible dictionaries, verse-referenced.
+for (const m of ['Wesley', 'Clarke', 'Barnes', 'JFB', 'KD', 'CalvinCommentaries', 'Easton', 'ISBE', 'Smith', 'Torrey']) {
   if (await download(`https://www.crosswire.org/ftpmirror/pub/sword/packages/rawzip/${m}.zip`, `${CACHE}/sword/${m}.zip`) || !existsSync(`${CACHE}/sword/${m}`)) execFileSync('unzip', ['-oq', `${CACHE}/sword/${m}.zip`, '-d', `${CACHE}/sword/${m}`]);
 }
 if (!existsSync(`${CACHE}/hcf`)) execFileSync('git', ['clone', '-q', '--depth', '1', 'https://github.com/HistoricalChristianFaith/Commentaries-Database.git', `${CACHE}/hcf`]);

@@ -57,4 +57,17 @@ for(const tr of ['KJV','WEB','BSB']){const w=await file(`search/${tr}/w/lov`);as
 const g=await file('search/strong/G26'),h=await file('search/strong/H430');assert(g.KJV.length&&h.KJV.length&&h.WEB.length,"Search: Strong's verses missing");
 const a=await file('search/lemma/a');assert(a.some(r=>r[0]==='G26'&&r[2]==='agape'),'Search: lemma agape missing');
 const j=await file('search/names/j');assert(j.some(r=>r[0]==='Jesus'&&r[1]==='person')&&j.some(r=>r[0]==='Jerusalem'&&r[1]==='place'),'Search: names Jesus/Jerusalem missing');}
-console.log(`${registry.books.length} books; ${Object.keys(coverage).length} built sample chapters; static release passed validation.`);
+console.log(`${registry.books.length} books; ${Object.keys(coverage).length} built sample chapters; static release passed validation.`);// Content engines E1/E2 (2026-12-03): every dictionary excerpt names a known source and is a quotation.
+{
+  const ids = new Set(sources.map(s => s.id));
+  const dict = await file('library/dictionary').catch(() => null);
+  if (dict) for (const [w, list] of Object.entries(dict.words)) for (const x of list) assert(ids.has(x.src) && x.head && x.text, `Dictionary excerpt without a source: ${w}`);
+  let checked = 0;
+  for (const key of ['GEN/22', 'PSA/23', 'MRK/4', 'ROM/8']) {
+    const enc = await file(`encyclopedia/${key}`).catch(() => null);
+    if (!enc) continue;
+    for (const list of Object.values(enc.verses)) for (const x of list) { assert(ids.has(x.src) && x.head && x.text && x.kind === 'quote', `Encyclopedia excerpt without a source: ${key}`); checked++; }
+  }
+  assert(checked > 0, 'Encyclopedia sample missing');
+  console.log(`Dictionary excerpts checked: ${Object.keys(dict?.words || {}).length} words, ${checked} sample verse excerpts.`);
+}
