@@ -81,7 +81,10 @@ export async function loadDictionaries(cache, books) {
     for (const [key, raw] of map) articles.set(key, paragraphs(raw, ids, chapters));
     dicts.push({ ...d, articles });
   }
-  return { dicts, short };
+  const lib = { dicts, short, alias: w => ALIAS[String(w).toLowerCase()] };
+  // All prose sentences of an article (after following a "See …" pointer), as readable text.
+  lib.sentencesOf = (d, head) => { const [, ps] = follow(d, head); return (ps || []).flatMap(p => sentences(readable(p.text, short))).filter(x => /[a-z]{3}/.test(x)); };
+  return lib;
 }
 
 // E1: the opening of the article for a word, from each dictionary that has one (Easton's first).

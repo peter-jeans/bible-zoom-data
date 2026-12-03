@@ -36,6 +36,9 @@ import { wordCollector, wordNotes } from './lib/words.mjs';
 import { placeMaps, background, loadEaston } from './lib/background.mjs';
 import { chapterOverview, bookOverview } from './lib/overview.mjs';
 import { loadDictionaries, articleFor, verseIndex, DICTIONARIES } from './lib/dictionaries.mjs';
+import { customsTags, madeAndUsed } from './lib/customs.mjs';
+import { explainCrossReferences } from './lib/xrefwhy.mjs';
+import { storyUnits, scoreUnit, SECTION_MINIMUM } from './lib/evidence.mjs';
 
 const out = argv.find((a, i) => i >= 2 && !a.startsWith('--')) || 'dist';
 const buildAll = argv.includes('--all');
@@ -171,6 +174,11 @@ function figurativeMode(sections = [], tropes, last) {
 // Mechanistic engines over whole-Bible data (no AI): cross-references, places, concordance counts.
 const xref = await crossReferences(`${CACHE}/openbible/xref/cross_references.txt`, books);
 const geo = await places(`${CACHE}/openbible/ancient.jsonl`, books);
+// Content engines (2026-12-03, no AI): dictionaries and their verse index, the customs layer from it.
+const dictLib = await loadDictionaries(CACHE, books);
+const encIndex = verseIndex(dictLib);
+const sourcesById = Object.fromEntries((await json(`${SEED}/sources.json`)).map(s => [s.id, s]));
+const customs = customsTags(encIndex, sourcesById);
 const strongCount = new Map();
 const occurrences = new Map();
 for (const b of books) for (const [c, vs] of Object.entries((await bookText(b.id)).KJV)) for (const v of vs) for (const w of v.words) if (countMeaningWord(w), w.strong) {
@@ -180,6 +188,13 @@ for (const b of books) for (const [c, vs] of Object.entries((await bookText(b.id
   if (list.length < 500) list.push({ book: b.id, ch: +c, verse: v.number, text: w.text.replace(/[^\p{L}'’-]/gu, ''), id: w.id });
 }
 console.log(`World words by meaning: ${learnMeaningWords()} English words qualify.`);
+// E5 (2026-12-03): why cross-referenced verses connect, by rule from the KJV words and Strong's numbers.
+{
+  const verseWords = new Map();
+  for (const b of books) for (const [c, vs] of Object.entries((await bookText(b.id)).KJV)) for (const v of vs) verseWords.set(`${b.id}|${c}|${v.number}`, v.words);
+  const r = explainCrossReferences(xref, verseWords, strongCount, Object.fromEntries(books.map(b => [b.id, b.short])));
+  console.log(`Cross-reference reasons: ${r.explained} of ${r.total} links explained by rule.`);
+}
 const tahotFiles = existsSync(`${CACHE}/stepbible`) ? (await readdir(`${CACHE}/stepbible`)).filter(f => f.startsWith('tahot-')).map(f => `${CACHE}/stepbible/${f}`) : [];
 const tahot = await loadTahot(tahotFiles, books);
 const [hebrew, parsing, ketiv] = [originalTags(tahot), grammarTags(tahot), manuscriptTags(tahot)];
@@ -367,7 +382,7 @@ for (const key of queue.filter(k => toBuild.has(k))) {
     structure: extras.outline[ch], history, themes: topical[id]?.[ch],
     form: formWithFamilies(formsFor(id, ch, kjv, extras.noteForms), genreFor(id, ch), last),
     original: hebrew[id]?.[ch] || greek[id]?.[ch], grammar: parsing[id]?.[ch] || greekParsing[id]?.[ch], manuscripts: ketiv[id]?.[ch] || greekVariants[id]?.[ch],
-    nature: natureTags(kjv), objects: objectTags(kjv), materials: materialTags(kjv),
+    nature: natureTags(kjv), objects: objectTags(kjv), materials: materialTags(kjv), customs: customs[id]?.[ch],
     names: (names[id]?.[ch] || []).filter(t => t.category !== 'speaker'),
     voice: [...(names[id]?.[ch] || []).filter(t => t.category === 'speaker'), ...(extras.voice[ch] || []), ...speechFormulas(kjv)].sort((a, b) => a.start - b.start),
   };
@@ -521,13 +536,13 @@ console.log(`World word notes: ${worldWords.seen.size} words.`);
 // Content engines E1 + E2 (docs/SCOPE-content-engines.md, 2026-12-03): public-domain dictionaries joined by
 // exact keys, no AI. Every excerpt is a direct quotation with its source, work, year and headword.
 {
-  const lib = await loadDictionaries(CACHE, books);
+  const lib = dictLib;
   const sourcesUsed = DICTIONARIES.filter(d => lib.dicts.some(x => x.id === d.id)).map(({ id, work, year }) => ({ id, work, year }));
   const dictWords = {};
   let covered = 0;
   for (const w of [...worldWords.seen.keys()].sort()) { const a = articleFor(lib, w); if (a.length) { dictWords[w] = a.map(({ src, head, text }) => ({ src, head, text })); covered++; } }
   await save(`${out}/library/dictionary.json`, { about: 'Dictionary articles for the words the world layers tag: the opening of each article, quoted directly.', status: 'UNREVIEWED', note: 'Direct quotations from public-domain reference works of 1863–1915; their scholarship is dated in places. Source, work and year are given with each.', sources: sourcesUsed, words: dictWords });
-  const enc = verseIndex(lib);
+  const enc = encIndex;
   let encVerses = 0, encFiles = 0;
   for (const [k, verses] of enc) {
     const [b, c] = k.split('|'), last = (textByKey.get(`${b}/${c}`) || []).at(-1)?.number || 0;
@@ -536,6 +551,30 @@ console.log(`World word notes: ${worldWords.seen.size} words.`);
     encVerses += Object.keys(kept).length; encFiles++;
     await save(`${out}/encyclopedia/${b}/${c}.json`, { sources: sourcesUsed, verses: kept });
   }
+  // E1b: how the most-tagged things were made and used, quoted from the dictionaries.
+  const mentions = [...worldWords.seen].map(([w, e]) => [w, e.n || 0]).sort((a, b) => b[1] - a[1]);
+  const made = madeAndUsed(lib, mentions);
+  for (const [w, notes] of Object.entries(made)) (dictWords[w] ||= []).push(...notes.map(({ kind, src, head, text }) => ({ kind, src, head, text })));
+  await save(`${out}/library/dictionary.json`, { about: 'Dictionary articles for the words the world layers tag: the opening of each article, and for the most-tagged things what they were made of and how they were used, quoted directly.', status: 'UNREVIEWED', note: 'Direct quotations from public-domain reference works of 1863–1915; their scholarship is dated in places. Source, work and year are given with each.', sources: sourcesUsed, words: dictWords });
+  // E9: an evidence score for every story unit (Structure layer sections), for passage briefs.
+  {
+    const units = [];
+    for (const b of books) {
+      let before = 0;
+      for (let c = 1; c <= b.chapters; c++) {
+        const pf = `${out}/packs/${b.id}/${c}.json`; if (!existsSync(pf)) continue;
+        const pack = JSON.parse(await readFile(pf, 'utf8')), enc = existsSync(`${out}/encyclopedia/${b.id}/${c}.json`) ? JSON.parse(await readFile(`${out}/encyclopedia/${b.id}/${c}.json`, 'utf8')) : null;
+        for (const u of storyUnits(b.id, c, pack.layers)) {
+          const { score, ready, readyCount } = scoreUnit(u, pack, enc, { words: dictWords }, Math.min(before, 4));
+          units.push({ book: b.id, ch: c, ...u, score, ready: Object.keys(ready).filter(k => ready[k]), readyCount }); before++;
+        }
+      }
+    }
+    await save(`${out}/briefs/units.json`, { about: 'Story units (unfoldingWord outline sections) with an evidence score per passage-brief section, counted by rule from the layers. A section below its minimum is left out of a brief.', minimum: SECTION_MINIMUM, units });
+    const full = units.filter(u => u.readyCount === Object.keys(SECTION_MINIMUM).length).length;
+    console.log(`Story units: ${units.length}; all brief sections ready in ${full} (${Math.round(100 * full / units.length)}%).`);
+  }
+  console.log(`Made-and-used notes: ${Object.keys(made).length} of the top 150 things.`);
   console.log(`Dictionaries: ${lib.dicts.map(d => `${d.module} ${d.articles.size}`).join(', ')}; word articles for ${covered} of ${worldWords.seen.size} words; encyclopedia ${encVerses} verses in ${encFiles} chapters.`);
 }
 await save(`${out}/geo/basemap.json`, await json(`${SEED}/geo/basemap.json`));
