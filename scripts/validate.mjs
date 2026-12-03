@@ -71,3 +71,16 @@ console.log(`${registry.books.length} books; ${Object.keys(coverage).length} bui
   assert(checked > 0, 'Encyclopedia sample missing');
   console.log(`Dictionary excerpts checked: ${Object.keys(dict?.words || {}).length} words, ${checked} sample verse excerpts.`);
 }
+// Owner 2026-12-03: every Ways of reading / Form category says what kind of label it is (Genre, Mode,
+// Form), and every contested or single-proposal reading in Ways of reading says what it means and why it
+// applies here (a detail, body or reasoning), so no reading shows only a name.
+{
+  for (const id of ['genre', 'form']) for (const c of registry.layers.find(l => l.id === id).categories) assert(['Genre', 'Mode', 'Form'].includes(c.kind), `Category ${id}.${c.id} lacks kind`);
+  let n = 0;
+  for (const [key, layers] of Object.entries(coverage)) {
+    if (!layers.genre) continue;
+    const tags = await file(`layers/genre/${key}`);
+    for (const t of tags) if (t.method !== 'ai-suggested' && ['CONTESTED', 'SINGLE_PROPOSAL'].includes(t.status)) { assert(t.detail || t.body || t.reasoning || t.d, `Reading without an explanation: genre/${key} "${t.label}"`); n++; }
+  }
+  console.log(`Ways of reading: ${n} contested or single-proposal readings explained.`);
+}
