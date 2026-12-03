@@ -1,0 +1,106 @@
+{
+  "about": "Natural vegetation zones (approximate) for Bible Zoom maps: what each place naturally supports, drawn to its extent before major modern land-use change. Not a map of ancient fields, forests or towns. Transparent PNGs on the relief grids; lay each image over [west, south, east, north] under the relief and coastlines.",
+  "label": "Natural vegetation zones (approximate; before modern farming)",
+  "credit": "Vegetation: RESOLVE Ecoregions 2017 (Dinerstein et al. 2017, BioScience), CC BY 4.0",
+  "credit_url": "https://ecoregions.appspot.com/",
+  "license": "CC BY 4.0",
+  "biomes": [
+    {
+      "id": 4,
+      "name": "Temperate broadleaf and mixed forest",
+      "plain": "Broadleaf forest (oak, beech)",
+      "color": "#6d9460"
+    },
+    {
+      "id": 5,
+      "name": "Temperate conifer forest",
+      "plain": "Conifer forest (cedar, pine, fir)",
+      "color": "#4f7f5c"
+    },
+    {
+      "id": 7,
+      "name": "Tropical and subtropical grassland, savanna and shrubland",
+      "plain": "Savanna",
+      "color": "#c6b56c"
+    },
+    {
+      "id": 8,
+      "name": "Temperate grassland, savanna and shrubland",
+      "plain": "Steppe grassland",
+      "color": "#c9c27f"
+    },
+    {
+      "id": 9,
+      "name": "Flooded grassland and savanna",
+      "plain": "Marsh and reed beds",
+      "color": "#7fae9c"
+    },
+    {
+      "id": 10,
+      "name": "Montane grassland and shrubland",
+      "plain": "Mountain grassland",
+      "color": "#a9b48a"
+    },
+    {
+      "id": 12,
+      "name": "Mediterranean forest, woodland and scrub",
+      "plain": "Mediterranean woodland and scrub (oak, terebinth, olive)",
+      "color": "#93a865"
+    },
+    {
+      "id": 13,
+      "name": "Desert and xeric shrubland",
+      "plain": "Desert and dry shrubland",
+      "color": "#e3cf9b"
+    },
+    {
+      "id": 14,
+      "name": "Mangroves",
+      "plain": "Mangroves",
+      "color": "#5f9a86"
+    }
+  ],
+  "regions": [
+    {
+      "id": "wide",
+      "file": "geo/vegetation/wide.png",
+      "bounds": [
+        -10,
+        12,
+        62,
+        48
+      ],
+      "width": 900,
+      "height": 450,
+      "biomes": [
+        13,
+        7,
+        4,
+        12,
+        8,
+        5,
+        10,
+        9,
+        14
+      ]
+    },
+    {
+      "id": "levant",
+      "file": "geo/vegetation/levant.png",
+      "bounds": [
+        31.5,
+        28.5,
+        38.5,
+        35
+      ],
+      "width": 1167,
+      "height": 1083,
+      "biomes": [
+        13,
+        12,
+        8,
+        9
+      ]
+    }
+  ]
+}

@@ -162,6 +162,10 @@ export function buildEvidence({ read, book, ch, start, end, template, drawings }
   for (const w of writers) sources.push({ id: w.id, title: w.work, author: w.name, date: String(w.year), tradition: w.tradition });
   sources.push({ id: 'bz-drawings', title: 'Bible Zoom drawings (illustrative)' }, { id: 'wikimedia', title: 'Wikimedia Commons (credit on each image)' });
 
+  // Template v0.4.0: genre and style get their own section in every brief. The items keep their ids; only the
+  // section they are filed under changes (form, poetry and figures from built; genre readings from readings).
+  for (const e of items) if ((e.section === 'built' && ['form', 'poetry', 'figures'].includes(e.layer)) || (e.section === 'readings' && e.kind === 'genre')) e.section = 'genre';
+
   // Readiness, by the same minimums as the E9 evidence score.
   const count = s => items.filter(e => e.section === s).length;
   const ready = Object.fromEntries(Object.entries(template.evidence_rules.minimum).map(([s, min]) => [s, count(s) >= min]));

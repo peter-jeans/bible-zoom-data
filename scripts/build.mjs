@@ -491,6 +491,9 @@ await save(`${out}/progress.json`, progress);
 // matching files after an update. The per-layer files stay for the AI server and older clients.
 const BUILD = new Date().toISOString().replace(/\D/g, '').slice(0, 14);
 let packs = 0, packBytes = 0;
+// Auto layers (2026-12-03): each layer's notes per verse across the Bible, so the app can tell when a passage has
+// more than usual. Saved into progress.json after the packs are written.
+const tagTotals = {}; let verseTotal = 0;
 const overviewByBook = new Map(), textByKey = new Map();
 for (const [key, entry] of Object.entries(ordered)) {
   const layersOut = {}, details = {};
@@ -511,6 +514,7 @@ for (const [key, entry] of Object.entries(ordered)) {
       return { ...rest, k: i, d: 1 };
     });
   }
+  verseTotal += last; for (const [l, tags] of Object.entries(layersOut)) tagTotals[l] = (tagTotals[l] || 0) + tags.length;
   const pack = JSON.stringify({ build: BUILD, key, layers: layersOut });
   packBytes += pack.length;
   await save(`${out}/packs/${key}.json`, JSON.parse(pack));
@@ -525,6 +529,8 @@ for (const [key, entry] of Object.entries(ordered)) {
   overviewByBook.get(ob).push({ ch: +oc, layers: full });
   if (existsSync(textFile)) textByKey.set(key, JSON.parse(await readFile(textFile, 'utf8')).verses);
 }
+for (const l of layerIds) if (layers[l]) layers[l].per_verse = verseTotal ? +((tagTotals[l] || 0) / verseTotal).toFixed(4) : 0;
+await save(`${out}/progress.json`, progress);
 const genreLabels = Object.fromEntries(Object.entries(FAMILY_LABEL)); // v0.28: book overview kinds come from Form families
 for (const [b, chs] of overviewByBook) await save(`${out}/overview/${b}.json`, bookOverview(b, chs.sort((x, y) => x.ch - y.ch), genreLabels));
 // Spec v0.33: maps and background per book.
@@ -581,6 +587,8 @@ await save(`${out}/geo/basemap.json`, await json(`${SEED}/geo/basemap.json`));
 // Relief shading for every map (scripts/build-relief.mjs; owner 2026-12-03): copied as built, PNG plus its bounds.
 { const relief = await json(`${SEED}/geo/relief.json`); await save(`${out}/geo/relief.json`, relief);
   await mkdir(`${out}/geo/relief`, { recursive: true }); for (const r of relief.regions) await cp(`${SEED}/${r.file}`, `${out}/${r.file}`); }
+  { const veg = await json(`${SEED}/geo/vegetation.json`); await save(`${out}/geo/vegetation.json`, veg);
+    await mkdir(`${out}/geo/vegetation`, { recursive: true }); for (const r of veg.regions) await cp(`${SEED}/${r.file}`, `${out}/${r.file}`); }
 const journeySeed = await json(`${SEED}/geo/journeys.json`);
 for (const [b, chs] of overviewByBook) {
   const list = (maps[b] || []).map(p => ({ ...p, ch: Object.fromEntries(Object.entries(p.ch).filter(([c]) => chs.some(x => x.ch === +c))) })).filter(p => Object.keys(p.ch).length);

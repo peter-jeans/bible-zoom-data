@@ -1,5 +1,5 @@
 {
-  "template_version": "0.3.0",
+  "template_version": "0.4.0",
   "status": "DRAFT",
   "status_note": "Worked example 1 for template v0.2.0, drafted in the owner's session on 2026-12-03 for review. It cites only the evidence pack GEN.22.1-19.evidence.json. Not approved.",
   "passage": "GEN 22:1-19",
@@ -307,12 +307,6 @@
       "paragraphs": [
         [
           {
-            "text": "The passage is a narrative.",
-            "cites": [
-              "e30"
-            ]
-          },
-          {
             "text": "Two outlines have been proposed (both AI-suggested from the scholars named, unreviewed): Rendsburg (1986) sees a chiasm, the command and the blessing framing the journey and the ram; Fokkelman (1975) sees two balanced panels, the preparation (verses 1–10) and the rescue and return (verses 11–19).",
             "cites": [
               "e34",
@@ -360,6 +354,60 @@
         }
       ]
     },
+    "genre": {
+      "items": [
+        {
+          "heading": "How it is written",
+          "sentences": [
+            {
+              "text": "The passage is a narrative: a story told in order, with people, places and speech.",
+              "cites": [
+                "e30",
+                "e33"
+              ]
+            },
+            {
+              "text": "One proposal calls verses 1–18 a theophany, a story in which God appears and speaks, and verse 14 explains a place name.",
+              "cites": [
+                "e31",
+                "e32"
+              ]
+            },
+            {
+              "text": "Twice the story says a thing two ways, in the manner of Hebrew poetry: in God's command (verse 2) and in the angel's words (verse 12).",
+              "cites": [
+                "e36",
+                "e37"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "What kind of story is it?",
+          "sentences": [
+            {
+              "text": "Margaret Nutting Ralph reads the patriarch stories as legend, rooted in history and passed on orally; in her reading Abraham comes to see that his God does not want child sacrifice.",
+              "cites": [
+                "e51"
+              ]
+            },
+            {
+              "text": "Kenneth Kitchen argues they fit the customs, treaty forms, prices and names of the early second millennium BC, and should be read as reliable accounts of real ancestors.",
+              "cites": [
+                "e52"
+              ]
+            },
+            {
+              "text": "Two more readings are AI-suggested: an ancestral saga (Gunkel, 1901) and an exemplary tale of obedience (Fretheim, 1994).",
+              "cites": [
+                "e53",
+                "e54"
+              ]
+            }
+          ]
+        }
+      ]
+    },
     "readings": {
       "items": [
         {
@@ -396,30 +444,6 @@
               "cites": [
                 "e49",
                 "e50"
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "What kind of story is it?",
-          "sentences": [
-            {
-              "text": "Margaret Nutting Ralph reads the patriarch stories as legend, rooted in history and passed on orally; in her reading Abraham comes to see that his God does not want child sacrifice.",
-              "cites": [
-                "e51"
-              ]
-            },
-            {
-              "text": "Kenneth Kitchen argues they fit the customs, treaty forms, prices and names of the early second millennium BC, and should be read as reliable accounts of real ancestors.",
-              "cites": [
-                "e52"
-              ]
-            },
-            {
-              "text": "Two more readings are AI-suggested: an ancestral saga (Gunkel, 1901) and an exemplary tale of obedience (Fretheim, 1994).",
-              "cites": [
-                "e53",
-                "e54"
               ]
             }
           ]

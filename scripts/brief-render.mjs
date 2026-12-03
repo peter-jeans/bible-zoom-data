@@ -15,7 +15,7 @@ const text = JSON.parse(fs.readFileSync(`dist/text/WEB/${book}/${ch}.json`, 'utf
 const byId = new Map(ev.items.map(e => [e.id, e]));
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const colour = layer => registry.layers.find(l => l.id === layer)?.categories?.[0]?.color || '#5b6b7a';
-const SECTION_LAYER = { moral: 'reception', extra_questions: 'typology', apply: 'themes', story: 'structure', places: 'places', world: 'customs', life: 'objects', built: 'form', readings: 'intertext', cards: 'genre', questions: 'typology' };
+const SECTION_LAYER = { moral: 'reception', extra_questions: 'typology', apply: 'themes', story: 'structure', places: 'places', world: 'customs', life: 'objects', built: 'structure', genre: 'genre', readings: 'intertext', cards: 'genre', questions: 'typology' };
 const order = []; // evidence ids in order of first citation, numbered 1, 2 …
 const num = id => { if (!order.includes(id)) order.push(id); return order.indexOf(id) + 1; };
 let pending = []; // evidence cited since the last section was closed, for its "From:" line
@@ -59,9 +59,10 @@ const tiles = list => `<div class="grid">${list.map(i => { const ids = i.sentenc
   return `<div class="tile card">${INC}${picture(pictureFor(ids))}<h3>${esc(i.heading || '')}${i.verses ? ` <span class="v">${esc(i.verses)}</span>` : ''}</h3><p class="ed">${i.sentences.map(sentence).join(' ')}</p></div>`; }).join('')}</div>`;
 
 // Relief shading (seed/bible/geo/relief.json): the finest region that covers the map, cropped and embedded.
-function relief(x0, y0, x1, y1, W, H) {
-  const meta = JSON.parse(fs.readFileSync('seed/bible/geo/relief.json', 'utf8'));
-  reliefCredit = meta.credit;
+// Vegetation (seed/bible/geo/vegetation.json) uses the same grids and is laid under the relief as a light tint.
+function relief(x0, y0, x1, y1, W, H, layer = 'relief', opacity = 1) {
+  const meta = JSON.parse(fs.readFileSync(`seed/bible/geo/${layer}.json`, 'utf8'));
+  credits[layer] = meta; const seen = new Set();
   // Every region that overlaps the map, coarsest first, so the detailed layer sits on top and no edge is left bare.
   return meta.regions.filter(g => g.bounds[0] < x1 && g.bounds[2] > x0 && g.bounds[1] < y1 && g.bounds[3] > y0)
     .sort((a, b) => (b.bounds[2] - b.bounds[0]) / b.width - (a.bounds[2] - a.bounds[0]) / a.width).map(r => {
@@ -70,12 +71,16 @@ function relief(x0, y0, x1, y1, W, H) {
     const cx0 = Math.max(0, px(x0)), cx1 = Math.min(png.width, px(x1)), cy0 = Math.max(0, py(y1)), cy1 = Math.min(png.height, py(y0));
     const cw = cx1 - cx0, ch = cy1 - cy0, out = Buffer.alloc(cw * ch * 4);
     for (let j = 0; j < ch; j++) png.data.copy(out, j * cw * 4, ((cy0 + j) * png.width + cx0) * 4, ((cy0 + j) * png.width + cx1) * 4);
+    for (let k = 0; k < out.length; k += 4) if (out[k + 3]) seen.add(`#${[0, 1, 2].map(c => out[k + c].toString(16).padStart(2, '0')).join('')}`);
+    credits[layer].seen = seen;
     const lon = i => w + (i / png.width) * (e - w), lat = j => n - (j / png.height) * (n - s);
     const X = v => ((v - x0) / (x1 - x0)) * W, Y = v => ((y1 - v) / (y1 - y0)) * H;
-    return `<image href="data:image/png;base64,${encodePngRGBA(cw, ch, out).toString('base64')}" x="${X(lon(cx0)).toFixed(1)}" y="${Y(lat(cy0)).toFixed(1)}" width="${(X(lon(cx1)) - X(lon(cx0))).toFixed(1)}" height="${(Y(lat(cy1)) - Y(lat(cy0))).toFixed(1)}" preserveAspectRatio="none"/>`;
+    return `<image href="data:image/png;base64,${encodePngRGBA(cw, ch, out).toString('base64')}" x="${X(lon(cx0)).toFixed(1)}" y="${Y(lat(cy0)).toFixed(1)}" width="${(X(lon(cx1)) - X(lon(cx0))).toFixed(1)}" height="${(Y(lat(cy1)) - Y(lat(cy0))).toFixed(1)}" preserveAspectRatio="none"${opacity < 1 ? ` opacity="${opacity}"` : ''}/>`;
   }).join('');
 }
-let reliefCredit = '';
+const credits = {};
+const vegLegend = () => { const v = credits.vegetation; if (!v) return '';
+  return `<div class="veglegend"><b>${esc(v.label)}:</b> ${v.biomes.filter(b => v.seen?.has(b.color)).map(b => `<span><i style="background:${b.color}"></i>${esc(b.plain)}</span>`).join('')}</div>`; };
 // The map, drawn from the evidence: every candidate site, sized by its confidence score, on the Natural Earth basemap.
 function mapSvg(mapItem, journey) {
   const base = JSON.parse(fs.readFileSync('dist/geo/basemap.json', 'utf8'));
@@ -114,7 +119,7 @@ function mapSvg(mapItem, journey) {
   const top = [...goals].sort((p, q) => q.score - p.score)[0], dist = home && top ? km(home, top) : null;
   return `<svg viewBox="0 0 ${W} ${H}" class="mapsvg" role="img" aria-label="Map of ${esc(mapItem.places.map(p => p.name).join(', '))}">
 <rect width="${W}" height="${H}" fill="#e8f0f2"/>
-<path d="M0 0H${W}V${H}H0Z" fill="#efe6cf"/>${relief(x0, y0, x1, y1, W, H)}${sea}<text x="24" y="${H / 2}" class="ml sea">Mediterranean Sea</text>
+<path d="M0 0H${W}V${H}H0Z" fill="#efe6cf"/>${relief(x0, y0, x1, y1, W, H, 'vegetation', 0.5)}${relief(x0, y0, x1, y1, W, H)}${sea}<text x="24" y="${H / 2}" class="ml sea">Mediterranean Sea</text>
 ${base.coast.filter(clip).map(l => `<path d="${path(l)}" fill="none" stroke="#7d9aa6" stroke-width="2"/>`).join('')}
 ${base.lakes.filter(clip).map(l => `<path d="${path(l)}Z" fill="#b9d3dc" stroke="#7d9aa6" stroke-width="1.5"/>`).join('')}
 ${base.rivers.filter(clip).map(l => `<path d="${path(l)}" fill="none" stroke="#7d9aa6" stroke-width="1.5"/>`).join('')}
@@ -170,6 +175,7 @@ ol.q li{margin-bottom:8px}.left{color:var(--muted);font:14px/1.4 system-ui,sans-
 .pic figcaption{font:11px/1.3 system-ui,sans-serif;color:var(--muted);padding:3px 8px}.pic figcaption a{color:inherit}
 .coverart{margin:-36px -28px 18px}.coverart svg{display:block;width:100%;height:auto}
 .map{margin:14px 0 0;padding:0;border:0}.mapsvg{width:100%;height:auto;border:1px solid var(--line);border-radius:8px}.map figcaption{font:12.5px/1.4 system-ui,sans-serif;color:var(--muted);margin-top:4px}
+.veglegend{margin-top:4px;display:flex;flex-wrap:wrap;gap:4px 12px}.veglegend span{display:inline-flex;align-items:center;gap:4px}.veglegend i{width:12px;height:12px;border-radius:2px;opacity:.6;border:1px solid rgba(0,0,0,.15);print-color-adjust:exact;-webkit-print-color-adjust:exact}
 .ml{font:600 13px system-ui,sans-serif;fill:#2b2b2b;paint-order:stroke;stroke:#fff;stroke-width:3px}.ml.sea{fill:#5d8796;font-style:italic;font-weight:500}.ml.small{font-weight:400;font-size:11.5px}
 .placepics{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-top:10px}.placepics .pic{margin:0;border:1px solid var(--line);border-radius:8px;overflow:hidden}
 .moral .tile:first-child{background:#fff7ec;border-color:#e6c9a0}.hardq{margin-top:12px;padding:12px 14px;background:#fff;border:2px solid var(--c);border-radius:8px}.hardq p{margin:0}
@@ -194,11 +200,12 @@ textarea.answer{display:block;width:100%;resize:vertical;font:16px/30px Georgia,
 <header class="cover">${(c => c ? `<div class="coverart">${drawing(c.file)}</div>` : '')(pictureFor(['cover']))}<h1>${esc(cover.title)}</h1><div class="sub">${esc(cover.subtitle || '')} · Genesis ${esc(ch)}:${vs}–${ve}</div>
 <div class="chips">${chips}</div></header>
 ${sec('story', paras(S.story.paragraphs) + `<ol class="timeline">${timeline}</ol>`)}
-${sec('places', paras(S.places.paragraphs) + `<figure class="map">${mapSvg(byId.get(S.places.map.cites[0]), S.places.map.journey)}<figcaption>${esc(S.places.map.journey)}. Candidate sites from OpenBible.info${cite(S.places.map.cites)}; coastline, rivers and lakes from Natural Earth. ${esc(reliefCredit)}.</figcaption></figure>` + `<div class="placepics">${ev.items.filter(e => e.section === 'images' && e.kind === 'photo' && /^a[0-9a-f]{6}$/.test(e.for)).map(picture).join('')}</div>`)}
+${sec('places', paras(S.places.paragraphs) + `<figure class="map">${mapSvg(byId.get(S.places.map.cites[0]), S.places.map.journey)}<figcaption>${esc(S.places.map.journey)}. Candidate sites from OpenBible.info${cite(S.places.map.cites)}; coastline, rivers and lakes from Natural Earth. ${esc(credits.relief?.credit || '')}. ${esc(credits.vegetation?.credit || '')}.${vegLegend()}</figcaption></figure>` + `<div class="placepics">${ev.items.filter(e => e.section === 'images' && e.kind === 'photo' && /^a[0-9a-f]{6}$/.test(e.for)).map(picture).join('')}</div>`)}
 <section class="s passage" style="--c:#2f3e57"><h2>The passage</h2><p class="purpose">World English Bible (public domain). Margin notes come from the How it is built section.</p>${passage}</section>
 ${sec('world', items(S.world.items, 'notes'))}
 ${sec('life', tiles(S.life.items))}
 ${sec('built', paras(S.built.paragraphs))}
+${S.genre ? sec('genre', items(S.genre.items, 'notes')) : ''}
 ${sec('readings', items(S.readings.items, 'notes'))}
 ${S.moral ? sec('moral', items(S.moral.items, 'notes moral') + `<div class="hardq"><p><b>For discussion:</b> ${esc(S.moral.question.text)}${cite(S.moral.question.cites)}</p>${answer(5)}</div>`, 'opt-moral') : ''}
 ${sec('questions', qlist(brief.questions), 'qs')}

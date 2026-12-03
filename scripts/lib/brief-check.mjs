@@ -55,6 +55,10 @@ export function checkBrief(brief, ev, template, passageText = '') {
   if (brief.extra_questions && brief.extra_questions.length !== 5) problems.push({ section: 'extra_questions', problem: 'extra questions must be exactly five' });
   const mainTemplates = new Set((brief.questions || []).map(q => q.template));
   for (const q of brief.extra_questions || []) if (mainTemplates.has(q.template)) problems.push({ section: 'extra_questions', problem: 'repeats a main question template', q: q.template });
+  // Genre and style (template v0.4.0): every brief has the section and one genre question among the main five.
+  if (template.sections.genre?.required && !brief.sections.genre) problems.push({ section: 'genre', problem: 'the genre and style section is required' });
+  const genreQs = template.question_templates.filter(q => q.layer === 'genre').map(q => q.id);
+  if (genreQs.length && !(brief.questions || []).some(q => genreQs.includes(q.template))) problems.push({ section: 'questions', problem: 'no genre and style question', allowed: genreQs });
   if (brief.apply) for (const part of ['personal', 'church', 'community']) if (!(brief.apply[part] || []).length) problems.push({ section: 'apply', problem: `no ${part} prompt` });
   return { ok: problems.length === 0, problems, stats };
 }

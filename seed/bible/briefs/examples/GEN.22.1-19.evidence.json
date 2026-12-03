@@ -9,7 +9,8 @@
   "world": true,
   "life": true,
   "built": true,
-  "readings": true
+  "readings": true,
+  "genre": true
  },
  "sources": {
   "uw-tn": "Translation Notes (figures of speech, metaphors and parallelism, selected and summarised), unfoldingWord and contributors (2026)",
@@ -483,7 +484,7 @@
   },
   {
    "id": "e30",
-   "section": "built",
+   "section": "genre",
    "kind": "form",
    "text": "Narrative",
    "layer": "form",
@@ -494,7 +495,7 @@
   },
   {
    "id": "e31",
-   "section": "built",
+   "section": "genre",
    "kind": "form",
    "text": "theophany",
    "reasoning": "The text describes direct divine communication and manifestation to Abraham regarding the test of Isaac, which constitutes a theophanic event.",
@@ -506,7 +507,7 @@
   },
   {
    "id": "e32",
-   "section": "built",
+   "section": "genre",
    "kind": "form",
    "text": "Narrative › etiological note",
    "layer": "form",
@@ -518,7 +519,7 @@
   },
   {
    "id": "e33",
-   "section": "built",
+   "section": "genre",
    "kind": "form",
    "text": "Narrative",
    "layer": "form",
@@ -553,7 +554,7 @@
   },
   {
    "id": "e36",
-   "section": "built",
+   "section": "genre",
    "kind": "poetry",
    "text": "Parallelism: These two phrases mean basically the same thing.",
    "layer": "poetry",
@@ -565,7 +566,7 @@
   },
   {
    "id": "e37",
-   "section": "built",
+   "section": "genre",
    "kind": "poetry",
    "text": "Parallelism: The angel repeats the previous command (using different words) in order to emphasize that Abraham should not…",
    "layer": "poetry",
@@ -730,7 +731,7 @@
   },
   {
    "id": "e51",
-   "section": "readings",
+   "section": "genre",
    "kind": "genre",
    "text": "Legend: folk history and religious history",
    "layer": "genre",
@@ -742,7 +743,7 @@
   },
   {
    "id": "e52",
-   "section": "readings",
+   "section": "genre",
    "kind": "genre",
    "text": "History of real people in a real setting",
    "layer": "genre",
@@ -754,7 +755,7 @@
   },
   {
    "id": "e53",
-   "section": "readings",
+   "section": "genre",
    "kind": "genre",
    "text": "ancestral saga",
    "reasoning": "The narrative focuses on the patriarch Abraham and his family, functioning as a defining episode in the patriarchal cycle of Genesis. Proposed by: Hermann Gunkel, Genesis, 1901.",
@@ -766,7 +767,7 @@
   },
   {
    "id": "e54",
-   "section": "readings",
+   "section": "genre",
    "kind": "genre",
    "text": "exemplary tale",
    "reasoning": "The narrative is structured to highlight Abraham's obedience as a model for the reader's faith and devotion to God. Proposed by: Terence Fretheim, Genesis, 1994.",
@@ -778,7 +779,7 @@
   },
   {
    "id": "e55",
-   "section": "readings",
+   "section": "genre",
    "kind": "genre",
    "text": "etiology",
    "reasoning": "The verse provides an origin story for the naming of the site and a local tradition concerning the mount of the LORD.",

@@ -1,8 +1,8 @@
 {
   "schema": "bible-zoom/brief-template",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "status": "DRAFT",
-  "status_note": "Draft v0.3.0 for owner review (docs/SCOPE-passage-briefs.md 4.1): adds the optional sources page, five optional extra questions, answer boxes for print, a drawn map, pictures (original drawings and fitting photos), a hard-question section on the passage's morality, and the personal, church and community application section. Not approved; no brief may be generated from it until the owner approves a version and its sha256 is recorded.",
+  "status_note": "Draft v0.4.0 for owner review (docs/SCOPE-passage-briefs.md 4.1): adds a genre-and-style section and question for every passage (v0.4.0), and the optional sources page, five optional extra questions, answer boxes for print, a drawn map, pictures (original drawings and fitting photos), a hard-question section on the passage's morality,, and the personal, church and community application section. Not approved; no brief may be generated from it until the owner approves a version and its sha256 is recorded.",
   "name": "Instant Bible Study: passage brief",
   "labels": {
     "ai_mark": "AI-written from Bible Zoom's layers, following Bible Zoom's approved template; not individually reviewed.",
@@ -41,7 +41,8 @@
       "life": 6,
       "built": 6,
       "readings": 8,
-      "cards": 3
+      "cards": 3,
+      "genre": 8
     },
     "minimum": {
       "story": 1,
@@ -50,7 +51,8 @@
       "world": 2,
       "life": 2,
       "built": 2,
-      "readings": 3
+      "readings": 3,
+      "genre": 1
     },
     "minimum_source": "bible-zoom-data/scripts/lib/evidence.mjs SECTION_MINIMUM (E9)"
   },
@@ -62,6 +64,7 @@
       "world",
       "life",
       "built",
+      "genre",
       "readings",
       "moral",
       "cards",
@@ -73,6 +76,7 @@
     "poetry": [
       "cover",
       "built",
+      "genre",
       "world",
       "life",
       "readings",
@@ -88,6 +92,7 @@
       "world",
       "life",
       "built",
+      "genre",
       "readings",
       "moral",
       "cards",
@@ -102,6 +107,7 @@
       "world",
       "places",
       "built",
+      "genre",
       "readings",
       "moral",
       "cards",
@@ -117,6 +123,7 @@
       "world",
       "life",
       "built",
+      "genre",
       "readings",
       "moral",
       "cards",
@@ -131,6 +138,7 @@
       "world",
       "places",
       "built",
+      "genre",
       "readings",
       "moral",
       "cards",
@@ -215,24 +223,38 @@
     },
     "built": {
       "title": "How it is built",
-      "purpose": "How the passage is put together: form, structure, who speaks, repeated words, rare words.",
+      "purpose": "How the passage is put together: structure, who speaks, repeated words, rare words.",
       "words": [
         50,
         110
       ],
       "feeds": [
-        "form",
         "structure",
         "voice",
-        "poetry",
-        "concordance",
-        "figures"
+        "concordance"
       ],
       "output": "paragraph + up to 3 margin notes {verse, note}"
     },
+    "genre": {
+      "title": "What kind of writing it is",
+      "purpose": "Genre and style, for every passage: the form the layers give it (narrative, poetry, law, prophecy, letter, apocalyptic and so on), how it is written (parallelism, figures of speech, an explained place name), and, where readers disagree about the genre, each reading side by side with its source.",
+      "required": true,
+      "words": [
+        25,
+        150
+      ],
+      "feeds": [
+        "form",
+        "genre",
+        "poetry",
+        "figures"
+      ],
+      "output": "up to 3 items {heading, sentences}",
+      "when_thin": "Never left out. With only the form layer, one sentence naming the form and what a reader can expect from it, cited to the form item."
+    },
     "readings": {
       "title": "Read and re-read",
-      "purpose": "How the passage is read later: in the rest of the Bible, by typology, by commentators, and the question of what kind of writing it is. Side by side, unranked.",
+      "purpose": "How the passage is read later: in the rest of the Bible, by typology and by commentators. Side by side, unranked. (What kind of writing it is has its own section.)",
       "words": [
         100,
         200
@@ -241,7 +263,6 @@
         "intertext",
         "typology",
         "reception",
-        "genre",
         "themes"
       ],
       "output": "up to 6 readings {heading, source, text}"
@@ -269,7 +290,8 @@
       "feeds": [
         "question_templates"
       ],
-      "output": "up to 5 {template, text}"
+      "output": "up to 5 {template, text}",
+      "rule": "One of the main questions is always about genre and style: q-contested-genre when the genre layer holds a CONTESTED reading for the passage, otherwise q-genre-style."
     },
     "extra_questions": {
       "title": "Five more questions",
@@ -348,6 +370,12 @@
       "when": "the genre layer holds a CONTESTED reading",
       "layer": "genre",
       "text": "{source A} reads this as {reading A}, {source B} as {reading B}. What changes for you if it is one or the other?"
+    },
+    {
+      "id": "q-genre-style",
+      "when": "every passage, unless q-contested-genre is used",
+      "layer": "genre",
+      "text": "This passage is written as {form}{, with {style feature}}. What do you expect from that kind of writing, and how does it shape the way you read {moment or verse}?"
     },
     {
       "id": "q-later-reading",
