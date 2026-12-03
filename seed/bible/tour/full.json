@@ -1,6 +1,6 @@
 {
- "version": 4,
- "about": "The full walkthrough (spec v0.31; kept in v0.45 as the full tour). Owner 2026-12-02: introduces the Guides button first, then the reading profile and ? Cards tiles, then the rest; the reader ticks layers themselves and opens one on the reading page; Instant Bible Study is shown on a layer card and on selected words. Steps target data-tour attributes; \"click\" waits for the reader, \"keep\" leaves what the step opened, \"close\" moves on when the card is closed, \"closeLayers\" closes the layer drawer. Edit wording here; no code change needed.",
+ "version": 5,
+ "about": "The full walkthrough (spec v0.31; kept in v0.45 as the full tour). Owner 2026-12-02: introduces the Guides button first, then the reading profile and ? Cards tiles, then the rest; the reader ticks layers themselves and opens one on the reading page; Instant Bible Study is shown on a layer card and on selected words. Steps target data-tour attributes; \"click\" waits for the reader, \"keep\" leaves what the step opened, \"close\" moves on when the card is closed, \"closeLayers\" closes the layer drawer. Edit wording here; no code change needed. Owner 2026-12-03: Instant Bible Study steps name Save to Bible Study; a step shows Bible Study and groups (under Features).",
  "steps": [
   {
    "id": "welcome",
@@ -235,7 +235,7 @@
    "arrow": true,
    "close": true,
    "title": "Instant Bible Study",
-   "text": "One click makes a printable PDF from what you are looking at: the text, the readings, open questions, a prayer and space to write. Use it for a home group or on your own. It is on ? Cards, layer cards, journeys and any words you select. Close the card to go on."
+   "text": "One click makes a printable PDF from what you are looking at: the text, the readings, open questions, a prayer and space to write. Use it for a home group or on your own. It is on ? Cards, layer cards, journeys and any words you select. Save to Bible Study keeps it on your Bible Study page to edit, fill in online or send to your group. Close the card to go on."
   },
   {
    "id": "glance",
@@ -310,6 +310,21 @@
    "action": "hl-ask",
    "title": "Ask AI about those words",
    "text": "Ask a question about the passage or the words you selected. Signed-in readers get an answer here in the app, built from this passage, its layers and Bible Zoom's commentators (a few free each day). You can also use your own ChatGPT or Claude, or a model on this device."
+  },
+  {
+   "id": "study-groups",
+   "target": "nav-features",
+   "view": {
+    "book": "GEN",
+    "ch": 1,
+    "verse": 1,
+    "layers": "genre,structure",
+    "fold": "-",
+    "zoom": 4
+   },
+   "arrow": true,
+   "title": "Bible Study and study groups",
+   "text": "Under Features, Bible Study and groups is your own study page: every study you saved, ready to edit and fill in. Start a group, invite people by link or email, and study together online: everyone writes their own answers and chooses what to share."
   },
   {
    "id": "notes",
