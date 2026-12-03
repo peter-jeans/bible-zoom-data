@@ -39,6 +39,7 @@ import { loadDictionaries, articleFor, verseIndex, DICTIONARIES } from './lib/di
 import { customsTags, madeAndUsed } from './lib/customs.mjs';
 import { explainCrossReferences } from './lib/xrefwhy.mjs';
 import { storyUnits, scoreUnit, SECTION_MINIMUM } from './lib/evidence.mjs';
+import { buildTimeline, checkTimeline } from './lib/timeline.mjs';
 
 const out = argv.find((a, i) => i >= 2 && !a.startsWith('--')) || 'dist';
 const buildAll = argv.includes('--all');
@@ -590,6 +591,7 @@ await save(`${out}/geo/basemap.json`, await json(`${SEED}/geo/basemap.json`));
   { const veg = await json(`${SEED}/geo/vegetation.json`); await save(`${out}/geo/vegetation.json`, veg);
     await mkdir(`${out}/geo/vegetation`, { recursive: true }); for (const r of veg.regions) await cp(`${SEED}/${r.file}`, `${out}/${r.file}`); }
 const journeySeed = await json(`${SEED}/geo/journeys.json`);
+const geoBooks = {};
 for (const [b, chs] of overviewByBook) {
   const list = (maps[b] || []).map(p => ({ ...p, ch: Object.fromEntries(Object.entries(p.ch).filter(([c]) => chs.some(x => x.ch === +c))) })).filter(p => Object.keys(p.ch).length);
   // Journeys the text describes (seed/bible/geo/journeys.json): legs join OpenBible place ids, so
@@ -597,8 +599,15 @@ for (const [b, chs] of overviewByBook) {
   const journeys = journeySeed.journeys.filter(j => j.book === b).map(j => ({ ...j, legs: j.legs.filter(l => chs.some(x => x.ch === l.ch)) })).filter(j => j.legs.length);
   for (const j of journeys) for (const l of j.legs) for (const id of [l.from, l.to]) if (!list.some(p => p.id === id && p.status !== 'unknown')) throw new Error(`Journey ${j.id} ${l.ref}: no mapped OpenBible place ${id} in ${b}`);
   await save(`${out}/geo/books/${b}.json`, { source: 'openbible-geo', places: list, ...(journeys.length ? { journeys, journey_source: journeySeed.source } : {}) });
+  geoBooks[b] = { places: list };
   await save(`${out}/background/${b}.json`, background(b, chs.map(c => ({ ...c, verses: textByKey.get(`${b}/${c.ch}`) || [] })), easton, list, dated[b]));
 }
+// Maps page timeline (docs/SCOPE-interactive-maps.md phase 1): dated events, their places, journeys, periods.
+{ const eras = (await json(`${SEED}/geo/eras.json`)).eras;
+  const timeline = buildTimeline({ theo, geoBooks, journeys: journeySeed.journeys, eras, books });
+  const bad = checkTimeline(timeline); if (bad.length) throw new Error(`Timeline: ${bad.slice(0, 5).join('; ')}`);
+  await save(`${out}/geo/timeline.json`, timeline);
+  console.log(`Timeline: ${timeline.events.length} dated events, ${timeline.journeys.length} journeys, ${Object.keys(timeline.places).length} places.`); }
 await save(`${out}/build.json`, { build: BUILD, generated: progress.generated, chapters: Object.keys(ordered).length });
 console.log(`Chapter packs: ${packs} (${(packBytes / 1e6).toFixed(1)} MB raw); build ${BUILD}.`);
 

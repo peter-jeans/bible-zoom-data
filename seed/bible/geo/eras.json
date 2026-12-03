@@ -1,0 +1,15 @@
+{
+  "about": "Conventional periods of the archaeology of the southern Levant, for the Maps page timeline. Boundaries are approximate and scholars place them differently; years are numbers (negative is BC).",
+  "source": "bz-eras",
+  "eras": [
+    { "id": "chalcolithic", "name": "Copper Age (Chalcolithic)", "from": -4500, "to": -3300, "about": "Villages, the first copper tools and walled sanctuaries; before writing in the Levant." },
+    { "id": "eb", "name": "Early Bronze Age", "from": -3300, "to": -2000, "about": "The first walled towns in Canaan; writing and kingdoms in Egypt and Sumer." },
+    { "id": "mb", "name": "Middle Bronze Age", "from": -2000, "to": -1550, "about": "Large fortified Canaanite cities; Amorite kingdoms in Mesopotamia and Syria. The traditional dates for the patriarchs fall here." },
+    { "id": "lb", "name": "Late Bronze Age", "from": -1550, "to": -1200, "about": "Egypt's New Kingdom rules Canaan through local city kings; the Amarna letters. Ends in a wide collapse around 1200 BC." },
+    { "id": "iron1", "name": "Iron Age I", "from": -1200, "to": -1000, "about": "Small hill-country villages, the Philistine cities on the coast; the setting usually given for the judges." },
+    { "id": "iron2", "name": "Iron Age II", "from": -1000, "to": -586, "about": "The kingdoms of Israel and Judah, Aram, Ammon, Moab and Edom; Assyria takes Samaria (722 BC), Babylon takes Jerusalem (587/586 BC)." },
+    { "id": "babylonian-persian", "name": "Babylonian and Persian periods", "from": -586, "to": -332, "about": "Exile in Babylon; Cyrus of Persia takes Babylon (539 BC); the return and the rebuilt temple." },
+    { "id": "hellenistic", "name": "Hellenistic period", "from": -332, "to": -63, "about": "Alexander's conquest, then the Ptolemies and Seleucids; the Maccabean revolt and the Hasmonean kingdom." },
+    { "id": "roman", "name": "Roman period", "from": -63, "to": 135, "about": "Pompey takes Jerusalem (63 BC); Herod and his sons; Jesus and the first churches; the temple destroyed (AD 70)." }
+  ]
+}
