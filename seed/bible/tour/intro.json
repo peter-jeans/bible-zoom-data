@@ -107,8 +107,8 @@
    "target": "instant-study",
    "arrow": true,
    "close": true,
-   "title": "Instant Bible Study",
-   "text": "This button turns the ? Card into a printable study: the texts, every reading, open questions, a prayer and space to write. Ideal for a home group, or on your own. You will find it on layer cards, journeys and any words you select too. Save to Bible Study keeps it on your Bible Study page to edit, fill in online or send to your group. Close the card to go on."
+   "title": "Save to My Bible Study",
+   "text": "Save to My Bible Study turns the ? Card into your own Instant Bible Study: the texts, every reading, open questions, a prayer and space to write. Open it on your My Bible Study page to edit it, fill it in, download it as a PDF or send it to your group. The same button is on layer cards and journeys, and in Explore for any words you select. Close the card to go on."
   },
   {
    "id": "reception",
@@ -212,8 +212,8 @@
     "zoom": 2
    },
    "arrow": true,
-   "title": "Bible Study and study groups",
-   "text": "Under Features, Bible Study and groups is your own study page: every study you saved, ready to edit and fill in. Start a group, invite people by link or email, and study together online: everyone writes their own answers and chooses what to share."
+   "title": "My Bible Study and study groups",
+   "text": "Under Features, My Bible Study and groups is your own study page: every study you saved, ready to edit and fill in. Start a group, invite people by link or email, and study together online: everyone writes their own answers and chooses what to share."
   },
   {
    "id": "done",

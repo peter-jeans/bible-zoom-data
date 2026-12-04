@@ -234,8 +234,8 @@
    "target": "instant-study",
    "arrow": true,
    "close": true,
-   "title": "Instant Bible Study",
-   "text": "One click makes a printable PDF from what you are looking at: the text, the readings, open questions, a prayer and space to write. Use it for a home group or on your own. It is on ? Cards, layer cards, journeys and any words you select. Save to Bible Study keeps it on your Bible Study page to edit, fill in online or send to your group. Close the card to go on."
+   "title": "Save to My Bible Study",
+   "text": "Save to My Bible Study makes your own Instant Bible Study from what you are looking at: the text, the readings, open questions, a prayer and space to write. Open it on your My Bible Study page to edit it, fill it in, download it as a PDF or send it to your group. It is on ? Cards, layer cards and journeys, and in Explore for any words you select. Each of these windows also has its own Share. Close the card to go on."
   },
   {
    "id": "glance",
@@ -278,14 +278,13 @@
    },
    "action": "hl-select",
    "title": "Highlight and add a note",
-   "text": "Click a word, then another, or drag. One bar opens beside them. Tap a colour to highlight. Note lets you write a note and Save it: it appears under My notes on your Bible Study page. Instant Bible Study turns the words into a study to save or download, and Ask AI asks about just those words. On a computer, right-click the words for the same bar. Highlights need a free account. The tour saves nothing."
+   "text": "Click a word, then another, or drag. One bar opens beside them. Tap a colour to highlight. Note lets you write a note and Save it: it appears under My notes on your My Bible Study page. Bookmark marks the words. Explore opens everything else about them. On a computer, right-click the words for the same bar. Highlights need a free account. The tour saves nothing."
   },
   {
    "id": "study-words",
-   "target": "instant-study",
-   "arrow": true,
-   "title": "Study any words you choose",
-   "text": "The Study button makes an Instant Bible Study for just the words you selected: their verses, the layers on them, and questions to talk through.",
+   "target": "explore",
+   "title": "Explore any words you choose",
+   "text": "Explore shows what Bible Zoom has on the words you selected: the ? Cards on these verses, the layers here (each opens what it means here) and, when you are signed in, your own notes, highlights, bookmarks and saved studies. Save to My Bible Study makes a study of just these words; Ask AI, Copy and Share are here too. Close Explore to go on.",
    "view": {
     "book": "GEN",
     "ch": 1,
@@ -294,7 +293,8 @@
     "fold": "-",
     "zoom": 4
    },
-   "action": "hl-select"
+   "action": "hl-explore",
+   "close": true
   },
   {
    "id": "ask",
@@ -308,8 +308,8 @@
     "zoom": 4
    },
    "action": "hl-ask",
-   "title": "Ask AI about those words",
-   "text": "Ask a question about the passage or the words you selected. Signed-in readers get an answer here in the app, built from this passage, its layers and Bible Zoom's commentators (a few free each day). You can also use your own ChatGPT or Claude, or a model on this device."
+   "title": "Ask AI",
+   "text": "Ask a question about the passage, or about the words you chose in Explore. Signed-in readers get an answer here in the app, built from this passage, its layers, the ? Cards on it and Bible Zoom's commentators (a few free each day). Each answer has its own Share. You can also use your own ChatGPT or Claude, or a model on this device."
   },
   {
    "id": "study-groups",
@@ -323,8 +323,8 @@
     "zoom": 4
    },
    "arrow": true,
-   "title": "Bible Study and study groups",
-   "text": "Under Features, Bible Study and groups is your own study page: every study you saved, ready to edit and fill in. Start a group, invite people by link or email, and study together online: everyone writes their own answers and chooses what to share."
+   "title": "My Bible Study and study groups",
+   "text": "Under Features, My Bible Study and groups is your own study page: every study you saved, ready to edit and fill in. Start a group, invite people by link or email, and study together online: everyone writes their own answers and chooses what to share."
   },
   {
    "id": "notes",
