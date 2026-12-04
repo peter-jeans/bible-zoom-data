@@ -72,9 +72,12 @@ jobs:
           "| Layer | Chapters |","|---|---|",...Object.entries(p.layers).filter(([,v])=>v.built).map(([k,v])=>`| ${k} | ${v.built} (${v.percent}%) |`),"",
           `Focus: ${(p.focus||[]).join(", ")||"none"}`,`Next in queue: ${p.queue.next.slice(0,10).join(", ")}`];
           require("fs").appendFileSync(process.env.GITHUB_STEP_SUMMARY, lines.join("\n")+"\n");'
-          echo "Size: $(du -sh dist | cut -f1), files: $(find dist -type f | wc -l) (GitHub Pages limit about 1 GB)" >> "$GITHUB_STEP_SUMMARY"
-          MB=$(du -sm dist | cut -f1)
-          if [ "$MB" -gt 600 ]; then echo "::warning title=Data size::The data site is ${MB} MB (warning at 600 MB; GitHub Pages limit about 1 GB). Plan to split or slim the data."; echo "⚠️ Size warning: ${MB} MB (over 600 MB)" >> "$GITHUB_STEP_SUMMARY"; fi
+          # Real bytes (du -b = apparent size), not disk blocks: with ~120k small
+          # files, block counts overstate the site by about 50%.
+          MB=$(( $(du -sb dist | cut -f1) / 1000000 ))
+          echo "Size: ${MB} MB (real bytes), files: $(find dist -type f | wc -l) (GitHub Pages limit 1 GB; warn 600 MB, stop 950 MB)" >> "$GITHUB_STEP_SUMMARY"
+          if [ "$MB" -gt 950 ]; then echo "::error title=Data size::The data site is ${MB} MB, over the 950 MB stop (GitHub Pages limit 1 GB). Not publishing; the current site stays live. Split the data (spec §8.3)."; echo "⛔ Size stop: ${MB} MB (over 950 MB), not published" >> "$GITHUB_STEP_SUMMARY"; exit 1; fi
+          if [ "$MB" -gt 600 ]; then echo "::warning title=Data size::The data site is ${MB} MB (warning at 600 MB, stop at 950 MB; GitHub Pages limit 1 GB). Plan to split or slim the data."; echo "⚠️ Size warning: ${MB} MB (over 600 MB)" >> "$GITHUB_STEP_SUMMARY"; fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
