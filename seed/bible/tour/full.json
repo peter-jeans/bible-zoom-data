@@ -73,7 +73,7 @@
     "zoom": 3
    },
    "title": "Move around the Bible",
-   "text": "Choose a book and chapter, or type a reference like “John 3:16”. The arrows step to the previous or next passage."
+   "text": "Choose a book and chapter. The arrows step to the previous or next passage."
   },
   {
    "id": "zoom",
