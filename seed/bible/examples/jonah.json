@@ -1,0 +1,12 @@
+{
+  "about": "Owner 2026-12-04: example notes, highlights and an Instant Bible Study shown on Jonah 1 (the first-visit guide's chapter), so readers see what their own study looks like. They are shown only on the page, never saved to an account, and readers can remove them (each one, or all) and bring them back from ? Cards. Words are matched in the verse's text ('words'); if a translation words it differently, the whole verse is used. Wording is example content, tentative until editorial review.",
+  "version": 1,
+  "book": "JON",
+  "ch": 1,
+  "items": [
+    { "id": "ex-jon-1-3", "kind": "note", "colour": "#f2c94c", "verse": 3, "words": "flee to Tarshish", "text": "Running from God, not just from Nineveh: Tarshish lay across the sea to the west, the opposite way." },
+    { "id": "ex-jon-1-4", "kind": "highlight", "colour": "#6fcf97", "verse": 4, "words": "the LORD hurled a great wind", "text": "A highlight with no note: just colour on the words that stand out." },
+    { "id": "ex-jon-1-9", "kind": "note", "verse": 9, "words": "who made the sea and the dry land", "text": "He names the God who made the sea while running away across it." },
+    { "id": "ex-jon-1-17", "kind": "study", "verse": 17, "card": "jonah-and-the-fish", "text": "Instant Bible Study: Did this really happen?", "about": "Made from the ? Card on this verse with Save to My Bible Study: the texts, every reading, open questions, a prayer and space to write." }
+  ]
+}
