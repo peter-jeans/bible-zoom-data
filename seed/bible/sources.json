@@ -669,5 +669,14 @@
     "tradition": "Conventional archaeological periods (e.g. Amihai Mazar, Archaeology of the Land of the Bible, 1990); boundaries approximate and debated",
     "license": "CC BY-SA 4.0",
     "url": "https://github.com/peter-jeans/bible-zoom-data/blob/main/seed/bible/geo/eras.json"
+  },
+  {
+    "id": "bz-peoples",
+    "title": "Civilisations and peoples of the world (Maps page)",
+    "author": "Bible Zoom editor (AI-drafted, not yet reviewed)",
+    "date": "2026",
+    "tradition": "Conventional dates, checked against Wikipedia article summaries (consulted 2026-12-04); approximate and debated",
+    "license": "CC BY-SA 4.0",
+    "url": "https://github.com/peter-jeans/bible-zoom-data/blob/main/seed/bible/geo/peoples.json"
   }
 ]

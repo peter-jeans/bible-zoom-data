@@ -84,3 +84,10 @@ console.log(`${registry.books.length} books; ${Object.keys(coverage).length} bui
   }
   console.log(`Ways of reading: ${n} contested or single-proposal readings explained.`);
 }
+// Maps page: civilisations and peoples elsewhere in the world (owner 2026-12-04).
+{
+  const w = await file('geo/peoples');
+  assert(sources.some(s => s.id === w.source), 'Unknown peoples source');
+  for (const p of w.peoples) assert(p.id && p.name && p.note && p.wiki && Math.abs(p.x) <= 180 && Math.abs(p.y) <= 90 && p.from < p.to, `Malformed people entry: ${p.id}`);
+  console.log(`World peoples: ${w.peoples.length} (${w.peoples.filter(p => p.dates_unconfirmed).length} with conventional dates not confirmed in the article summary).`);
+}

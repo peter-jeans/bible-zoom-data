@@ -609,6 +609,13 @@ for (const [b, chs] of overviewByBook) {
   const bad = checkTimeline(timeline); if (bad.length) throw new Error(`Timeline: ${bad.slice(0, 5).join('; ')}`);
   await save(`${out}/geo/timeline.json`, timeline);
   console.log(`Timeline: ${timeline.events.length} dated events, ${timeline.journeys.length} journeys, ${Object.keys(timeline.places).length} places.`); }
+// Maps page: civilisations and peoples elsewhere in the world (owner 2026-12-04), shown by name on the map and in the card.
+{ const peoples = await json(`${SEED}/geo/peoples.json`), seen = new Set();
+  for (const p of peoples.peoples) {
+    if (!p.id || seen.has(p.id) || !p.name || !p.note || !p.wiki || !(Math.abs(p.x) <= 180 && Math.abs(p.y) <= 90) || !(Number.isFinite(p.from) && Number.isFinite(p.to) && p.from < p.to)) throw new Error(`Bad people entry: ${p.id}`);
+    seen.add(p.id);
+  }
+  await save(`${out}/geo/peoples.json`, peoples); console.log(`World peoples: ${peoples.peoples.length}.`); }
 await save(`${out}/build.json`, { build: BUILD, generated: progress.generated, chapters: Object.keys(ordered).length });
 console.log(`Chapter packs: ${packs} (${(packBytes / 1e6).toFixed(1)} MB raw); build ${BUILD}.`);
 
