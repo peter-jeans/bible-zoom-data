@@ -131,6 +131,245 @@
    "hash": "df582cfd49e3d2461803ae14dc9323a543017a67c02abdc350b9f9f6ce3534d9"
   },
   {
+   "card_id": "binding-of-isaac",
+   "kind": "question",
+   "title": "The binding of Isaac: why would God ask Abraham to sacrifice his son?",
+   "passages": [
+    "GEN 22:1-19",
+    "HEB 11:17-19",
+    "JER 19:5"
+   ],
+   "traditions": [
+    "early-church",
+    "jewish",
+    "reformed",
+    "philosophical",
+    "critical"
+   ],
+   "content": {
+    "topic": "theodicy",
+    "support": true,
+    "question": "The binding of Isaac: why would God ask Abraham to sacrifice his son?",
+    "phrasings": [
+     "why did god tell abraham to kill isaac",
+     "abraham and isaac",
+     "binding of isaac",
+     "akedah",
+     "did god want child sacrifice",
+     "why did god test abraham",
+     "would god ask someone to kill their child",
+     "abraham sacrifice isaac meaning",
+     "is the story of abraham and isaac immoral"
+    ],
+    "texts": "Genesis 22 opens by telling the reader that 'God tested Abraham' (22:1), though Abraham is not told. God commands him to take Isaac, 'your only son, whom you love', and offer him as a burnt offering (22:2). On the way Abraham tells his servants that 'we will come back to you' (22:5), and answers Isaac's question about the lamb, 'God will provide' (22:8). At the last moment an angel stops him: 'Do not lay your hand on the boy' (22:12), and a ram is offered instead. God then repeats the promise of countless descendants (22:16–18).\n\nLater texts look back on the story: Hebrews 11:17–19 says Abraham reasoned that God could raise Isaac from the dead, and James 2:21 praises his obedience. Jeremiah condemns child sacrifice as something God 'did not command, nor did it come into my mind' (Jeremiah 19:5; 7:31).",
+    "arises": "The story praises a father's readiness to kill his child at God's command, while the rest of Scripture condemns child sacrifice. Readers ask what kind of God would give such a command, whether the happy ending answers the moral question, and what it means that the story has been called both the supreme example of faith and a warning against religious violence.",
+    "readings": [
+     {
+      "title": "A picture of the cross",
+      "traditions": [
+       "Early Church",
+       "Catholic",
+       "Orthodox"
+      ],
+      "summary": "Origen reads the story as pointing to Christ: Isaac carries the wood for his own sacrifice as Christ carried the cross, and the ram offered in his place is a figure of Christ's sacrifice. Abraham offered a mortal son who did not die; God gave his immortal Son, who died for all.",
+      "key_texts": [
+       "JHN 19:17",
+       "ROM 8:32"
+      ],
+      "strengths": "Follows the New Testament's own echoes ('he did not spare his own Son', Romans 8:32), and finds in the story the self-giving of God rather than a demand on a father.",
+      "questions": "Critics say it moves quickly past the story's own moral difficulty: what was asked of Abraham and Isaac in their place.",
+      "proponents": [
+       {
+        "name": "Origen of Alexandria",
+        "work": "Homilies on Genesis, Homily 8",
+        "year": "3rd century"
+       }
+      ]
+     },
+     {
+      "title": "God never intended the slaughter",
+      "traditions": [
+       "Jewish",
+       "Rabbinic"
+      ],
+      "summary": "The rabbis read the command closely: God said 'bring him up' (ha'alehu), not 'slaughter him'. Rashi, following Genesis Rabbah 56:8, says God asked only that Isaac be brought up the mountain, and then told Abraham to bring him down again. The Talmud (Ta'anit 4a) reads Jeremiah 19:5, 'nor did it come into my mind', as referring to Isaac: God never intended him to die.",
+      "key_texts": [
+       "GEN 22:2",
+       "GEN 22:12",
+       "JER 19:5"
+      ],
+      "strengths": "Rests on the wording of the command itself and on Scripture's later condemnation of child sacrifice.",
+      "questions": "It explains God's intention, but Abraham still understood the command as a call to kill and is praised for being ready to do it.",
+      "proponents": [
+       {
+        "name": "Rashi",
+        "work": "Commentary on Genesis 22:2",
+        "year": "11th century"
+       },
+       {
+        "name": "Isaac Kalimi",
+        "work": "Mitigating the Akedah (TheTorah.com)",
+        "year": 2015
+       }
+      ]
+     },
+     {
+      "title": "A test of faith in God's promise",
+      "traditions": [
+       "Reformed",
+       "Evangelical",
+       "Catholic"
+      ],
+      "summary": "The narrator says it was a test (22:1). God had promised descendants through Isaac; now the command seemed to contradict the promise. Calvin reads the test as Abraham's faith brought into a contest with God's own word, trusting God where the command and the promise could not be reconciled by human reasoning. Hebrews 11:17–19 adds that Abraham reasoned God could raise Isaac from the dead.",
+      "key_texts": [
+       "GEN 22:1",
+       "HEB 11:17-19",
+       "JAS 2:21-23"
+      ],
+      "strengths": "Follows the narrator's own framing and the New Testament's reading of the story.",
+      "questions": "Many readers ask why a good God would test anyone this way: a happy ending answers the outcome, not the command.",
+      "proponents": [
+       {
+        "name": "John Calvin",
+        "work": "Commentary on Genesis, on chapter 22",
+        "year": 1554
+       }
+      ]
+     },
+     {
+      "title": "No voice could justify it",
+      "traditions": [
+       "Philosophical",
+       "Enlightenment"
+      ],
+      "summary": "Immanuel Kant argues that a command to kill an innocent son cannot be known to come from God, because it plainly contradicts the moral law; Abraham should have answered that he could not be sure the voice was God's, but he could be sure that killing his son was wrong.",
+      "key_texts": [
+       "GEN 22:2"
+      ],
+      "strengths": "Takes seriously how such stories have been used to justify violence in God's name, and keeps morality from being overridden by a claimed revelation.",
+      "questions": "Believers ask whether this makes human reason the judge of revelation, leaving no room for a God who might call beyond our understanding.",
+      "proponents": [
+       {
+        "name": "Immanuel Kant",
+        "work": "Religion within the Bounds of Mere Reason; The Conflict of the Faculties",
+        "year": "1793, 1798"
+       }
+      ]
+     },
+     {
+      "title": "Faith beyond ethics",
+      "traditions": [
+       "Christian philosophy",
+       "Existentialist"
+      ],
+      "summary": "Søren Kierkegaard refuses to make the story comfortable. Abraham is the 'knight of faith', whose relation to God takes him beyond the universal ethical duty to his son: a 'teleological suspension of the ethical'. Kierkegaard insists on the anguish of it, and asks whether anyone could truly follow Abraham.",
+      "key_texts": [
+       "GEN 22:1-3"
+      ],
+      "strengths": "Faces the terror of the story honestly, instead of explaining it away.",
+      "questions": "Critics, Jewish and Christian, ask whether faith that suspends ethics can be distinguished from fanaticism.",
+      "proponents": [
+       {
+        "name": "Søren Kierkegaard",
+        "work": "Fear and Trembling",
+        "year": 1843
+       }
+      ]
+     },
+     {
+      "title": "The release is the point",
+      "traditions": [
+       "Jewish",
+       "Modern Jewish thought"
+      ],
+      "summary": "Aaron Koller reads the decisive moment as the order to let Isaac go. Drawing on a long current of Jewish criticism of Abraham, he argues that an authentically religious act cannot be done through harming another person; the story holds the command and the release in deliberate tension, and the release wins.",
+      "key_texts": [
+       "GEN 22:12",
+       "JER 7:31"
+      ],
+      "strengths": "Takes the ending as the story's teaching, in line with the prophets' rejection of child sacrifice.",
+      "questions": "Others note that the story still praises Abraham's readiness to obey, and that no ban on child sacrifice is stated in Genesis.",
+      "proponents": [
+       {
+        "name": "Aaron Koller",
+        "work": "Unbinding Isaac",
+        "year": 2020
+       }
+      ]
+     },
+     {
+      "title": "A story built to teach",
+      "traditions": [
+       "Historical-critical",
+       "Literary"
+      ],
+      "summary": "Christoph Levin reads Genesis 22 as a carefully built parable that grew in stages, woven from other biblical texts. The narrator tells the reader it is a test, while the character Abraham does not know; the drama of the command, the journey and the rescue is the storyteller's way of teaching about trust and about God's refusal of the child's death, not necessarily a transcript of words spoken to Abraham.",
+      "key_texts": [
+       "GEN 22:1",
+       "GEN 12:1-7"
+      ],
+      "strengths": "Explains the story's polished literary shape and its many echoes of other passages.",
+      "questions": "Others read it as a unified narrative, or hold that a real event lies beneath it; and it does not by itself settle what the story reveals about God.",
+      "proponents": [
+       {
+        "name": "Christoph Levin",
+        "work": "Die Prüfung Abrahams (ZThK 118); The Binding of Isaac's Inner-Biblical Exegesis",
+        "year": "2021, 2025"
+       }
+      ]
+     },
+     {
+      "title": "A legend that reveals a God who does not want child sacrifice",
+      "traditions": [
+       "Catholic",
+       "Literary forms"
+      ],
+      "summary": "Margaret Nutting Ralph reads Genesis 22 as a legend told to instruct, with two levels of meaning. For its first hearers it records a step in revelation: in a world where Canaanites burned children, Abraham comes to see that his God does not want child sacrifice, which Israel later expressed by redeeming its firstborn sons instead of offering them. For every reader it portrays faith pushed to its limit: Abraham trusts God's promise without understanding how it can be kept. The sparse telling (no word of Abraham's feelings, an angel or God speaking) is the storyteller's art, not a transcript.",
+      "key_texts": [
+       "GEN 22:1",
+       "GEN 22:12-18",
+       "EXO 13:11-15",
+       "2KI 23:10"
+      ],
+      "strengths": "Explains why the story could be told as praise of Abraham and yet read as a rejection of child sacrifice, and places it within the growth of Israel's understanding of God.",
+      "questions": "The story itself never states a lesson about child sacrifice; others read it as a test of faith in an actual event, or think the developmental framing reads later insights into it.",
+      "proponents": [
+       {
+        "name": "Margaret Nutting Ralph",
+        "work": "And God Said What? An Introduction to Biblical Literary Forms (revised edition)",
+        "year": 2003
+       }
+      ]
+     }
+    ],
+    "further": [
+     {
+      "label": "Calvin's Commentary on Genesis 22 (public domain)",
+      "url": "https://ccel.org/ccel/calvin/comment3/comm_vol01/htm/xxviii.htm"
+     },
+     {
+      "label": "Rashi on Genesis 22:2 (Sefaria)",
+      "url": "https://www.sefaria.org.il/Rashi_on_Genesis.22.2.4"
+     },
+     {
+      "label": "Isaac Kalimi, 'Mitigating the Akedah' (TheTorah.com)",
+      "url": "https://www.thetorah.com/article/mitigating-the-akedah"
+     },
+     {
+      "label": "Christoph Levin, 'The Binding of Isaac's Inner-Biblical Exegesis' (TheTorah.com)",
+      "url": "https://www.thetorah.com/article/the-binding-of-isaacs-inner-biblical-exegesis"
+     },
+     {
+      "label": "Commentators on Genesis 22 (Reception)",
+      "ref": "GEN 22"
+     }
+    ]
+   },
+   "version": 1,
+   "approved": "2026-12-25T06:30:28.556Z",
+   "hash": "a26cf6a1fb0188fb14ac9fd4944c68b829376e7503f33002cb49ce3746ccafd9"
+  },
+  {
    "card_id": "faithfulness-when-a-life-is-at-stake",
    "kind": "question",
    "title": "What would faithfulness look like?",
@@ -503,6 +742,118 @@
    "version": 1,
    "approved": "2026-12-01T22:20:00.000Z",
    "hash": "9a55199055df11b6ab3f3356311d7061ddd235909df0864146aec218e76bcbb6"
+  },
+  {
+   "card_id": "isaiah-7-14-virgin",
+   "kind": "question",
+   "title": "Does Isaiah 7:14 predict a virgin birth?",
+   "passages": [
+    "ISA 7:10-16",
+    "ISA 8:1-4",
+    "MAT 1:18-23"
+   ],
+   "traditions": [
+    "jewish",
+    "early-church",
+    "evangelical",
+    "critical"
+   ],
+   "content": {
+    "topic": "miracles-and-history",
+    "support": false,
+    "question": "Does Isaiah 7:14 predict a virgin birth, or a young woman in Isaiah's day?",
+    "phrasings": [
+     "isaiah 7 14 virgin",
+     "almah meaning",
+     "virgin or young woman",
+     "is the virgin birth prophesied",
+     "immanuel prophecy",
+     "matthew 1 23 isaiah",
+     "parthenos almah",
+     "was isaiah talking about jesus"
+    ],
+    "texts": "King Ahaz of Judah, threatened by two neighbouring kings, is offered a sign: 'the young woman (Hebrew almah) shall conceive and bear a son, and shall call his name Immanuel'; before the child knows right from wrong, the threatening kings will be gone (Isaiah 7:10–16). In the next chapter Isaiah's own son is born as a sign of the same events (Isaiah 8:1–4).\n\nMatthew quotes the verse from the Greek translation, which reads parthenos, 'virgin': 'All this took place to fulfil what the Lord had spoken by the prophet' (Matthew 1:22–23).",
+    "arises": "The Hebrew almah usually means a young woman of marriageable age, not specifically a virgin, and the sign is tied to events in Ahaz's own day. Readers ask whether Isaiah foresaw Jesus' virgin birth, spoke only of his own time, or both.",
+    "readings": [
+     {
+      "title": "A prophecy of Christ's virgin birth",
+      "traditions": [
+       "Early Church",
+       "Traditional Christian"
+      ],
+      "summary": "Isaiah foretold that a virgin would conceive and bear a son, fulfilled in Jesus alone. A birth from a young woman in the ordinary way would be no 'sign', and no child of Isaiah's day fits 'God with us'.",
+      "key_texts": [
+       "ISA 7:14",
+       "MAT 1:22-23",
+       "ISA 9:6-7"
+      ],
+      "strengths": "Takes Matthew's reading at full strength and links Immanuel to the royal child of Isaiah 9.",
+      "questions": "It must explain the sign's link to events in Ahaz's own time (Isaiah 7:16).",
+      "proponents": [
+       {
+        "name": "Justin Martyr",
+        "work": "Dialogue with Trypho, ch. 43, 66–68, 84",
+        "year": "c. 155"
+       }
+      ]
+     },
+     {
+      "title": "A young woman of Isaiah's own day",
+      "traditions": [
+       "Jewish"
+      ],
+      "summary": "The 'young woman' is a woman of Isaiah's time; Rashi took her to be the prophet's own wife, who would conceive that year, in the fourth year of Ahaz. The child's birth would be a sign that Judah's enemies would soon fall. Trypho, in debate with Justin, already argued for 'young woman' and a child of that time.",
+      "key_texts": [
+       "ISA 7:14-16",
+       "ISA 8:3-4"
+      ],
+      "strengths": "Reads the Hebrew word and the sign in their setting, where the sign is for Ahaz.",
+      "questions": "Christians reply that Matthew saw a fuller meaning that the original setting does not exhaust.",
+      "proponents": [
+       {
+        "name": "Rashi",
+        "work": "Commentary on Isaiah 7:14",
+        "year": "11th century"
+       }
+      ]
+     },
+     {
+      "title": "A sign then, a pattern fulfilled in Jesus",
+      "traditions": [
+       "Evangelical",
+       "Typological"
+      ],
+      "summary": "The sign had a real fulfilment in Isaiah's day, probably in the birth of Isaiah's son (Isaiah 8:1–4). That event became a pattern (a 'type') that Matthew saw filled out completely in Jesus, the true Immanuel, born of a virgin.",
+      "key_texts": [
+       "ISA 8:1-4",
+       "ISA 8:8",
+       "MAT 1:22-23"
+      ],
+      "strengths": "Honours both the original setting and Matthew's fulfilment.",
+      "questions": "Some ask whether 'typology' lets later readers find more in a text than its author meant.",
+      "proponents": [
+       {
+        "name": "James M. Hamilton",
+        "work": "The Virgin Will Conceive: Typological Fulfillment in Matthew 1:18–23, in Built Upon the Rock",
+        "year": 2008
+       }
+      ]
+     }
+    ],
+    "further": [
+     {
+      "label": "Rashi on Isaiah 7:14 (Sefaria)",
+      "url": "https://www.sefaria.org/Rashi_on_Isaiah.7.14"
+     },
+     {
+      "label": "Justin Martyr, Dialogue with Trypho, ch. 43 (public domain)",
+      "url": "https://bkv.unifr.ch/en/works/cpg-1076/versions/dialogue-of-justin-philosopher-and-martyr-with-trypho-a-jew/divisions/44"
+     }
+    ]
+   },
+   "version": 1,
+   "approved": "2026-12-25T07:40:30.314Z",
+   "hash": "81e1635c58aae40da7638ec26354c1eb09e89877f55dc709671cdb6c5f474cde"
   },
   {
    "card_id": "just-unjust-or-holy-war",
