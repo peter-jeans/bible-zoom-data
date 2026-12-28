@@ -13,6 +13,7 @@
 import { cp, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { argv } from 'node:process';
+import { indexProvidence } from './lib/providence.mjs';
 import { parseUsfm } from './lib/usfm.mjs';
 import { notesToTags } from './lib/notes.mjs';
 import { genreFor } from './lib/genre.mjs';
@@ -53,6 +54,7 @@ const config = await json('queue/config.json');
 const top = await json('queue/top-passages.json');
 const requests = existsSync(config.requests_file) ? (await json(config.requests_file)).chapters || [] : [];
 const books = registry.books;
+const providence = indexProvidence(await json('providence.json'), registry);
 const bookIds = new Set(books.map(b => b.id));
 const chaptersOf = id => books.find(b => b.id === id)?.chapters || 0;
 const total = books.reduce((s, b) => s + b.chapters, 0);
@@ -373,6 +375,7 @@ for (const key of queue.filter(k => toBuild.has(k))) {
   const said = statements.filter(x => x.layer === 'history' && x.book === id && x.ch === ch).map(x => ({ category: x.category, label: x.label, start: 1, end: last, status: 'SETTLED', source: x.source, witnesses: 1, detail: x.detail, statement: 'text' }));
   const history = [...said, ...setting, ...(dated[id]?.[ch] || []).map(t => ({ ...t, status: 'SINGLE_PROPOSAL' }))];
   const generated = {
+    providence: providence(key, last),
     // v0.22: "Figures & images" holds both rhetorical figures and metaphor/image families, and
     // "Ways of reading" (id genre) holds both the kind of writing and how it refers (former Mode).
     figures: [...(notes.figures[ch] || []), ...(notes.imagery[ch] || [])].sort((a, b) => a.start - b.start), poetry,

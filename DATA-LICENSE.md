@@ -13,3 +13,7 @@ source's licence and attribution.
   can be combined with CC BY-SA sources.
 
 Attribution: "Bible Zoom data", with a link to this repository.
+
+## Providence and human freedom
+
+The original Bible Zoom passage index and prompts in [providence.json](providence.json) are provided under the project’s CC BY-SA 4.0 licence. References use the existing public-domain BSB chapter numbering. The index links to questions in the reader. No third-party commentary text or votes are imported. Interpretations and citations remain subject to editorial review.

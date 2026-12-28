@@ -678,5 +678,14 @@
     "tradition": "Conventional dates, checked against Wikipedia article summaries (consulted 2026-12-04); approximate and debated",
     "license": "CC BY-SA 4.0",
     "url": "https://github.com/peter-jeans/bible-zoom-data/blob/main/seed/bible/geo/peoples.json"
+  },
+  {
+    "id": "bz-providence",
+    "title": "Providence and human freedom",
+    "author": "Bible Zoom",
+    "date": "2026",
+    "tradition": "Cross-tradition questions, editorial review pending",
+    "license": "CC BY-SA 4.0",
+    "url": "https://github.com/peter-jeans/bible-zoom-data/blob/main/providence.json"
   }
 ]

@@ -1,0 +1,306 @@
+[
+  {
+    "ref": "PHP 2:12-13",
+    "category": "freedom",
+    "label": "Who supplies the will to act?",
+    "detail": "Paul gives God’s work in the will as a reason for the Philippians to act.",
+    "question": "providence-and-human-freedom",
+    "readings": 7
+  },
+  {
+    "ref": "DEU 30:15-20",
+    "category": "freedom",
+    "label": "A real choice between paths?",
+    "detail": "Moses names two possible futures before asking the people to choose life.",
+    "question": "providence-and-human-freedom",
+    "readings": 7
+  },
+  {
+    "ref": "ROM 8:18-30",
+    "category": "permission",
+    "label": "A purpose in every loss?",
+    "detail": "Paul moves from groaning to the promise of good, then describes likeness to the Son.",
+    "question": "everything-for-a-reason",
+    "readings": 2
+  },
+  {
+    "ref": "EPH 1:3-14",
+    "category": "causation",
+    "label": "How far does “all things” reach?",
+    "detail": "The scope of God’s work comes up while the writer describes an inheritance in Christ.",
+    "question": "does-god-determine-every-event",
+    "readings": 3
+  },
+  {
+    "ref": "MAT 10:29-31",
+    "category": "causation",
+    "label": "Even a falling sparrow?",
+    "detail": "A claim about tiny birds is offered to frightened people. What assurance does the comparison give?",
+    "question": "does-god-determine-every-event",
+    "readings": 3
+  },
+  {
+    "ref": "ISA 46:9-11",
+    "category": "knowledge",
+    "label": "Prediction or commitment?",
+    "detail": "Declaring the end and accomplishing a purpose appear together in the same speech.",
+    "question": "foreknowledge-and-necessity",
+    "readings": 3
+  },
+  {
+    "ref": "JHN 13:36-38",
+    "category": "knowledge",
+    "label": "Could Peter answer differently?",
+    "detail": "Peter promises loyalty as Jesus predicts three denials.",
+    "question": "foreknowledge-and-necessity",
+    "readings": 3
+  },
+  {
+    "ref": "JHN 18:25-27",
+    "category": "knowledge",
+    "label": "The rooster crows",
+    "detail": "The narrator records Peter’s answers and the sound that follows. How does this relate to the prediction?",
+    "question": "foreknowledge-and-necessity",
+    "readings": 3
+  },
+  {
+    "ref": "GEN 22:9-14",
+    "category": "knowledge",
+    "label": "What changed on the mountain?",
+    "detail": "The messenger stops Abraham and speaks of knowing now. Consider who learns what in this encounter.",
+    "question": "can-god-be-surprised",
+    "readings": 2
+  },
+  {
+    "ref": "ISA 45:5-7",
+    "category": "permission",
+    "label": "What is paired with peace?",
+    "detail": "Light and darkness form one pair. The next pair shapes how readers understand evil or disaster.",
+    "question": "god-and-the-cause-of-evil",
+    "readings": 3
+  },
+  {
+    "ref": "JAS 1:13-17",
+    "category": "permission",
+    "label": "Where does temptation begin?",
+    "detail": "James traces a sequence from desire to sin while also calling God the giver of good gifts.",
+    "question": "god-and-the-cause-of-evil",
+    "readings": 3
+  },
+  {
+    "ref": "GEN 37:18-28",
+    "category": "causation",
+    "label": "Did the brothers have alternatives?",
+    "detail": "The brothers discuss a pit, a death and a sale before the caravan moves on.",
+    "question": "joseph-and-his-brothers",
+    "readings": 5
+  },
+  {
+    "ref": "GEN 45:4-8",
+    "category": "causation",
+    "label": "Sold or sent?",
+    "detail": "Joseph names the sale and the saving of lives within the same speech.",
+    "question": "joseph-and-his-brothers",
+    "readings": 5
+  },
+  {
+    "ref": "GEN 50:15-21",
+    "category": "causation",
+    "label": "Two intentions in one event",
+    "detail": "Joseph answers his brothers’ fear of revenge by distinguishing their purpose from God’s.",
+    "question": "joseph-and-his-brothers",
+    "readings": 5
+  },
+  {
+    "ref": "LUK 22:21-22",
+    "category": "freedom",
+    "label": "Could Judas turn back?",
+    "detail": "The appointed path of the Son of Man sits beside a warning to the betrayer.",
+    "question": "could-judas-choose",
+    "readings": 2
+  },
+  {
+    "ref": "MAT 26:20-25",
+    "category": "freedom",
+    "label": "Why warn a betrayer?",
+    "detail": "The announcement at supper leads every disciple to question his own part in the story.",
+    "question": "could-judas-choose",
+    "readings": 2
+  },
+  {
+    "ref": "ACT 2:22-24",
+    "category": "causation",
+    "label": "How much was planned?",
+    "detail": "Peter speaks of a divine plan and charges his listeners with responsibility for the death.",
+    "question": "cross-and-divine-plan",
+    "readings": 3
+  },
+  {
+    "ref": "ACT 4:27-28",
+    "category": "causation",
+    "label": "A plan and its participants",
+    "detail": "The prayer names rulers and peoples before speaking of what God determined beforehand.",
+    "question": "cross-and-divine-plan",
+    "readings": 3
+  },
+  {
+    "ref": "EXO 32:7-14",
+    "category": "freedom",
+    "label": "Does Moses change the outcome?",
+    "detail": "Moses appeals to God’s promises between the threat and the decision to spare the people.",
+    "question": "can-prayer-change-gods-plans",
+    "readings": 2
+  },
+  {
+    "ref": "PSA 106:19-23",
+    "category": "freedom",
+    "label": "What if Moses had stayed silent?",
+    "detail": "The psalm remembers someone standing in the breach to turn away destruction.",
+    "question": "can-prayer-change-gods-plans",
+    "readings": 2
+  },
+  {
+    "ref": "LUK 7:29-30",
+    "category": "freedom",
+    "label": "Can a divine purpose be rejected?",
+    "detail": "Luke links the rejection of a purpose for particular people with their refusal of baptism.",
+    "question": "can-gods-purpose-be-resisted",
+    "readings": 2
+  },
+  {
+    "ref": "MAT 23:37",
+    "category": "freedom",
+    "label": "A desire met by refusal",
+    "detail": "Jesus describes wanting to gather Jerusalem’s children and encountering unwillingness.",
+    "question": "can-gods-purpose-be-resisted",
+    "readings": 2
+  },
+  {
+    "ref": "JER 29:4-14",
+    "category": "causation",
+    "label": "A plan for whom?",
+    "detail": "The promise comes in a letter to exiles instructed to build homes and seek their city’s welfare.",
+    "question": "a-plan-for-my-life",
+    "readings": 3
+  },
+  {
+    "ref": "JAS 4:13-16",
+    "category": "causation",
+    "label": "Plans for tomorrow",
+    "detail": "Traders name a town, a timescale and a profit. James asks what they know about the next day.",
+    "question": "a-plan-for-my-life",
+    "readings": 3
+  },
+  {
+    "ref": "1SA 23:7-13",
+    "category": "knowledge",
+    "label": "An outcome that never happened",
+    "detail": "David leaves after hearing what the townspeople would do. Saul abandons the expedition.",
+    "question": "what-would-have-happened",
+    "readings": 2
+  },
+  {
+    "ref": "MAT 11:20-24",
+    "category": "knowledge",
+    "label": "What would other towns have done?",
+    "detail": "Jesus describes a response to miracles the other towns did not witness.",
+    "question": "what-would-have-happened",
+    "readings": 2
+  },
+  {
+    "ref": "DAN 2:19-23",
+    "category": "causation",
+    "label": "Who puts rulers in office?",
+    "detail": "A captive praises God for removing and establishing kings. Does that amount to approval of a ruler?",
+    "question": "god-and-political-leaders",
+    "readings": 2
+  },
+  {
+    "ref": "ROM 13:1-7",
+    "category": "causation",
+    "label": "The office or the ruler?",
+    "detail": "Paul links authority with a public responsibility to restrain wrongdoing.",
+    "question": "god-and-political-leaders",
+    "readings": 2
+  },
+  {
+    "ref": "JOB 1:6-22",
+    "category": "permission",
+    "label": "Who permits and who acts?",
+    "detail": "Readers hear a challenge and a limit that Job himself has not been told about.",
+    "question": "suffering-and-gods-plan",
+    "readings": 2
+  },
+  {
+    "ref": "JOB 42:7-9",
+    "category": "permission",
+    "label": "Can the friends explain the loss?",
+    "detail": "God addresses the people who were confident they could explain Job’s suffering.",
+    "question": "suffering-and-gods-plan",
+    "readings": 2
+  },
+  {
+    "ref": "1TI 2:1-6",
+    "category": "freedom",
+    "label": "Who is included in “all”?",
+    "detail": "The appeal to pray for everyone singles out rulers before speaking about God’s saving desire.",
+    "question": "does-god-want-everyone-saved",
+    "readings": 2
+  },
+  {
+    "ref": "MAT 6:7-13",
+    "category": "freedom",
+    "label": "Why ask if God knows?",
+    "detail": "The Father knows what is needed before the disciples ask. Jesus then teaches them to ask.",
+    "question": "why-pray-if-god-knows",
+    "readings": 4
+  },
+  {
+    "ref": "JON 3:10",
+    "category": "knowledge",
+    "label": "What changes in Nineveh?",
+    "detail": "The narrator connects a change in the city’s conduct with a change in the announced outcome.",
+    "question": "did-god-change-his-mind",
+    "readings": 3
+  },
+  {
+    "ref": "ROM 9:6-24",
+    "category": "freedom",
+    "label": "What does election settle?",
+    "detail": "Paul brings the stories of twins and a ruler into his argument about mercy and responsibility.",
+    "question": "predestination-or-free-will",
+    "readings": 6
+  },
+  {
+    "ref": "EXO 9:12",
+    "category": "permission",
+    "label": "Who hardens the heart?",
+    "detail": "The narrator names God as the agent here. Other passages describe Pharaoh hardening his own heart.",
+    "question": "pharaohs-hardened-heart",
+    "readings": 4
+  },
+  {
+    "ref": "HEB 6:4-6",
+    "category": "freedom",
+    "label": "Can a warning help keep us safe?",
+    "detail": "A warning about falling away raises a question about the role of the warning itself.",
+    "question": "can-salvation-be-lost",
+    "readings": 4
+  },
+  {
+    "ref": "PSA 139:16",
+    "category": "knowledge",
+    "label": "What is written in the book?",
+    "detail": "A poem about the body taking shape moves to the image of a book and days being formed.",
+    "question": "does-god-know-the-future",
+    "readings": 7
+  },
+  {
+    "ref": "JER 18:7-10",
+    "category": "knowledge",
+    "label": "Why make a conditional prediction?",
+    "detail": "Two announcements about nations are followed by conditions that can change the outcome.",
+    "question": "does-god-know-the-future",
+    "readings": 7
+  }
+]
