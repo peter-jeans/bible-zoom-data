@@ -493,6 +493,113 @@
    "hash": "d0d3c5b09257558d4846328fa5c28a6064b3cadc516463c03b52173a7a41e88b"
   },
   {
+   "card_id": "is-hell-for-ever",
+   "kind": "question",
+   "title": "Is hell for ever?",
+   "passages": [
+    "MAT 25:31-46",
+    "REV 14:9-11",
+    "REV 20:10",
+    "2TH 1:9"
+   ],
+   "traditions": [
+    "early-church",
+    "conditionalist",
+    "universalist"
+   ],
+   "content": {
+    "topic": "hell",
+    "support": false,
+    "question": "Jesus speaks of eternal punishment alongside eternal life, and Revelation of torment for ever and ever. Does punishment after death last for ever, or does it come to an end?",
+    "phrasings": [
+     "is hell forever",
+     "is hell eternal",
+     "eternal punishment meaning",
+     "does hell last forever",
+     "aionios meaning",
+     "will hell end"
+    ],
+    "texts": "“These will go away into eternal punishment, but the righteous into eternal life” (Matthew 25:46). “The smoke of their torment goes up forever and ever” (Revelation 14:11).",
+    "arises": "The word translated “eternal” is the hinge of the debate, and Christians have read it in different ways since the early church.",
+    "readings": [
+     {
+      "title": "As long as eternal life",
+      "traditions": [
+       "Early church",
+       "Catholic",
+       "Protestant"
+      ],
+      "summary": "In the same sentence Jesus calls the punishment and the life “eternal”. If eternal life has no end, neither has eternal punishment; Scripture uses the word to mean endless duration.",
+      "key_texts": [
+       "MAT 25:46",
+       "REV 20:10"
+      ],
+      "strengths": "Takes the parallel in Jesus' own sentence at full strength, as the church has long done.",
+      "questions": "Others reply that “eternal” can describe the result, or the age to come, rather than endless experience.",
+      "proponents": [
+       {
+        "name": "Augustine of Hippo",
+        "work": "The City of God, Book XXI, chapter 23",
+        "year": "c. 426"
+       }
+      ]
+     },
+     {
+      "title": "Eternal in its result",
+      "traditions": [
+       "Evangelical",
+       "Conditionalist"
+      ],
+      "summary": "The punishment is eternal because its outcome lasts for ever: “eternal fire” destroys for ever, as it did Sodom. The lost are not made immortal to suffer torment without end; they die, perish and are destroyed.",
+      "key_texts": [
+       "2TH 1:9",
+       "JUD 1:7",
+       "MAT 10:28"
+      ],
+      "strengths": "Fits the many texts that speak of the end of the wicked as destruction and death.",
+      "questions": "Others point to Revelation 14:11, which speaks of no rest day and night.",
+      "proponents": [
+       {
+        "name": "Edward Fudge",
+        "work": "The Fire That Consumes; view as stated in the interview 'Hell: The \"Minority\" View' (May-June 2002)",
+        "year": "1982"
+       }
+      ]
+     },
+     {
+      "title": "The punishment of the age to come",
+      "traditions": [
+       "Universalist",
+       "Orthodox-influenced"
+      ],
+      "summary": "The Greek word means “of the age”, the coming age, not “without end”. The judgement of the age to come is real and may be long, but it serves God's purpose to heal, and does not last for ever.",
+      "key_texts": [
+       "MAT 25:46",
+       "1CO 15:28"
+      ],
+      "strengths": "Reads the word as many Greek-speaking Christians did, and fits God's will that all be saved.",
+      "questions": "Others reply that the same word describes eternal life in the same verse.",
+      "proponents": [
+       {
+        "name": "David Bentley Hart",
+        "work": "That All Shall Be Saved: Heaven, Hell, and Universal Salvation",
+        "year": "2019"
+       }
+      ]
+     }
+    ],
+    "further": [
+     {
+      "label": "Augustine, City of God XXI.23 (New Advent)",
+      "url": "https://www.newadvent.org/fathers/120121.htm"
+     }
+    ]
+   },
+   "version": 1,
+   "approved": "2027-01-01T15:52:20.900Z",
+   "hash": "769c9b32b5650a8ec9f3801544ea7eb3f00dafbfa3c20c8609d8e6907836c3ba"
+  },
+  {
    "card_id": "is-killing-in-war-murder",
    "kind": "question",
    "title": "Is war ever justified?",
