@@ -13,6 +13,9 @@ const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 export function verifiedProponent(text, scholars = []) {
   const t = plain(text);
   if (!t.trim()) return null;
+  // Match the registered name before guessing initials from capital letters (McCord, CS Lewis).
+  const exact = scholars.find(s => s?.name && plain(s.name).trim() === t.trim());
+  if (exact) return exact;
   for (const s of scholars) {
     if (!s?.surname || s.surname.length < 3) continue;
     const m = new RegExp(`(^|[^A-Za-z])${esc(s.surname)}(?![A-Za-z])`).exec(t);
